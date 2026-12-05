@@ -163,12 +163,8 @@ def _parse_received_at(received_at):
     try:
         return datetime.fromisoformat(str(received_at).replace("Z", "+00:00")).date()
     except ValueError:
-        pass
-    try:
-        import pandas as pd  # slower, but accepts many more formats (training only)
+        import pandas as pd  # slower, but accepts many more formats
         return pd.to_datetime(received_at).date()
-    except Exception:  # pandas not installed (API deploy) or unparseable value
-        return None
 
 
 def extract_date(text, received_at=None):

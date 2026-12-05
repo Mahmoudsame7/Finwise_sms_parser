@@ -1,6 +1,0 @@
-.venv
-.git
-.idea
-__pycache__
-*.bak
-bank_sms_dataset/*.csv

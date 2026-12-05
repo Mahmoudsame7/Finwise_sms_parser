@@ -1,3 +1,0 @@
-# Extra dependencies for retraining the models (script.py).
--r requirements.txt
-pandas==3.0.6
