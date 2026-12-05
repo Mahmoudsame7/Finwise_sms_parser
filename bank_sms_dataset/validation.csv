@@ -1,0 +1,1201 @@
+id,text,is_transaction,amount,date,type,merchant,received_at,language
+sms_006272,Debit alert: 13623 EGP was charged at BOOKSTORE on 25 SEP 2026.,True,13623.3,2026-09-25,expense,BOOKSTORE,2026-09-25T12:14:00+03:00,mixed
+sms_011047,Your account was credited with 20 012.73 EGP on 04 JUL 2025.,True,20012.73,2025-07-04,income,,2025-07-04T02:25:00+03:00,mixed
+sms_000135,"تم إرسال مبلغ 12,339.94 egp بتاريخ 21/11/2025 عن طريق التحويل البنكي",True,12339.94,2025-11-21,transfer,,2025-11-21T20:22:00+03:00,mixed
+sms_010142,Your card was charged EGP 28414 at SPOTIFY on 09-09-2026,True,28414.36,2026-09-09,expense,SPOTIFY,2026-09-09T02:59:00+03:00,mixed
+sms_010497,Cash withdrawal 258.95 EGP from ATM ALXB219 on 04/04,True,258.95,2026-04-04,expense,أوبر,2026-04-04T07:54:00+03:00,mixed
+sms_004059,تم سحب مبلغ 90 EGP من ماكينة BOAW113 يوم 1/2/2026,True,90.41,2026-02-01,expense,ستاربكس,2026-02-01T12:32:00+03:00,mixed
+sms_008932,تم إيداع 10711.62 جنيه عن طريق التحويل يوم 10 JAN 2025,True,10711.62,2025-01-10,income,,2025-01-11T14:51:00+03:00,mixed
+sms_005162,"POS transaction: EGP 23,216.93 at BOOKSTORE, 24/01",True,23216.93,2025-01-24,expense,BOOKSTORE,2025-01-24T03:57:00+03:00,mixed
+sms_010174,تم  إيداع 47.61 جنيه عن طريق التحويل يوم 05-09,True,47.61,2025-09-05,income,,2025-09-07T00:54:00+03:00,ar
+sms_004022,Debit alert: 13476.33 EGP was charged at STARBUCKS on 03/11.,True,13476.33,2025-11-03,expense,STARBUCKS,2025-11-04T21:48:00+03:00,mixed
+sms_007038,تم الآن خصم 200 EGP عند SPOTIFY يوم 22-3,True,200,2025-03-22,expense,SPOTIFY,2025-03-23T14:59:00+03:00,mixed
+sms_000705,"Incoming  transfer of EGP 1,482 received on 17-JUN-2025",True,1482.07,2025-06-17,income,,2025-06-18T18:44:00+03:00,mixed
+sms_004131,The attempted purchase of EGP 250.00 at أوبر was not completed.,False,,,,,2025-05-07T07:45:00+03:00,mixed
+sms_004176,"Instant transfer: 19,606.89 EGP on 9/03/2025",True,19606.89,2025-03-09,transfer,,2025-03-09T10:51:00+03:00,mixed
+sms_011676,"تم تحويل مبلغ 2,385.28 EGP إلى حساب آخر بتاريخ 19 AUG 2026",True,2385.28,2026-08-19,transfer,,2026-08-22T04:39:00+03:00,mixed
+sms_005365,"POS transaction: EGP 1500.00 at BOOKSTORE, 23-09",True,1500,2026-09-23,expense,BOOKSTORE,2026-09-25T21:03:00+03:00,mixed
+sms_000721,"تم  تنفيذ عملية شراء بمبلغ 2,000 جنيه من SPOTIFY في 22/6",True,2000,2026-06-22,expense,SPOTIFY,2026-06-22T19:54:00+03:00,mixed
+sms_006291,"تم تحويل مبلغ 1,000.00EGP إلى حسابك من NETFLIX بتاريخ 05-11-2025",True,1000,2025-11-05,income,,2025-11-07T18:47:00+03:00,mixed
+sms_005698,You can now enable contactless payments on your card.,False,,,,,2025-06-29T23:16:00+03:00,mixed
+sms_007731,"تم إيداع مبلغ 14,287.65 EGP في حساب رقم xxx7721 يوم 28/08",True,14287.65,2025-08-28,income,,2025-08-29T14:39:00+03:00,mixed
+sms_001444,Your e-statement is now available.,False,,,,,2026-04-29T00:11:00+03:00,mixed
+sms_010526,"Incoming  transfer of EGP 3,525.70 received on 22 JUN 2026",True,3525.7,2026-06-22,income,,2026-06-22T20:32:00+03:00,mixed
+sms_010572,يرجى تحديث بياناتك الشخصية من خلال تطبيق البنك.,False,,,,,2025-12-16T00:40:00+03:00,ar
+sms_003778,عرض خاص: احصل على خصم عند التسوق لدى طلبات.,False,,,,,2025-05-02T22:14:00+03:00,ar
+sms_001330,تم تحويل 6654EGP إلى NOON في 23/1,True,6654.1,2026-01-23,transfer,,2026-01-23T18:58:00+03:00,mixed
+sms_001473,Debit alert: 13474.16 EGP was charged at السوبر ماركت on 30/1.,True,13474.16,2025-01-30,expense,السوبر ماركت,2025-02-01T19:23:00+03:00,mixed
+sms_001673,تم تنفيذ تحويل بقيمة 430 جنيه يوم 8/5/2026,True,429.57,2026-05-08,transfer,,2026-05-09T19:47:00+03:00,ar
+sms_005120,تم إضافة 286.53EGP إلى حسابك بتاريخ 10/03/2026,True,286.53,2026-03-10,income,,2026-03-12T03:36:00+03:00,mixed
+sms_010066,"رصيد حسابك الحالي هو 25,782.03 EGP.",False,,,,,2025-06-09T18:14:00+03:00,mixed
+sms_002128,Cash withdrawal 37 EGP from ATM BOAW113 on 30-JUN-2025,True,36.59,2025-06-30,expense,ALFA MARKET,2025-07-01T19:37:00+03:00,mixed
+sms_010182,تم الخصم مبلغEGP 492.42 الة رقم BOAW113 متجر إلكترونيات يوم 10/11,True,492.42,2025-11-10,expense,متجر إلكترونيات,2025-11-10T16:27:00+03:00,mixed
+sms_010129,تم تنفيذ تحويل بقيمة 36.05 جنيه يوم 3-4,True,36.05,2026-04-03,transfer,,2026-04-03T04:28:00+03:00,ar
+sms_009695,تم سحب مبلغ 3247.71EGP من ماكينة ALXB219 يوم 06/01/2025,True,3247.71,2025-01-06,expense,STARBUCKS,2025-01-07T20:33:00+03:00,mixed
+sms_010236,"Instant transfer: 2,000 EGP on 26/6",True,2000,2026-06-26,transfer,,2026-06-28T19:40:00+03:00,mixed
+sms_007845,لم تتم عملية التحويل بقيمة 250 EGP بسبب عدم كفاية الرصيد.,False,,,,,2026-08-02T09:49:00+03:00,mixed
+sms_001712,Special  offer: enjoy discounts at BOOKSTORE.,False,,,,,2026-04-05T12:46:00+03:00,mixed
+sms_001626,شراء  بقيمة EGP29211 من نون بتاريخ 17/2/2025,True,29211.04,2025-02-17,expense,نون,2025-02-18T20:24:00+03:00,mixed
+sms_008190,"تم تحويل مبلغ 4,384.56EGP من حساب رقم xxx2147 فى 1-7 عن طريق التحويل اللحظي",True,4384.56,2026-07-01,transfer,,2026-07-04T21:11:00+03:00,mixed
+sms_007733,"For  banking assistance, please contact customer service.",False,,,,,2026-09-17T04:55:00+03:00,mixed
+sms_010858,"تم إيداع مبلغ 1,000 EGP في حساب رقم xxx7721 يوم 4/2",True,1000,2026-02-04,income,,2026-02-04T09:05:00+03:00,mixed
+sms_003491,"Credit alert: EGP 7,492.34 has been credited to your account on 12/04/2026",True,7492.34,2026-04-12,income,,2026-04-13T05:52:00+03:00,mixed
+sms_001704,تم إيداع مبلغ 15466 EGP في حساب رقم xxx1188 يوم 29/10/2025,True,15465.83,2025-10-29,income,,2025-11-01T16:36:00+03:00,mixed
+sms_010298,تم إضافة 57.61EGP إلى حسابك بتاريخ 29/08,True,57.61,2025-08-29,income,,2025-08-30T22:03:00+03:00,mixed
+sms_005666,EL DORADO - purchase amount 9002.69 EGP - date 21-11-2025,True,9002.69,2025-11-21,expense,EL DORADO,2025-11-23T21:38:00+03:00,mixed
+sms_001180,تم إضافة 250EGP إلى حسابك بتاريخ 10 JUL 2025,True,250,2025-07-10,income,,2025-07-12T19:28:00+03:00,mixed
+sms_007202,Security alert: never share your password or PIN.,False,,,,,2026-06-07T23:06:00+03:00,mixed
+sms_008520,تم إرسال مبلغ 20831.62 EGP بتاريخ 19-03-2025 عن طريق التحويل البنكي,True,20831.62,2025-03-19,transfer,,2025-03-19T16:29:00+03:00,mixed
+sms_008676,"تم تغيير الحد اليومي للمعاملات إلى 24,297.48EGP.",False,,,,,2025-02-06T10:34:00+03:00,mixed
+sms_008125,Your e-statement is now available.,False,,,,,2025-07-17T03:54:00+03:00,mixed
+sms_003819,"تم سحب مبلغ 4,362EGP من ماكينة BOAW113 يوم 20/04/2025",True,4362.45,2025-04-20,expense,TALABAT,2025-04-23T13:21:00+03:00,mixed
+sms_010408,تم الخصم مبلغEGP 1194 الة رقم ATM772 طلبات يوم 20-03,True,1193.74,2025-03-20,expense,طلبات,2025-03-22T19:46:00+03:00,mixed
+sms_010828,يرجى تحديث بياناتك الشخصية من خلال تطبيق البنك.,False,,,,,2026-09-16T15:15:00+03:00,ar
+sms_001503,"For banking assistance, please contact customer service.",False,,,,,2026-02-06T14:14:00+03:00,mixed
+sms_000128,تم تنفيذ عملية شراء بمبلغ 180.06 جنيه من صيدلية العزبي في 15/8/2026,True,180.06,2026-08-15,expense,صيدلية العزبي,2026-08-18T22:31:00+03:00,ar
+sms_010510,Incoming transfer ofEGP 15653.48 received on 15/11,True,15653.48,2025-11-15,income,,2025-11-16T23:32:00+03:00,mixed
+sms_006051,"Outgoing transfer amountEGP 100, date 13 APR 2025",True,100,2025-04-13,transfer,,2025-04-13T02:25:00+03:00,mixed
+sms_007625,Your service terms and conditions have been updated.,False,,,,,2025-04-25T01:52:00+03:00,mixed
+sms_003169,Credit alert: EGP 2 921.73 has been credited to your account on 13/5/2025,True,2921.73,2025-05-13,income,,2025-05-16T16:46:00+03:00,mixed
+sms_002540,Your account was credited with 100.24 EGP on 18/04/2025.,True,100.24,2025-04-18,income,,2025-04-18T03:40:00+03:00,mixed
+sms_005634,"Incoming transfer of EGP 5,000 received on 12-5",True,5000,2026-05-12,income,,2026-05-13T00:23:00+03:00,mixed
+sms_005304,Your OTP is 405331. Do not share this code with anyone.,False,,,,,2025-01-12T09:47:00+03:00,mixed
+sms_011597,"تم استلام مبلغ 20,339.91 EGP في حسابك بتاريخ 17/8/2025",True,20339.91,2025-08-17,income,,2025-08-20T22:12:00+03:00,mixed
+sms_002878,Security alert: never share your password or PIN.,False,,,,,2025-12-31T11:24:00+03:00,mixed
+sms_002075,"NETFLIX - purchase amount 3,162.10 EGP - date 17/6/2025",True,3162.1,2025-06-17,expense,NETFLIX,2025-06-18T22:29:00+03:00,mixed
+sms_001391,"The attempted purchase of EGP 4,890 at طلبات was not completed.",False,,,,,2025-03-30T18:04:00+03:00,mixed
+sms_008362,The attempted purchase of EGP 20784.65 at SPOTIFY was not completed.,False,,,,,2025-04-17T07:51:00+03:00,mixed
+sms_002521,Credit  alert: EGP 250.00 has been credited to your account on 28-JUL-2025,True,250,2025-07-28,income,,2025-07-28T00:52:00+03:00,mixed
+sms_009050,تم رفض عملية شراء بقيمة 3806 EGP لدى نون.,False,,,,,2026-09-24T08:55:00+03:00,mixed
+sms_010274,Your account was credited with 200.00 EGP on 01-01-2026.,True,200,2026-01-01,income,,2026-01-02T23:45:00+03:00,mixed
+sms_009841,"تم إضافة 1,500EGP إلى حسابك بتاريخ 07-07",True,1500,2026-07-07,income,,2026-07-10T09:14:00+03:00,mixed
+sms_007702,تم تنفيذ تحويل بقيمة 500.00 جنيه يوم 24-11-2025,True,500,2025-11-24,transfer,,2025-11-27T10:00:00+03:00,ar
+sms_011875,"Transfer of EGP 4,666.90 from account xxxx9034 on 16/10",True,4666.9,2025-10-16,transfer,,2025-10-16T19:59:00+03:00,mixed
+sms_001261,تم  خصم مبلغ 20211.46EGP من حساب رقم xxxx9034 بتاريخ 22/06,True,20211.46,2026-06-22,expense,محطة بنزين,2026-06-22T20:25:00+03:00,mixed
+sms_006273,Welcome to mobile banking.,False,,,,,2026-06-25T14:04:00+03:00,mixed
+sms_000181,Transfer of EGP 3921.53 from account xxx9806 on 25 JUL 2026,True,3921.53,2026-07-25,transfer,,2026-07-25T04:50:00+03:00,mixed
+sms_002495,تم تغيير الحد اليومي للمعاملات إلى 50.00 EGP.,False,,,,,2025-11-08T18:18:00+03:00,mixed
+sms_008448,"Instant transfer: 3,394.40EGP on 17-MAY-2026",True,3394.4,2026-05-17,transfer,,2026-05-17T19:03:00+03:00,mixed
+sms_005587,تم تسجيل الدخول إلى حسابك بنجاح بتاريخ 04/09/2026.,False,,,,,2026-09-04T18:30:00+03:00,ar
+sms_006647,Instant transfer: 1000 EGP on 17/05/2026,True,1000,2026-05-17,transfer,,2026-05-19T10:05:00+03:00,mixed
+sms_002529,تم تنفيذ تحويل بقيمة 12473.74 جنيه يوم 12/6,True,12473.74,2026-06-12,transfer,,2026-06-12T06:56:00+03:00,ar
+sms_010570,تم إضافة 27495.14EGP إلى حسابك بتاريخ 10/11,True,27495.14,2025-11-10,income,,2025-11-10T01:30:00+03:00,mixed
+sms_009443,"Outgoing transfer amount EGP 447.37, date 20-09-2026",True,447.37,2026-09-20,transfer,,2026-09-21T22:21:00+03:00,mixed
+sms_005673,"تم خصم مبلغ 1,187EGP من حساب رقم xxx2147 بتاريخ 22 NOV 2025",True,1187.2,2025-11-22,expense,VOODOO,2025-11-23T12:09:00+03:00,mixed
+sms_006619,تم تحويل مبلغ 750EGP من حساب رقم xxx1188 فى 27-09 عن طريق التحويل اللحظي,True,750,2025-09-27,transfer,,2025-09-30T22:48:00+03:00,mixed
+sms_001501,تم تنفيذ عملية شراء بمبلغ 89 جنيه من ماكدونالدز في 22-08,True,88.76,2025-08-22,expense,ماكدونالدز,2025-08-24T02:29:00+03:00,ar
+sms_007094,"شراء بقيمةEGP9,576.95 من TALABAT بتاريخ 10 SEP 2025",True,9576.95,2025-09-10,expense,TALABAT,2025-09-11T14:34:00+03:00,mixed
+sms_001358,Debit alert: 35.41 EGP was charged at صيدلية العزبي on 27-FEB-2025.,True,35.41,2025-02-27,expense,صيدلية العزبي,2025-02-27T08:08:00+03:00,mixed
+sms_000386,"تم تحويل مبلغ 1,000.00 EGP إلى حساب آخر بتاريخ 18/12",True,1000,2025-12-18,transfer,,2025-12-18T05:51:00+03:00,mixed
+sms_002192,"Debit alert: 3,279.56 EGP was charged at CHILL OUT ALTAQA on 30-01-2025.",True,3279.56,2025-01-30,expense,CHILL OUT ALTAQA,2025-02-01T12:43:00+03:00,mixed
+sms_008319,تم  إرسال مبلغ 72.30 EGP بتاريخ 18-2 عن طريق التحويل البنكي,True,72.3,2026-02-18,transfer,,2026-02-18T03:46:00+03:00,mixed
+sms_011241,تم تحويل مبلغ 100EGP إلى حسابك من السوبر ماركت بتاريخ 14-11,True,100,2025-11-14,income,,2025-11-17T00:50:00+03:00,mixed
+sms_001405,Cash withdrawal 7580.04 EGP from ATM ATM772 on 28/12/2025,True,7580.04,2025-12-28,expense,صيدلية العزبي,2025-12-31T07:36:00+03:00,mixed
+sms_006021,عرض خاص: احصل على خصم عند التسوق لدى TALABAT.,False,,,,,2026-07-22T11:59:00+03:00,mixed
+sms_001887,"يمكنك تحويل حتى 1,000EGP يومياً.",False,,,,,2026-05-04T05:05:00+03:00,mixed
+sms_010272,تم تحويل مبلغ 250.00EGP من حساب رقم xxx9806 فى 31-10 عن طريق التحويل اللحظي,True,250,2025-10-31,transfer,,2025-10-31T05:49:00+03:00,mixed
+sms_003885,تم  تحديث شروط وأحكام الخدمة. لمزيد من التفاصيل قم بزيارة موقع البنك.,False,,,,,2025-11-20T05:25:00+03:00,ar
+sms_007947,تم  إضافة 3 330.10EGP إلى حسابك بتاريخ 20/09/2026,True,3330.1,2026-09-20,income,,2026-09-20T03:09:00+03:00,mixed
+sms_005678,System maintenance is scheduled for 25/01/2026. Some services may be unavailable.,False,,,,,2026-01-25T04:01:00+03:00,mixed
+sms_000363,"تم الخصم مبلغEGP 5,000 الة رقم ATM772 EL DORADO يوم 6-9",True,5000,2025-09-06,expense,EL DORADO,2025-09-09T15:51:00+03:00,mixed
+sms_009378,كشف الحساب الإلكتروني الخاص بك متاح الآن.,False,,,,,2025-04-09T11:38:00+03:00,ar
+sms_006810,Incoming transfer of EGP 4624 received on 2/1,True,4623.66,2025-01-02,income,,2025-01-02T09:37:00+03:00,mixed
+sms_002044,Security alert: never share your password or PIN.,False,,,,,2025-04-16T17:50:00+03:00,mixed
+sms_009646,"تم تنفيذ تحويل بقيمة 1,500.00 جنيه  يوم  18 MAR 2025",True,1500,2025-03-18,transfer,,2025-03-19T15:53:00+03:00,mixed
+sms_007618,تم الخصم مبلغEGP 4570.11 الة رقم BOAW113 CARREFOUR يوم 10 NOV 2025,True,4570.11,2025-11-10,expense,CARREFOUR,2025-11-13T12:51:00+03:00,mixed
+sms_001114,تم سحب مبلغ 5981.94EGP من ماكينة ATM772 يوم 26/03,True,5981.94,2026-03-26,expense,PHARMACY,2026-03-26T12:50:00+03:00,mixed
+sms_009415,تم تحويل 50EGP إلى ماكدونالدز في 12/09/2026,True,50,2026-09-12,transfer,,2026-09-12T22:09:00+03:00,mixed
+sms_010163,شراء بقيمة EGP2000 من CARREFOUR بتاريخ 7-4,True,2000,2026-04-07,expense,CARREFOUR,2026-04-07T00:14:00+03:00,mixed
+sms_007836,تم تحويل مبلغ 14 041.89EGP من حساب رقم xxx4412 فى 24-05-2025 عن طريق التحويل اللحظي,True,14041.89,2025-05-24,transfer,,2025-05-27T17:11:00+03:00,mixed
+sms_006926,Minimum payment amount is EGP 1000.00 by 19 JAN 2025.,False,,,,,2025-01-19T02:50:00+03:00,mixed
+sms_009684,تم إرسال مبلغ 28024 EGP بتاريخ 03/03 عن طريق التحويل البنكي,True,28023.89,2026-03-03,transfer,,2026-03-05T06:20:00+03:00,mixed
+sms_000865,تم تحويل 359EGP إلى SPOTIFY في 19/9/2025,True,358.78,2025-09-19,transfer,,2025-09-20T03:27:00+03:00,mixed
+sms_011001,Your OTP is 639871. Do not share this code with anyone.,False,,,,,2026-01-07T08:10:00+03:00,mixed
+sms_010294,تم استلام مبلغ 50.00 EGP في حسابك بتاريخ 16/9,True,50,2026-09-16,income,,2026-09-18T02:12:00+03:00,mixed
+sms_007971,Credit alert: EGP 146 has been credited to your account on 19-JAN-2026,True,145.79,2026-01-19,income,,2026-01-22T03:18:00+03:00,mixed
+sms_010532,"تم تحويل مبلغ 24,007.56EGP من حساب رقم xxx9806 فى 31-7 عن طريق التحويل اللحظي",True,24007.56,2025-07-31,transfer,,2025-08-01T05:09:00+03:00,mixed
+sms_001336,سيتم تنفيذ صيانة للنظام يوم 1/3/2026. قد تتأثر بعض الخدمات.,False,,,,,2026-03-01T02:40:00+03:00,ar
+sms_007412,"Instant transfer: 11,696.73 EGP on 15-05-2025",True,11696.73,2025-05-15,transfer,,2025-05-17T02:51:00+03:00,mixed
+sms_002577,Your service terms and conditions have been updated.,False,,,,,2025-01-12T06:38:00+03:00,mixed
+sms_001672,"Cash withdrawal 21,061.05 EGP from ATM BOAW746 on 05-MAR-2026",True,21061.05,2026-03-05,expense,TALABAT,2026-03-06T04:59:00+03:00,mixed
+sms_003336,"تم تنفيذ تحويل بقيمة 4,318 جنيه يوم 29/03/2025",True,4318.23,2025-03-29,transfer,,2025-03-30T11:14:00+03:00,ar
+sms_001151,"For banking assistance, please contact customer service.",False,,,,,2026-06-09T16:05:00+03:00,mixed
+sms_010753,"تم  استلام مبلغ 4,615.33 EGP في حسابك بتاريخ 18-FEB-2025",True,4615.33,2025-02-18,income,,2025-02-18T23:54:00+03:00,mixed
+sms_010022,"تم تحويل 4,315EGP إلى مكتبة في 25/02/2025",True,4314.77,2025-02-25,transfer,,2025-02-25T03:00:00+03:00,mixed
+sms_001002,تم تحويل مبلغ 114.43EGP إلى حسابك من صيدلية العزبي بتاريخ 9/11/2025,True,114.43,2025-11-09,income,,2025-11-10T23:49:00+03:00,mixed
+sms_009100,تم تحويل مبلغ 25784EGP إلى حسابك من متجر إلكترونيات بتاريخ 06 SEP 2026,True,25783.62,2026-09-06,income,,2026-09-07T20:10:00+03:00,mixed
+sms_001833,سيتم تطبيق رسوم قدرها 243.01 EGP اعتباراً من 09 JUL 2026.,False,,,,,2026-07-09T11:45:00+03:00,mixed
+sms_010781,Instant transfer: 83.41 EGP on 12 FEB 2025,True,83.41,2025-02-12,transfer,,2025-02-13T18:00:00+03:00,mixed
+sms_009348,تم إيداع مبلغ 488 EGP في حساب رقم xxxx9034 يوم 14/9,True,488.37,2025-09-14,income,,2025-09-14T19:14:00+03:00,mixed
+sms_000492,تم تحويل 2000.00EGP إلى طلبات في 02-FEB-2026,True,2000,2026-02-02,transfer,,2026-02-03T05:51:00+03:00,mixed
+sms_008436,تم تحويل مبلغ 921.59EGP من حساب رقم xxx7721 فى 26-01-2025 عن طريق التحويل اللحظي,True,921.59,2025-01-26,transfer,,2025-01-26T13:13:00+03:00,mixed
+sms_011778,تم تحويل مبلغ 200.00EGP من حساب رقم xxx2147 فى 25-04 عن طريق التحويل اللحظي,True,200,2026-04-25,transfer,,2026-04-27T10:02:00+03:00,mixed
+sms_000449,Your  account was credited with 258 egp on 10-12-2025.,True,257.62,2025-12-10,income,,2025-12-12T18:03:00+03:00,mixed
+sms_004775,تم إيداع مبلغ 1000.00 EGP في حساب رقم xxx1188 يوم 20/03/2026,True,1000,2026-03-20,income,,2026-03-20T09:11:00+03:00,mixed
+sms_007024,تم الخصم مبلغEGP 139.30 الة رقم BOAW113 VOODOO يوم 5/5/2025,True,139.3,2025-05-05,expense,VOODOO,2025-05-08T23:07:00+03:00,mixed
+sms_005185,"Transfer of egp 2,000.00 from account xxx1188 on 21-12",True,2000,2025-12-21,transfer,,2025-12-24T21:23:00+03:00,mixed
+sms_006580,تم تنفيذ عملية شراء بمبلغ 750.00 جنيه من السوبر ماركت في 03-FEB-2025,True,750,2025-02-03,expense,السوبر ماركت,2025-02-03T06:54:00+03:00,mixed
+sms_004475,"تم تحويل 1,689EGP إلى نون في 09/09",True,1689.0,2025-09-09,transfer,,2025-09-09T17:19:00+03:00,mixed
+sms_001751,تم الآن خصم 750.00 EGP عند متجر إلكترونيات يوم 11-01,True,750,2026-01-11,expense,متجر إلكترونيات,2026-01-11T13:30:00+03:00,mixed
+sms_002676,Transfer ofEGP 296.92 from account xxx9806 on 9/1,True,296.92,2026-01-09,transfer,,2026-01-10T04:54:00+03:00,mixed
+sms_005480,"Credit alert:EGP 10,785.87 has been credited to your account on 27-07-2026",True,10785.87,2026-07-27,income,,2026-07-30T17:41:00+03:00,mixed
+sms_003922,تم تحويل مبلغ 405.94EGP من حساب رقم xxx7721 فى 12/9/2025 عن طريق التحويل اللحظي,True,405.94,2025-09-12,transfer,,2025-09-12T02:14:00+03:00,mixed
+sms_010180,تم تنفيذ عملية شراء بمبلغ 250 جنيه من BOOKSTORE في 30/07,True,250,2026-07-30,expense,BOOKSTORE,2026-07-30T01:17:00+03:00,mixed
+sms_002410,Incoming transfer of EGP 150.00 received on 15-8,True,150,2026-08-15,income,,2026-08-16T17:23:00+03:00,mixed
+sms_007651,تم إضافة 1000.00EGP إلى حسابك بتاريخ 09-09,True,1000,2025-09-09,income,,2025-09-10T07:13:00+03:00,mixed
+sms_004739,"تم إيداع 1,217.63 جنيه عن طريق التحويل يوم 19-08",True,1217.63,2026-08-19,income,,2026-08-21T06:46:00+03:00,ar
+sms_006230,السوبر ماركت - purchase amount 1 500.00EGP - date 21/8/2026,True,1500,2026-08-21,expense,السوبر ماركت,2026-08-22T21:51:00+03:00,mixed
+sms_006646,شراء بقيمة EGP5000.00 من مكتبة بتاريخ 23 JUN 2026,True,5000,2026-06-23,expense,مكتبة,2026-06-25T21:54:00+03:00,mixed
+sms_001521,Your e-statement is now available.,False,,,,,2025-03-14T07:56:00+03:00,mixed
+sms_006064,تم استلام مبلغ 4 609.61 EGP في حسابك بتاريخ 05-05,True,4609.61,2025-05-05,income,,2025-05-08T18:46:00+03:00,mixed
+sms_004656,تم تحويل 150.00EGP إلى CHILL OUT ALTAQA في 08-09,True,150,2025-09-08,transfer,,2025-09-08T04:33:00+03:00,mixed
+sms_006637,تم إضافة 500.00EGP إلى حسابك بتاريخ 26/02/2025,True,500,2025-02-26,income,,2025-02-26T16:56:00+03:00,mixed
+sms_005817,You can now enable contactless payments on your card.,False,,,,,2025-09-05T05:06:00+03:00,mixed
+sms_000915,تم إضافة 245.43EGP إلى حسابك بتاريخ 20/01/2025,True,245.43,2025-01-20,income,,2025-01-20T01:32:00+03:00,mixed
+sms_008158,يمكنك الآن تفعيل الدفع اللاتلامسي على بطاقتك.,False,,,,,2025-02-24T21:25:00+03:00,ar
+sms_004361,تم إيداع 1109.03 جنيه عن طريق التحويل يوم 22-5,True,1109.03,2025-05-22,income,,2025-05-24T04:24:00+03:00,ar
+sms_002523,يمكنك تحويل حتى 250.00EGP يومياً.,False,,,,,2025-12-08T15:53:00+03:00,mixed
+sms_006432,Incoming transfer of EGP 1369 received on 18-02-2026,True,1369.08,2026-02-18,income,,2026-02-19T00:30:00+03:00,mixed
+sms_000335,NOON - purchase amount 382.95EGP - date 04 SEP 2025,True,382.95,2025-09-04,expense,NOON,2025-09-04T13:42:00+03:00,mixed
+sms_007865,Your card will be temporarily blocked after multiple failed login attempts.,False,,,,,2025-05-14T23:52:00+03:00,mixed
+sms_001243,Your account was credited with 200.00 EGP on 06 OCT 2025.,True,200,2025-10-06,income,,2025-10-06T21:32:00+03:00,mixed
+sms_002623,تم سحب مبلغ 15 950.55 EGP من ماكينة BOAW113 يوم 31/8,True,15950.55,2026-08-31,expense,AMAZON,2026-08-31T20:19:00+03:00,mixed
+sms_000233,تم تنفيذ تحويل بقيمة 17044 جنيه يوم 28/07/2025,True,17044.25,2025-07-28,transfer,,2025-07-28T19:40:00+03:00,ar
+sms_007924,تم تحويل 100.00EGP إلى MCDONALDS في 11-JAN-2026,True,100,2026-01-11,transfer,,2026-01-13T22:04:00+03:00,mixed
+sms_003741,يمكنك الآن تفعيل الدفع اللاتلامسي على بطاقتك.,False,,,,,2025-10-13T05:51:00+03:00,ar
+sms_011088,"Credit alert:EGP 1,500.00 has been credited to your account on 02-MAR-2026",True,1500,2026-03-02,income,,2026-03-05T18:26:00+03:00,mixed
+sms_003508,تم تحويل مبلغ 737.79 EGP إلى حساب آخر بتاريخ 9/7/2025,True,737.79,2025-07-09,transfer,,2025-07-10T22:11:00+03:00,mixed
+sms_010085,تم الآن خصم 150.91 EGP عند BOOKSTORE يوم 14 MAY 2026,True,150.91,2026-05-14,expense,BOOKSTORE,2026-05-14T09:20:00+03:00,mixed
+sms_011977,تم تحويل مبلغ 10692EGP إلى حسابك من UBER بتاريخ 09/08/2025,True,10692.44,2025-08-09,income,,2025-08-10T00:28:00+03:00,mixed
+sms_007936,تم تحويل مبلغ 356EGP من حساب رقم xxx7721 فى 01-11-2025 عن طريق التحويل اللحظي,True,356.34,2025-11-01,transfer,,2025-11-01T18:27:00+03:00,mixed
+sms_011373,Your service terms and conditions have been updated.,False,,,,,2025-02-15T18:03:00+03:00,mixed
+sms_005106,Transfer of EGP 401.05 from account xxx9806 on 7/10/2025,True,401.05,2025-10-07,transfer,,2025-10-08T07:27:00+03:00,mixed
+sms_000164,Cash withdrawal 1 930.55 EGP from ATM BOAW113 on 16/6/2025,True,1930.55,2025-06-16,expense,CHILL OUT ALTAQA,2025-06-16T21:49:00+03:00,mixed
+sms_007342,تم تحويل مبلغ 2000EGP من حساب رقم xxx2147 فى 20-07 عن طريق التحويل اللحظي,True,2000,2026-07-20,transfer,,2026-07-22T15:56:00+03:00,mixed
+sms_010840,شراء بقيمة EGP232 من محطة بنزين بتاريخ 10 FEB 2025,True,231.6,2025-02-10,expense,محطة بنزين,2025-02-10T17:56:00+03:00,mixed
+sms_006864,EL DORADO - purchase amount 200.00 EGP - date 31/7,True,200,2025-07-31,expense,EL DORADO,2025-08-01T04:13:00+03:00,mixed
+sms_004177,"Outgoing transfer amount EGP 1,500, date 17/12/2025",True,1500,2025-12-17,transfer,,2025-12-18T21:12:00+03:00,mixed
+sms_006692,"Outgoing transfer amountEGP 300.58, date 09-07-2026",True,300.58,2026-07-09,transfer,,2026-07-09T12:00:00+03:00,mixed
+sms_000019,تم تحويل مبلغ 1500.00EGP إلى حساب آخر بتاريخ 27-MAY-2026,True,1500,2026-05-27,transfer,,2026-05-29T12:40:00+03:00,mixed
+sms_009303,"تم إيداع مبلغ 1,500.00 EGP في حساب رقم xxx7721  يوم  28/06/2026",True,1500,2026-06-28,income,,2026-06-29T08:03:00+03:00,mixed
+sms_006146,"POS transaction: EGP 5,000 at VOODOO, 10/05",True,5000,2025-05-10,expense,VOODOO,2025-05-13T13:45:00+03:00,mixed
+sms_005258,"تم خصم مبلغ 1,000EGP من حساب رقم xxx2147 بتاريخ 26-10",True,1000,2025-10-26,expense,BOOKSTORE,2025-10-28T12:10:00+03:00,mixed
+sms_008768,تم خصم مبلغ 490EGP من حساب رقم xxxx9034 بتاريخ 15/05/2025,True,490.25,2025-05-15,expense,ماكدونالدز,2025-05-18T19:18:00+03:00,mixed
+sms_009081,Your e-statement is now available.,False,,,,,2026-06-24T10:14:00+03:00,mixed
+sms_010887,تم إيداع 50 جنيه عن طريق التحويل يوم 06/02,True,50,2025-02-06,income,,2025-02-06T01:51:00+03:00,ar
+sms_000897,تم تحويل 445.81EGP إلى TALABAT في 10 JAN 2026,True,445.81,2026-01-10,transfer,,2026-01-10T18:36:00+03:00,mixed
+sms_007032,Your account was credited with 403.05 EGP on 20/02.,True,403.05,2026-02-20,income,,2026-02-21T05:10:00+03:00,mixed
+sms_005411,تم إيداع مبلغ 1 500.00 EGP في حساب رقم xxxx9034 يوم 29 DEC 2025,True,1500,2025-12-29,income,,2025-12-30T08:17:00+03:00,mixed
+sms_006579,تم تحويل مبلغ 2 000.00EGP من حساب رقم xxx7721 فى 17-10 عن طريق التحويل اللحظي,True,2000,2025-10-17,transfer,,2025-10-17T09:32:00+03:00,mixed
+sms_007473,Special offer: enjoy discounts at ALFA MARKET.,False,,,,,2026-02-10T20:24:00+03:00,mixed
+sms_002965,Incoming transfer of EGP 1387.95 received on 18-02,True,1387.95,2025-02-18,income,,2025-02-18T04:35:00+03:00,mixed
+sms_004258,"تم الآن خصم 22,358.89 EGP عند MCDONALDS يوم 07-02-2026",True,22358.89,2026-02-07,expense,MCDONALDS,2026-02-07T19:44:00+03:00,mixed
+sms_000265,"تم خصم مبلغ 2,000.00EGP من حساب رقم xxxx9034 بتاريخ 20-02",True,2000,2025-02-20,expense,السوبر ماركت,2025-02-20T03:41:00+03:00,mixed
+sms_003462,"تم تنفيذ تحويل بقيمة 16,354.36 جنيه يوم 14/05",True,16354.36,2026-05-14,transfer,,2026-05-14T11:38:00+03:00,ar
+sms_009795,Instant transfer: 200EGP on 1-2,True,200,2026-02-01,transfer,,2026-02-04T21:46:00+03:00,mixed
+sms_001605,تم تغيير الحد اليومي للمعاملات إلى 198.37 EGP.,False,,,,,2025-07-31T04:14:00+03:00,mixed
+sms_009806,"Instant transfer: 1,121.63 EGP on 20 JUL 2026",True,1121.63,2026-07-20,transfer,,2026-07-20T10:20:00+03:00,mixed
+sms_001149,"Incoming transfer ofEGP 1,500 received on 29/05/2026",True,1500,2026-05-29,income,,2026-06-01T12:16:00+03:00,mixed
+sms_011831,تم سحب مبلغ 499.67 EGP من ماكينة BOAW113 يوم 11-09-2025,True,499.67,2025-09-11,expense,السوبر ماركت,2025-09-13T11:55:00+03:00,mixed
+sms_001875,أمازون - purchase amount 150.00 egp - date 25/5,True,150,2025-05-25,expense,أمازون,2025-05-25T10:42:00+03:00,mixed
+sms_009316,"POS transaction: EGP 10,783.66 at أمازون, 12/7/2025",True,10783.66,2025-07-12,expense,أمازون,2025-07-14T10:05:00+03:00,mixed
+sms_003620,"تم تحويل مبلغ 14,021.84EGP من حساب رقم xxx7721 فى 19-02-2025 عن طريق التحويل اللحظي",True,14021.84,2025-02-19,transfer,,2025-02-19T01:44:00+03:00,mixed
+sms_000303,Incoming transfer of EGP 57.60 received on 21-5,True,57.6,2026-05-21,income,,2026-05-22T23:07:00+03:00,mixed
+sms_009981,Debit alert: 26 294.13 EGP was charged at صيدلية العزبي on 29 SEP 2025.,True,26294.13,2025-09-29,expense,صيدلية العزبي,2025-09-29T19:04:00+03:00,mixed
+sms_004819,Welcome to mobile banking.,False,,,,,2026-04-17T12:38:00+03:00,mixed
+sms_007171,تم تنفيذ عملية شراء بمبلغ 1447.29 جنيه من ستاربكس في 04/09/2025,True,1447.29,2025-09-04,expense,ستاربكس,2025-09-04T20:16:00+03:00,ar
+sms_005747,تم تحويل مبلغ 357EGP إلى حسابك من SPOTIFY بتاريخ 27/08,True,357.47,2026-08-27,income,,2026-08-27T10:34:00+03:00,mixed
+sms_001080,عرض خاص: احصل على خصم عند التسوق لدى EL DORADO.,False,,,,,2026-06-29T11:58:00+03:00,mixed
+sms_005903,"Outgoing  transfer amount EGP 136, date 22 NOV 2025",True,136.34,2025-11-22,transfer,,2025-11-22T07:47:00+03:00,mixed
+sms_009843,تم إرسال مبلغ 23589 EGP بتاريخ 30-03 عن طريق التحويل البنكي,True,23588.85,2025-03-30,transfer,,2025-03-31T08:50:00+03:00,mixed
+sms_009068,"Your account was credited with 28,942.22 EGP on 2/2/2025.",True,28942.22,2025-02-02,income,,2025-02-03T19:46:00+03:00,mixed
+sms_004720,Debit alert: 12 829.84EGP was charged at أمازون on 2-3.,True,12829.84,2026-03-02,expense,أمازون,2026-03-03T17:35:00+03:00,mixed
+sms_006496,كشف الحساب الإلكتروني الخاص بك متاح الآن.,False,,,,,2025-11-28T16:04:00+03:00,ar
+sms_002269,كشف الحساب الإلكتروني الخاص بك متاح الآن.,False,,,,,2026-02-14T07:24:00+03:00,ar
+sms_009930,Incoming transfer of EGP 253.43 received on 08-09-2026,True,253.43,2026-09-08,income,,2026-09-08T05:10:00+03:00,mixed
+sms_004331,Your account was credited with 4 803.22 EGP on 14-12.,True,4803.22,2025-12-14,income,,2025-12-16T16:47:00+03:00,mixed
+sms_005861,تم  تنفيذ عملية شراء بمبلغ 2 789.13 جنيه من متجر إلكترونيات في 30-04-2026,True,2789.13,2026-04-30,expense,متجر إلكترونيات,2026-05-01T13:07:00+03:00,ar
+sms_005219,"تم إرسال مبلغ 1,865.73 EGP بتاريخ 22-7 عن طريق التحويل البنكي",True,1865.73,2026-07-22,transfer,,2026-07-25T08:51:00+03:00,mixed
+sms_007904,"Credit alert: egp 5,000.00 has been credited to your account on 5/9",True,5000,2026-09-05,income,,2026-09-06T21:26:00+03:00,mixed
+sms_009330,A  fee of EGP 426.88 will apply starting 29-3.,False,,,,,2025-03-29T05:23:00+03:00,mixed
+sms_009174,"Credit  alert: EGP 18,805.04 has been credited to your account on 20 JUL 2026",True,18805.04,2026-07-20,income,,2026-07-21T14:52:00+03:00,mixed
+sms_001970,تم تنفيذ تحويل بقيمة 100.00 جنيه يوم 14/7/2026,True,100,2026-07-14,transfer,,2026-07-14T11:22:00+03:00,ar
+sms_007714,"سيتم تطبيق رسوم قدرها 5,615.30 EGP اعتباراً من 03 JAN 2026.",False,,,,,2026-01-03T23:03:00+03:00,mixed
+sms_001512,"تم تحويل مبلغ 29,827EGP من حساب رقم xxx7721 فى 01 JUN 2025 عن طريق التحويل اللحظي",True,29827.12,2025-06-01,transfer,,2025-06-01T09:48:00+03:00,mixed
+sms_006484,تم  استلام مبلغ 80.46 EGP في حسابك بتاريخ 13/10,True,80.46,2025-10-13,income,,2025-10-13T04:20:00+03:00,mixed
+sms_002967,"تم تنفيذ تحويل بقيمة 2,455.49 جنيه يوم 13-11",True,2455.49,2025-11-13,transfer,,2025-11-14T02:52:00+03:00,ar
+sms_009024,تم إيداع 476.83 جنيه عن طريق التحويل يوم 10/11/2025,True,476.83,2025-11-10,income,,2025-11-10T06:09:00+03:00,ar
+sms_002709,"تم تحويل مبلغ 28,856.76EGP من حساب رقم xxx9806 فى 7/2/2026 عن طريق التحويل اللحظي",True,28856.76,2026-02-07,transfer,,2026-02-07T04:51:00+03:00,mixed
+sms_001055,You can now enable contactless payments on your card.,False,,,,,2025-01-30T16:42:00+03:00,mixed
+sms_000238,Your OTP is 450047. Do not share this code with anyone.,False,,,,,2026-05-31T21:54:00+03:00,mixed
+sms_000836,Transfer of EGP 2 000.00 was declined due to insufficient funds.,False,,,,,2025-09-24T05:44:00+03:00,mixed
+sms_006207,"UBER - purchase amount 5,000 EGP - date 29/06/2026",True,5000,2026-06-29,expense,UBER,2026-06-30T13:42:00+03:00,mixed
+sms_008477,Debit alert: 9743 EGP was charged at VOODOO on 09 NOV 2025.,True,9742.8,2025-11-09,expense,VOODOO,2025-11-09T23:56:00+03:00,mixed
+sms_011871,تم سحب مبلغ 500 EGP من ماكينة BOAW113 يوم 14/01/2026,True,500,2026-01-14,expense,TALABAT,2026-01-17T18:15:00+03:00,mixed
+sms_008931,"Transfer of EGP 16,220.38 from account xxx1188 on 24/3",True,16220.38,2026-03-24,transfer,,2026-03-25T18:23:00+03:00,mixed
+sms_006691,"Incoming transfer ofEGP 5,237 received on 15-02-2026",True,5236.79,2026-02-15,income,,2026-02-18T13:41:00+03:00,mixed
+sms_001840,You can transfer up to EGP 148.58 per day.,False,,,,,2026-05-23T11:49:00+03:00,mixed
+sms_011326,تم الخصم مبلغegp 2874.97 الة رقم ATM772 UBER يوم 3/6/2025,True,2874.97,2025-06-03,expense,UBER,2025-06-05T19:29:00+03:00,mixed
+sms_007564,Cash withdrawal 2 000.00 egp from ATM ATM772 on 5-8,True,2000,2025-08-05,expense,مطعم,2025-08-06T08:44:00+03:00,mixed
+sms_009317,الحد  الأدنى للدفع هو 150 EGP قبل يوم 4/3/2026.,False,,,,,2026-03-04T00:34:00+03:00,mixed
+sms_001564,"Outgoing transfer amount EGP 299.97, date 28-11",True,299.97,2025-11-28,transfer,,2025-11-28T22:34:00+03:00,mixed
+sms_003953,تم تحويل مبلغ 398.36EGP من حساب رقم xxxx9034 فى 27-4 عن طريق التحويل اللحظي,True,398.36,2025-04-27,transfer,,2025-04-28T01:11:00+03:00,mixed
+sms_011547,"تم تنفيذ عملية شراء بمبلغ 1,000 جنيه من UBER في 11/01",True,1000,2026-01-11,expense,UBER,2026-01-12T13:13:00+03:00,mixed
+sms_001468,تم تنفيذ تحويل بقيمة 3051 جنيه يوم 15/06/2026,True,3050.7,2026-06-15,transfer,,2026-06-15T16:42:00+03:00,ar
+sms_008518,"A fee of EGP 25,001.92 will apply starting 03-04-2026.",False,,,,,2026-04-03T09:56:00+03:00,mixed
+sms_008484,"تم تنفيذ تحويل بقيمة 5,782.91 جنيه يوم 01/05",True,5782.91,2026-05-01,transfer,,2026-05-02T13:04:00+03:00,ar
+sms_009224,"تم تنفيذ عملية شراء بمبلغ 10,007 جنيه من EL DORADO في 09/03",True,10007.12,2026-03-09,expense,EL DORADO,2026-03-12T01:16:00+03:00,mixed
+sms_004782,"تم تنفيذ عملية شراء بمبلغ 2,167.57 جنيه من صيدلية في 12/02",True,2167.57,2025-02-12,expense,صيدلية,2025-02-12T20:57:00+03:00,ar
+sms_011386,Transfer of EGP 200.00 from account xxxx9034 on 19/07/2025,True,200,2025-07-19,transfer,,2025-07-19T07:14:00+03:00,mixed
+sms_011943,تم إيداع 50 جنيه عن طريق التحويل يوم 10-DEC-2025,True,50,2025-12-10,income,,2025-12-10T19:58:00+03:00,mixed
+sms_001071,Incoming transfer of EGP 50.00 received on 23/03/2025,True,50,2025-03-23,income,,2025-03-23T11:59:00+03:00,mixed
+sms_003041,"Your account was credited with 2,000 EGP on 24/05.",True,2000,2025-05-24,income,,2025-05-25T11:05:00+03:00,mixed
+sms_000336,Your account was credited with 500.00 EGP on 03-10-2025.,True,500,2025-10-03,income,,2025-10-03T20:50:00+03:00,mixed
+sms_007510,"Transfer of EGP 19,144.81 was declined due to insufficient funds.",False,,,,,2025-07-17T22:03:00+03:00,mixed
+sms_010222,Debit alert: 100.00 EGP was charged at صيدلية on 13-MAY-2026.,True,100,2026-05-13,expense,صيدلية,2026-05-13T22:47:00+03:00,mixed
+sms_001443,شراء  بقيمةEGP3 649.30 من محطة بنزين بتاريخ 19/3/2025,True,3649.3,2025-03-19,expense,محطة بنزين,2025-03-19T06:35:00+03:00,mixed
+sms_001904,NOON - purchase amount 4231EGP - date 24/5/2025,True,4231.08,2025-05-24,expense,NOON,2025-05-27T08:44:00+03:00,mixed
+sms_003765,بطاقتك ستنتهي صلاحيتها قريباً، يرجى تجديدها.,False,,,,,2025-03-16T18:15:00+03:00,ar
+sms_002306,تم تحويل مبلغ 187.40egp من حساب رقم xxxx9034 فى 04-MAY-2025 عن طريق التحويل اللحظي,True,187.4,2025-05-04,transfer,,2025-05-07T16:39:00+03:00,mixed
+sms_001803,Your card is expiring soon. Please renew it.,False,,,,,2026-03-22T11:40:00+03:00,mixed
+sms_002800,تم تنفيذ عملية شراء بمبلغ 112 جنيه من ستاربكس في 16/1/2025,True,111.53,2025-01-16,expense,ستاربكس,2025-01-18T18:53:00+03:00,ar
+sms_000321,Your card was charged EGP 340 at NETFLIX on 16/09/2026,True,339.72,2026-09-16,expense,NETFLIX,2026-09-17T23:16:00+03:00,mixed
+sms_005725,"تم إيداع 2,000.00 جنيه عن طريق التحويل يوم 05/03",True,2000,2026-03-05,income,,2026-03-06T13:39:00+03:00,ar
+sms_011941,تم تحويل مبلغ 10728EGP إلى حسابك من صيدلية بتاريخ 06/03/2026,True,10727.81,2026-03-06,income,,2026-03-08T09:46:00+03:00,mixed
+sms_007710,Your current available balance is EGP 100.,False,,,,,2026-03-22T08:17:00+03:00,mixed
+sms_006555,تم تحويل 1000.00EGP إلى VOODOO في 18/11/2025,True,1000,2025-11-18,transfer,,2025-11-18T05:36:00+03:00,mixed
+sms_007846,تم تحويل مبلغ 150EGP من حساب رقم xxx2147 فى 24-12 عن طريق التحويل اللحظي,True,150,2025-12-24,transfer,,2025-12-24T19:14:00+03:00,mixed
+sms_003835,Transfer of EGP 5000 from account xxx7721 on 07-SEP-2025,True,5000,2025-09-07,transfer,,2025-09-10T00:45:00+03:00,mixed
+sms_001622,يمكنك تحويل حتى 150.00 EGP يومياً.,False,,,,,2025-01-24T20:50:00+03:00,mixed
+sms_010888,"تم سحب مبلغ 29,366 EGP من ماكينة ALXB219 يوم 20/5/2025",True,29365.52,2025-05-20,expense,NOON,2025-05-22T08:06:00+03:00,mixed
+sms_010113,تم الخصم مبلغEGP 750.00 الة رقم ATM772 صيدلية العزبي يوم 05-SEP-2026,True,750,2026-09-05,expense,صيدلية العزبي,2026-09-06T14:43:00+03:00,mixed
+sms_004232,تم تنفيذ تحويل بقيمة 374.68 جنيه يوم 8/09/2026,True,374.68,2026-09-08,transfer,,2026-09-09T07:49:00+03:00,ar
+sms_008849,"تم تنفيذ تحويل بقيمة 1,500 جنيه يوم 04/09",True,1500,2026-09-04,transfer,,2026-09-06T05:56:00+03:00,ar
+sms_011149,تم إيداع 750.00 جنيه عن طريق التحويل يوم 22-DEC-2025,True,750,2025-12-22,income,,2025-12-22T22:55:00+03:00,mixed
+sms_009581,Incoming transfer of EGP 150.00 received on 30-5,True,150,2026-05-30,income,,2026-05-31T02:09:00+03:00,mixed
+sms_002024,تم تحويل مبلغ 4987.07EGP إلى حسابك من NETFLIX بتاريخ 21/08/2025,True,4987.07,2025-08-21,income,,2025-08-21T15:35:00+03:00,mixed
+sms_010242,تم إيداع 2682.44 جنيه عن طريق التحويل يوم 16-4,True,2682.44,2025-04-16,income,,2025-04-16T18:03:00+03:00,ar
+sms_003634,"Credit alert: EGP 4,434.51 has been credited to your account on 17 JUL 2025",True,4434.51,2025-07-17,income,,2025-07-19T10:08:00+03:00,mixed
+sms_009079,"Incoming transfer of egp 2,000.00 received on 27 JUN 2026",True,2000,2026-06-27,income,,2026-06-29T21:58:00+03:00,mixed
+sms_006414,تم  الآن خصم 1 000.00 EGP عند VOODOO يوم 23/2/2026,True,1000,2026-02-23,expense,VOODOO,2026-02-23T10:57:00+03:00,mixed
+sms_003049,Credit alert: EGP 159.96 has been credited to your account on 2/12/2025,True,159.96,2025-12-02,income,,2025-12-03T16:47:00+03:00,mixed
+sms_006546,"تم  تغيير الحد اليومي للمعاملات إلى 2,648.32 EGP.",False,,,,,2025-05-09T07:42:00+03:00,mixed
+sms_001024,يرجى تحديث بياناتك الشخصية من خلال تطبيق البنك.,False,,,,,2026-08-27T22:01:00+03:00,ar
+sms_001224,تم تحويل مبلغ 90.10 EGP إلى حساب آخر بتاريخ 02/07,True,90.1,2025-07-02,transfer,,2025-07-03T10:37:00+03:00,mixed
+sms_007588,Please update your personal information through the official banking app.,False,,,,,2025-11-11T04:29:00+03:00,mixed
+sms_003062,تم سحب مبلغ 500.00 EGP من ماكينة ATM772 يوم 03-JUL-2025,True,500,2025-07-03,expense,نون,2025-07-03T09:10:00+03:00,mixed
+sms_009021,"Your card was charged EGP 10,375.05 at CHILL OUT ALTAQA on 01/05/2025",True,10375.05,2025-05-01,expense,CHILL OUT ALTAQA,2025-05-01T21:34:00+03:00,mixed
+sms_001375,"POS transaction: EGP 3,511.18 at AMAZON, 16-03-2025",True,3511.18,2025-03-16,expense,AMAZON,2025-03-17T13:12:00+03:00,mixed
+sms_011058,مرحباً بك في الخدمة المصرفية عبر الهاتف المحمول.,False,,,,,2025-10-25T08:24:00+03:00,ar
+sms_011176,شراء بقيمةEGP750.00 من أمازون بتاريخ 05-02,True,750,2026-02-05,expense,أمازون,2026-02-06T22:34:00+03:00,mixed
+sms_005842,"تم رفض عملية شراء بقيمة 4,585.44 EGP لدى MCDONALDS.",False,,,,,2025-10-27T14:53:00+03:00,mixed
+sms_004706,Instant transfer: 3802 EGP on 25/06,True,3801.53,2025-06-25,transfer,,2025-06-27T11:35:00+03:00,mixed
+sms_007193,Incoming transfer of EGP 347.39 received on 07-JAN-2025,True,347.39,2025-01-07,income,,2025-01-09T02:49:00+03:00,mixed
+sms_000635,Your card was charged EGP 4362.97 at صيدلية on 20/02/2026,True,4362.97,2026-02-20,expense,صيدلية,2026-02-20T07:37:00+03:00,mixed
+sms_009123,Incoming transfer of EGP 500 received on 08-08-2026,True,500,2026-08-08,income,,2026-08-08T08:35:00+03:00,mixed
+sms_000191,كشف الحساب الإلكتروني الخاص بك متاح الآن.,False,,,,,2025-07-30T09:24:00+03:00,ar
+sms_001167,شراء بقيمة EGP1768.16 من AMAZON بتاريخ 23 APR 2025,True,1768.16,2025-04-23,expense,AMAZON,2025-04-23T13:33:00+03:00,mixed
+sms_009005,رصيد حسابك الحالي هو 100.00 EGP.,False,,,,,2026-04-20T07:01:00+03:00,mixed
+sms_002167,تم تنفيذ تحويل بقيمة 2489.13 جنيه  يوم  09 APR 2025,True,2489.13,2025-04-09,transfer,,2025-04-09T15:44:00+03:00,mixed
+sms_004381,تنبيه أمني: لا تشارك كلمة المرور أو الرقم السري مع أي شخص.,False,,,,,2025-10-21T20:34:00+03:00,ar
+sms_010101,"Cash withdrawal 4,842.74 EGP from ATM BOAW113 on 01 AUG 2025",True,4842.74,2025-08-01,expense,CARREFOUR,2025-08-04T00:25:00+03:00,mixed
+sms_003338,Your  daily transaction limit has been changed to EGP 4941.45.,False,,,,,2025-09-22T08:11:00+03:00,mixed
+sms_000055,تم خصم مبلغ 4757EGP من حساب رقم xxx2147 بتاريخ 2/5,True,4757.24,2025-05-02,expense,BOOKSTORE,2025-05-03T06:52:00+03:00,mixed
+sms_011655,"Your  account was credited with 26,867EGP on 20-08-2026.",True,26867.29,2026-08-20,income,,2026-08-21T17:50:00+03:00,mixed
+sms_007241,Minimum payment amount is EGP 19092.73 by 27-8.,False,,,,,2025-08-27T03:15:00+03:00,mixed
+sms_011552,"تم تحويل مبلغ 22,345.57EGP إلى حساب آخر بتاريخ 22/09/2026",True,22345.57,2026-09-22,transfer,,2026-09-25T22:52:00+03:00,mixed
+sms_006929,عرض خاص: احصل على خصم عند التسوق لدى TALABAT.,False,,,,,2025-09-02T11:56:00+03:00,mixed
+sms_010842,Cash withdrawal 1656.92EGP from ATM CASH481 on 22/09/2025,True,1656.92,2025-09-22,expense,PHARMACY,2025-09-23T22:35:00+03:00,mixed
+sms_008254,"شراء بقيمةEGP2,000.00 من STARBUCKS بتاريخ 01/05",True,2000,2025-05-01,expense,STARBUCKS,2025-05-02T13:22:00+03:00,mixed
+sms_007295,"Login successful. If this wasn't you, contact customer service.",False,,,,,2025-10-04T04:26:00+03:00,mixed
+sms_004724,تم تحويل مبلغ 150.00EGP إلى حسابك من صيدلية العزبي بتاريخ 1/11/2025,True,150,2025-11-01,income,,2025-11-04T03:45:00+03:00,mixed
+sms_010790,رمز التحقق الخاص بك هو 396813. لا تشارك الرمز مع أي شخص.,False,,,,,2026-05-26T01:03:00+03:00,ar
+sms_005976,تم إيداع مبلغ 200.00 EGP في حساب رقم xxx4412 يوم 10/12/2025,True,200,2025-12-10,income,,2025-12-10T00:57:00+03:00,mixed
+sms_003067,طلبات - purchase amount 1 500.00 EGP - date 5/6,True,1500,2026-06-05,expense,طلبات,2026-06-06T16:20:00+03:00,mixed
+sms_007977,Your OTP is 918854. Do not share this code with anyone.,False,,,,,2025-08-07T05:08:00+03:00,mixed
+sms_006313,تم إرسال مبلغ 250 EGP بتاريخ 17/09/2026 عن طريق التحويل البنكي,True,250,2026-09-17,transfer,,2026-09-18T11:22:00+03:00,mixed
+sms_006465,تم  تنفيذ تحويل بقيمة 483.75 جنيه يوم 21/4,True,483.75,2025-04-21,transfer,,2025-04-21T18:30:00+03:00,ar
+sms_006600,"تم إرسال مبلغ 28,550.20 EGP بتاريخ 18/09 عن طريق التحويل البنكي",True,28550.2,2026-09-18,transfer,,2026-09-21T03:51:00+03:00,mixed
+sms_005167,"POS  transaction: EGP 9027.00 at مكتبة, 22-1",True,9027.0,2025-01-22,expense,مكتبة,2025-01-22T12:48:00+03:00,mixed
+sms_009825,تم تنفيذ تحويل بقيمة 4317.68 جنيه يوم 9-3,True,4317.68,2025-03-09,transfer,,2025-03-09T08:52:00+03:00,ar
+sms_010793,تم الخصم مبلغEGP 434 الة رقم CASH481 PHARMACY يوم 26/06,True,433.75,2025-06-26,expense,PHARMACY,2025-06-27T22:57:00+03:00,mixed
+sms_001054,يمكنك تحويل حتى 258.81 EGP يومياً.,False,,,,,2025-08-24T07:40:00+03:00,mixed
+sms_007956,Your OTP is 374819. Do not share this code with anyone.,False,,,,,2026-01-18T13:12:00+03:00,mixed
+sms_001052,تم تحديث شروط وأحكام الخدمة. لمزيد من التفاصيل قم بزيارة موقع البنك.,False,,,,,2025-06-19T20:21:00+03:00,ar
+sms_002637,تم إيداع 150 جنيه عن طريق التحويل  يوم  25-05-2026,True,150,2026-05-25,income,,2026-05-27T06:51:00+03:00,ar
+sms_004321,تم الآن خصم 2 000.00 egp عند AMAZON يوم 2/3,True,2000,2025-03-02,expense,AMAZON,2025-03-03T14:29:00+03:00,mixed
+sms_005836,تم تنفيذ تحويل بقيمة 16773.17 جنيه يوم 03-JUL-2025,True,16773.17,2025-07-03,transfer,,2025-07-03T17:25:00+03:00,mixed
+sms_004329,تم تحويل مبلغ 750.00 EGP إلى حساب آخر بتاريخ 8/04/2025,True,750,2025-04-08,transfer,,2025-04-11T19:15:00+03:00,mixed
+sms_001807,"تم تحويل مبلغ 9,146.63EGP من حساب رقم xxx9806 فى 04/02/2025 عن طريق التحويل اللحظي",True,9146.63,2025-02-04,transfer,,2025-02-05T14:06:00+03:00,mixed
+sms_007119,"تم إضافة 5,000EGP إلى حسابك بتاريخ 25-05-2026",True,5000,2026-05-25,income,,2026-05-28T04:59:00+03:00,mixed
+sms_006011,تم إضافة 326.78EGP إلى حسابك بتاريخ 17-5,True,326.78,2025-05-17,income,,2025-05-20T13:30:00+03:00,mixed
+sms_004457,Incoming transfer of EGP 1000.00 received on 08-JUL-2025,True,1000,2025-07-08,income,,2025-07-11T20:42:00+03:00,mixed
+sms_004130,تم تنفيذ تحويل بقيمة 420.74 جنيه يوم 08/01,True,420.74,2025-01-08,transfer,,2025-01-08T00:47:00+03:00,ar
+sms_011544,رصيد حسابك الحالي هو 338 EGP.,False,,,,,2025-01-22T22:49:00+03:00,mixed
+sms_006933,تم تحويل مبلغ 15233.24EGP إلى حسابك من ALFA MARKET بتاريخ 14/12/2025,True,15233.24,2025-12-14,income,,2025-12-17T04:43:00+03:00,mixed
+sms_002993,Your card was charged EGP 27967.06 at ALFA MARKET on 25/09/2026,True,27967.06,2026-09-25,expense,ALFA MARKET,2026-09-25T05:23:00+03:00,mixed
+sms_009501,Transfer of EGP 981.64 from account xxx4412 on 12-01,True,981.64,2026-01-12,transfer,,2026-01-13T06:55:00+03:00,mixed
+sms_000292,تم تحويل 317.30EGP إلى BOOKSTORE في 27/08/2025,True,317.3,2025-08-27,transfer,,2025-08-27T15:38:00+03:00,mixed
+sms_005489,عرض  خاص: احصل على خصم عند التسوق لدى مطعم.,False,,,,,2026-04-14T02:13:00+03:00,ar
+sms_003713,You  can transfer up to EGP 200.00 per day.,False,,,,,2026-01-30T21:41:00+03:00,mixed
+sms_002297,"تم الآن خصم 2,631.60 EGP عند PHARMACY يوم 26 NOV 2025",True,2631.6,2025-11-26,expense,PHARMACY,2025-11-29T02:37:00+03:00,mixed
+sms_003116,تم تنفيذ عملية شراء بمبلغ 146.49 جنيه من STARBUCKS في 27/2,True,146.49,2026-02-27,expense,STARBUCKS,2026-02-27T15:27:00+03:00,mixed
+sms_001860,"تم تحويل مبلغ 2,637.54 EGP إلى حساب آخر بتاريخ 15/02/2026",True,2637.54,2026-02-15,transfer,,2026-02-15T01:14:00+03:00,mixed
+sms_000704,"تم  استلام مبلغ 2,161EGP في حسابك بتاريخ 08-10",True,2161.18,2025-10-08,income,,2025-10-09T15:39:00+03:00,mixed
+sms_002784,لم تتم عملية شراء 257.27EGP من ستاربكس.,False,,,,,2025-02-03T04:12:00+03:00,mixed
+sms_011383,AMAZON - purchase amount 204 EGP - date 03 JUL 2025,True,204.44,2025-07-03,expense,AMAZON,2025-07-03T10:08:00+03:00,mixed
+sms_008759,تم استلام مبلغ 750 EGP في حسابك بتاريخ 01-MAY-2025,True,750,2025-05-01,income,,2025-05-03T23:26:00+03:00,mixed
+sms_007985,"POS  transaction: EGP 1,562.85 at متجر إلكترونيات, 30 JUL 2026",True,1562.85,2026-07-30,expense,متجر إلكترونيات,2026-07-31T08:58:00+03:00,mixed
+sms_007414,"تم تنفيذ تحويل بقيمة 5,000.00 جنيه يوم 2/5",True,5000,2025-05-02,transfer,,2025-05-04T10:01:00+03:00,ar
+sms_009905,Incoming transfer ofEGP 5000.00 received on 14/6,True,5000,2026-06-14,income,,2026-06-15T01:24:00+03:00,mixed
+sms_006724,تم تنفيذ تحويل بقيمة 150 جنيه يوم 31 JAN 2025,True,150,2025-01-31,transfer,,2025-02-03T15:20:00+03:00,mixed
+sms_006768,"POS transaction: EGP 11 872.52 at طلبات, 28/5/2025",True,11872.52,2025-05-28,expense,طلبات,2025-05-30T10:02:00+03:00,mixed
+sms_000109,"Transfer of EGP 1,500.00 from account xxx9806 on 31/08/2026",True,1500,2026-08-31,transfer,,2026-09-01T20:43:00+03:00,mixed
+sms_000673,ستاربكس - purchase amount 250.00 EGP - date 1/12/2025,True,250,2025-12-01,expense,ستاربكس,2025-12-03T04:59:00+03:00,mixed
+sms_000480,تم إضافة 215.07EGP إلى حسابك بتاريخ 24/06,True,215.07,2026-06-24,income,,2026-06-24T10:09:00+03:00,mixed
+sms_005317,"Minimum payment amount is EGP 8,131.66 by 21 APR 2025.",False,,,,,2025-04-21T15:02:00+03:00,mixed
+sms_006953,Purchase  attempt of EGP 750.00 at كارفور was declined.,False,,,,,2025-08-28T09:16:00+03:00,mixed
+sms_000226,Special offer: enjoy discounts at صيدلية العزبي.,False,,,,,2026-09-18T08:20:00+03:00,mixed
+sms_008333,Your card was charged EGP 150 at نون on 09 JAN 2025,True,150,2025-01-09,expense,نون,2025-01-11T22:58:00+03:00,mixed
+sms_000848,تم تحويل 45.32EGP إلى ALFA MARKET في 18-01,True,45.32,2026-01-18,transfer,,2026-01-19T14:41:00+03:00,mixed
+sms_003300,"POS transaction:EGP 10,410 at EL DORADO, 6/7",True,10409.69,2026-07-06,expense,EL DORADO,2026-07-06T08:43:00+03:00,mixed
+sms_003280,تم  سحب مبلغ 2000 EGP من ماكينة ATM772 يوم 26/11,True,2000,2025-11-26,expense,ALFA MARKET,2025-11-26T15:44:00+03:00,mixed
+sms_004800,تم  تحويل 102.59EGP إلى SPOTIFY في 10/01,True,102.59,2026-01-10,transfer,,2026-01-10T20:37:00+03:00,mixed
+sms_002692,Security alert: never share your password or PIN.,False,,,,,2026-06-03T13:06:00+03:00,mixed
+sms_009201,Debit alert: 225.17 EGP was charged at مطعم on 13-04-2026.,True,225.17,2026-04-13,expense,مطعم,2026-04-13T17:12:00+03:00,mixed
+sms_001040,"Incoming transfer of EGP 15,229 received on 14-JUN-2025",True,15228.76,2025-06-14,income,,2025-06-14T12:26:00+03:00,mixed
+sms_000867,"تم الآن خصم 2,000.00 egp عند طلبات يوم 31/12/2025",True,2000,2025-12-31,expense,طلبات,2025-12-31T00:28:00+03:00,mixed
+sms_000180,شراء بقيمة EGP250 من ستاربكس بتاريخ 31/10,True,250,2025-10-31,expense,ستاربكس,2025-10-31T18:11:00+03:00,mixed
+sms_008249,Credit alert: EGP 62.12 has been credited to your account on 25 DEC 2025,True,62.12,2025-12-25,income,,2025-12-27T05:39:00+03:00,mixed
+sms_001805,تم استلام مبلغ 549 EGP في حسابك بتاريخ 23/07/2026,True,549.44,2026-07-23,income,,2026-07-24T14:10:00+03:00,mixed
+sms_004043,"تم إيداع 6,770.83 جنيه عن طريق التحويل يوم 13/5/2026",True,6770.83,2026-05-13,income,,2026-05-14T12:28:00+03:00,ar
+sms_006065,"Outgoing transfer amountEGP 371.91, date 16/5/2025",True,371.91,2025-05-16,transfer,,2025-05-17T19:33:00+03:00,mixed
+sms_007557,تم إضافة 312EGP إلى حسابك بتاريخ 17-05,True,312.18,2026-05-17,income,,2026-05-19T14:48:00+03:00,mixed
+sms_005758,Transfer of EGP 469.01 from account xxx7721 on 28-8,True,469.01,2025-08-28,transfer,,2025-08-31T09:33:00+03:00,mixed
+sms_000155,تم استلام مبلغ 146.40 EGP في حسابك بتاريخ 17/04/2026,True,146.4,2026-04-17,income,,2026-04-18T14:08:00+03:00,mixed
+sms_011474,Instant transfer: 275 EGP on 09/07,True,275.2,2026-07-09,transfer,,2026-07-09T02:39:00+03:00,mixed
+sms_011737,Debit alert: 351.86EGP was charged at السوبر ماركت on 14/01/2025.,True,351.86,2025-01-14,expense,السوبر ماركت,2025-01-14T09:44:00+03:00,mixed
+sms_002744,Your  e-statement is now available.,False,,,,,2025-02-10T18:18:00+03:00,mixed
+sms_005763,رصيد حسابك الحالي هو 980.27 EGP.,False,,,,,2025-12-04T09:47:00+03:00,mixed
+sms_003562,تم خصم مبلغ 200.00EGP من حساب رقم xxx1188 بتاريخ 17/08/2025,True,200,2025-08-17,expense,صيدلية,2025-08-17T05:21:00+03:00,mixed
+sms_003371,تنبيه أمني: لا تشارك كلمة المرور أو الرقم السري مع أي شخص.,False,,,,,2025-12-17T18:21:00+03:00,ar
+sms_006558,رمز التحقق الخاص بك هو 923701. لا تشارك الرمز مع أي شخص.,False,,,,,2026-08-08T23:52:00+03:00,ar
+sms_009737,نون - purchase amount 2000 EGP - date 20/11,True,2000,2025-11-20,expense,نون,2025-11-23T09:11:00+03:00,mixed
+sms_000720,"تم تحويل مبلغ 2,000EGP إلى حسابك من UBER بتاريخ 09-JAN-2025",True,2000,2025-01-09,income,,2025-01-09T11:39:00+03:00,mixed
+sms_004404,Cash withdrawal 250 EGP from ATM BOAW113 on 26/07/2025,True,250,2025-07-26,expense,UBER,2025-07-26T07:03:00+03:00,mixed
+sms_007906,"تم إضافة 5,000EGP إلى حسابك بتاريخ 11-09-2025",True,5000,2025-09-11,income,,2025-09-14T23:56:00+03:00,mixed
+sms_008614,تم  الآن خصم 1500 EGP عند صيدلية يوم 11-10-2025,True,1500,2025-10-11,expense,صيدلية,2025-10-11T05:19:00+03:00,mixed
+sms_008099,تم تنفيذ تحويل بقيمة 1158.33 جنيه يوم 5-9,True,1158.33,2026-09-05,transfer,,2026-09-05T22:01:00+03:00,ar
+sms_011837,Transfer of EGP 2 172.60 from account xxxx9034 on 21-MAR-2025,True,2172.6,2025-03-21,transfer,,2025-03-22T23:47:00+03:00,mixed
+sms_010831,"تم تحويل مبلغ 14,640.84EGP من حساب رقم xxx9806 فى 17-06 عن طريق التحويل اللحظي",True,14640.84,2026-06-17,transfer,,2026-06-17T20:36:00+03:00,mixed
+sms_000174,Purchase attempt of EGP 100 at UBER was declined.,False,,,,,2025-10-14T15:22:00+03:00,mixed
+sms_005233,"POS transaction: EGP 200.00 at متجر إلكترونيات, 20/09",True,200,2026-09-20,expense,متجر إلكترونيات,2026-09-20T00:26:00+03:00,mixed
+sms_010696,تم  إضافة 200.00EGP إلى حسابك بتاريخ 08/01,True,200,2026-01-08,income,,2026-01-09T10:36:00+03:00,mixed
+sms_009699,"تم الخصم مبلغEGP 4,214.21 الة رقم BOAW746 SPOTIFY يوم 06-05-2025",True,4214.21,2025-05-06,expense,SPOTIFY,2025-05-07T05:18:00+03:00,mixed
+sms_001813,Purchase attempt ofEGP 76.44 at كارفور was declined.,False,,,,,2026-04-10T06:08:00+03:00,mixed
+sms_006758,"تم تحويل مبلغ 1,000.00EGP إلى حساب آخر بتاريخ 8/03/2025",True,1000,2025-03-08,transfer,,2025-03-08T04:13:00+03:00,mixed
+sms_002171,Incoming transfer of EGP 1000.00 received on 11/7,True,1000,2025-07-11,income,,2025-07-12T10:40:00+03:00,mixed
+sms_007083,"Outgoing transfer amount EGP 9,666, date 11-8",True,9666.11,2025-08-11,transfer,,2025-08-12T01:31:00+03:00,mixed
+sms_003931,بطاقتك ستنتهي صلاحيتها قريباً، يرجى تجديدها.,False,,,,,2025-11-12T00:54:00+03:00,ar
+sms_007887,"تم الخصم مبلغEGP 13,126 الة رقم CASH481 أوبر يوم 15 AUG 2026",True,13125.56,2026-08-15,expense,أوبر,2026-08-15T10:55:00+03:00,mixed
+sms_006706,شراء بقيمة EGP750.00 من NETFLIX بتاريخ 5/9/2026,True,750,2026-09-05,expense,NETFLIX,2026-09-05T05:10:00+03:00,mixed
+sms_007250,Credit alert: EGP 150 has been credited to your account on 11 MAY 2026,True,150,2026-05-11,income,,2026-05-12T18:34:00+03:00,mixed
+sms_011937,تم  خصم مبلغ 750.00EGP من حساب رقم xxx9806 بتاريخ 11 AUG 2025,True,750,2025-08-11,expense,AMAZON,2025-08-12T14:10:00+03:00,mixed
+sms_008140,"Your card was charged EGP 5,000.00 at طلبات on 20/8/2026",True,5000,2026-08-20,expense,طلبات,2026-08-20T01:39:00+03:00,mixed
+sms_003669,Your card was chargedEGP 100.00 at السوبر ماركت on 2/02/2025,True,100,2025-02-02,expense,السوبر ماركت,2025-02-05T20:40:00+03:00,mixed
+sms_000966,رمز التحقق الخاص بك هو 832778. لا تشارك الرمز مع أي شخص.,False,,,,,2026-03-29T02:07:00+03:00,ar
+sms_007136,شراء بقيمة EGP1000 من طلبات بتاريخ 31/05,True,1000,2025-05-31,expense,طلبات,2025-05-31T21:56:00+03:00,mixed
+sms_005478,تنبيه أمني: لا تشارك كلمة المرور أو الرقم السري مع أي شخص.,False,,,,,2026-05-21T04:32:00+03:00,ar
+sms_009997,"تم  تنفيذ عملية شراء بمبلغ 13,258.29 جنيه من مطعم في 30-09-2025",True,13258.29,2025-09-30,expense,مطعم,2025-10-01T15:42:00+03:00,ar
+sms_002546,تم سحب مبلغ 310.88EGP من ماكينة BOAW746  يوم  10/1/2025,True,310.88,2025-01-10,expense,ماكدونالدز,2025-01-10T08:16:00+03:00,mixed
+sms_011813,تم تنفيذ عملية شراء بمبلغ 500.00 جنيه من NOON في 5/2,True,500,2025-02-05,expense,NOON,2025-02-05T00:03:00+03:00,mixed
+sms_010381,"تم إرسال مبلغ 4,514EGP بتاريخ 12-04-2026 عن طريق التحويل البنكي",True,4513.72,2026-04-12,transfer,,2026-04-12T00:28:00+03:00,mixed
+sms_002685,"Outgoing transfer amount EGP 1,000, date 23 JUL 2026",True,1000,2026-07-23,transfer,,2026-07-23T19:08:00+03:00,mixed
+sms_006683,The attempted purchase of EGP 50.00 at TALABAT was not completed.,False,,,,,2025-09-19T01:46:00+03:00,mixed
+sms_009822,تم سحب مبلغ 972.11EGP من ماكينة ALXB219  يوم  22-9,True,972.11,2026-09-22,expense,VOODOO,2026-09-22T22:58:00+03:00,mixed
+sms_006738,"تم تحويل مبلغ 1,000EGP من حساب رقم xxx9806 فى 2/2/2025 عن طريق التحويل اللحظي",True,1000,2025-02-02,transfer,,2025-02-02T13:13:00+03:00,mixed
+sms_002072,تم استلام مبلغ 591.46 EGP في حسابك بتاريخ 25/11/2025,True,591.46,2025-11-25,income,,2025-11-27T02:42:00+03:00,mixed
+sms_005668,رمز التحقق الخاص بك هو 640814. لا تشارك الرمز مع أي شخص.,False,,,,,2026-07-05T05:55:00+03:00,ar
+sms_010403,تم رفض عملية شراء بقيمة 2300.10 EGP لدى طلبات.,False,,,,,2026-01-22T16:42:00+03:00,mixed
+sms_007686,"Outgoing transfer amount EGP 150.00, date 01/04/2026",True,150,2026-04-01,transfer,,2026-04-01T08:27:00+03:00,mixed
+sms_006111,"تم خصم مبلغ 2,000EGP من حساب رقم xxxx9034 بتاريخ 9/11/2025",True,2000,2025-11-09,expense,MCDONALDS,2025-11-10T18:21:00+03:00,mixed
+sms_010433,تم رفض عملية شراء بقيمة 46.56EGP لدى نون.,False,,,,,2025-12-07T21:29:00+03:00,mixed
+sms_010483,رمز التحقق الخاص بك هو 395783. لا تشارك الرمز مع أي شخص.,False,,,,,2025-12-24T05:18:00+03:00,ar
+sms_007663,"Incoming transfer of EGP 6,102.40 received on 16-8",True,6102.4,2025-08-16,income,,2025-08-19T17:56:00+03:00,mixed
+sms_004373,شراء بقيمة EGP38.92 من CARREFOUR بتاريخ 16/4/2025,True,38.92,2025-04-16,expense,CARREFOUR,2025-04-17T17:37:00+03:00,mixed
+sms_010363,كشف الحساب الإلكتروني الخاص بك متاح الآن.,False,,,,,2025-03-24T17:25:00+03:00,ar
+sms_000192,"Outgoing  transfer amount EGP 50.00, date 4/1",True,50,2026-01-04,transfer,,2026-01-04T16:33:00+03:00,mixed
+sms_001654,"تم خصم مبلغ 2,626.76EGP من حساب رقم xxx9806 بتاريخ 25/01/2026",True,2626.76,2026-01-25,expense,NETFLIX,2026-01-25T22:49:00+03:00,mixed
+sms_000819,Debit alert: 50.00 EGP was charged at مكتبة on 18/05.,True,50,2026-05-18,expense,مكتبة,2026-05-20T20:25:00+03:00,mixed
+sms_002119,Purchase attempt of EGP 13912.71 at CHILL OUT ALTAQA was declined.,False,,,,,2025-04-30T08:56:00+03:00,mixed
+sms_009669,"شراء بقيمة EGP23,907.44 من مطعم بتاريخ 22-04-2026",True,23907.44,2026-04-22,expense,مطعم,2026-04-23T21:24:00+03:00,mixed
+sms_010495,رصيد حسابك الحالي هو 275.09 EGP.,False,,,,,2026-06-27T16:26:00+03:00,mixed
+sms_006058,"تم إضافة 2,985.21egp إلى حسابك بتاريخ 08 MAR 2026",True,2985.21,2026-03-08,income,,2026-03-08T05:10:00+03:00,mixed
+sms_003239,Your account was credited with 500.00 EGP on 20-06-2025.,True,500,2025-06-20,income,,2025-06-22T19:34:00+03:00,mixed
+sms_010054,مرحباً بك في الخدمة المصرفية عبر الهاتف المحمول.,False,,,,,2025-03-26T09:04:00+03:00,ar
+sms_000242,Your card was charged EGP 727.87 at CHILL OUT ALTAQA on 6/12,True,727.87,2025-12-06,expense,CHILL OUT ALTAQA,2025-12-06T11:13:00+03:00,mixed
+sms_000431,"Credit alert: EGP 23,720.76 has been credited to your account on 08-11-2025",True,23720.76,2025-11-08,income,,2025-11-09T09:51:00+03:00,mixed
+sms_003145,تم خصم مبلغ 496.84EGP من حساب رقم xxx7721 بتاريخ 28 MAY 2025,True,496.84,2025-05-28,expense,ستاربكس,2025-05-29T15:26:00+03:00,mixed
+sms_011862,Your daily transaction limit has been changed to EGP 22 748.00.,False,,,,,2025-04-06T22:59:00+03:00,mixed
+sms_002015,تم إيداع 745.06 جنيه عن طريق التحويل يوم 13/2,True,745.06,2026-02-13,income,,2026-02-16T15:18:00+03:00,ar
+sms_004618,Incoming transfer ofEGP 11 217.71 received on 31-07-2026,True,11217.71,2026-07-31,income,,2026-07-31T22:37:00+03:00,mixed
+sms_004310,تم استلام مبلغ 17 429.99 EGP في حسابك بتاريخ 15-11,True,17429.99,2025-11-15,income,,2025-11-17T13:19:00+03:00,mixed
+sms_004579,تم تحويل مبلغ 250 EGP إلى حساب آخر بتاريخ 12/07/2026,True,250,2026-07-12,transfer,,2026-07-14T06:58:00+03:00,mixed
+sms_002731,Debit alert: 150.00 EGP was charged at SPOTIFY on 28 AUG 2026.,True,150,2026-08-28,expense,SPOTIFY,2026-08-31T12:07:00+03:00,mixed
+sms_010658,تم تحويل مبلغ 312.73EGP من حساب رقم xxx2147 فى 02-03 عن طريق التحويل اللحظي,True,312.73,2026-03-02,transfer,,2026-03-02T20:21:00+03:00,mixed
+sms_011623,"Outgoing transfer amount EGP 4,436.89, date 10-MAY-2025",True,4436.89,2025-05-10,transfer,,2025-05-10T10:44:00+03:00,mixed
+sms_000037,Transfer of EGP 750.00 from account xxx4412 on 19/3,True,750,2025-03-19,transfer,,2025-03-19T21:04:00+03:00,mixed
+sms_003844,"تم إرسال مبلغ 24,232.16 EGP بتاريخ 8/9/2026 عن طريق التحويل البنكي",True,24232.16,2026-09-08,transfer,,2026-09-09T18:58:00+03:00,mixed
+sms_010974,"تم تحويل مبلغ 2,000.00 EGP إلى حساب آخر بتاريخ 01-06",True,2000,2025-06-01,transfer,,2025-06-01T01:18:00+03:00,mixed
+sms_008656,تم إيداع مبلغ 1143EGP في حساب رقم xxx2147  يوم  4/8/2026,True,1143.48,2026-08-04,income,,2026-08-04T03:16:00+03:00,mixed
+sms_007725,"Your card was charged EGP 4,370.82 at طلبات on 21-04-2026",True,4370.82,2026-04-21,expense,طلبات,2026-04-22T08:39:00+03:00,mixed
+sms_010293,تم الخصم مبلغEGP 150.00 الة رقم BOAW746 STARBUCKS يوم 09-06,True,150,2026-06-09,expense,STARBUCKS,2026-06-09T04:16:00+03:00,mixed
+sms_000746,Credit alert: EGP 332.23 has been credited to your account on 22-01,True,332.23,2025-01-22,income,,2025-01-22T04:41:00+03:00,mixed
+sms_010507,تم تحويل مبلغ 250.00EGP من حساب رقم xxx7721 فى 17-FEB-2025 عن طريق التحويل اللحظي,True,250,2025-02-17,transfer,,2025-02-17T20:45:00+03:00,mixed
+sms_006682,Welcome to mobile banking.,False,,,,,2026-08-10T19:15:00+03:00,mixed
+sms_004985,"متجر إلكترونيات - purchase amount 21,746.92 EGP - date 11-MAR-2026",True,21746.92,2026-03-11,expense,متجر إلكترونيات,2026-03-11T11:21:00+03:00,mixed
+sms_007784,تم  تنفيذ تحويل بقيمة 100.00 جنيه يوم 3/4,True,100,2025-04-03,transfer,,2025-04-03T03:02:00+03:00,ar
+sms_007187,Welcome  to mobile banking.,False,,,,,2026-02-19T09:51:00+03:00,mixed
+sms_000685,تم رفض عملية شراء بقيمة 22 847.72 EGP لدى VOODOO.,False,,,,,2025-07-15T06:07:00+03:00,mixed
+sms_003907,Your e-statement is now available.,False,,,,,2025-09-27T11:54:00+03:00,mixed
+sms_003967,"تم تحويل مبلغ 11,228.15EGP إلى حسابك من ALFA MARKET بتاريخ 19-01",True,11228.15,2025-01-19,income,,2025-01-19T10:33:00+03:00,mixed
+sms_003515,تم إضافة 24745.93EGP إلى حسابك بتاريخ 3-4,True,24745.93,2025-04-03,income,,2025-04-06T04:37:00+03:00,mixed
+sms_007421,Cash withdrawal 4321 EGP from ATM ALXB219 on 15/09,True,4321.1,2026-09-15,expense,SPOTIFY,2026-09-16T02:02:00+03:00,mixed
+sms_009428,The attempted purchase of EGP 452.47 at أمازون was not completed.,False,,,,,2025-01-22T21:58:00+03:00,mixed
+sms_002618,تم تحويل مبلغ 500.00EGP إلى حسابك من متجر إلكترونيات بتاريخ 8/2/2026,True,500,2026-02-08,income,,2026-02-11T17:14:00+03:00,mixed
+sms_006450,رمز التحقق الخاص بك هو 376168. لا تشارك الرمز مع أي شخص.,False,,,,,2025-04-18T08:23:00+03:00,ar
+sms_005689,تم تنفيذ عملية شراء بمبلغ 103 جنيه من TALABAT في 23-09,True,102.77,2026-09-23,expense,TALABAT,2026-09-26T08:04:00+03:00,mixed
+sms_011139,"Outgoing transfer amount EGP 5,000, date 1/09/2025",True,5000,2025-09-01,transfer,,2025-09-02T18:58:00+03:00,mixed
+sms_008525,تم  إضافة 3123egp إلى حسابك بتاريخ 20-FEB-2025,True,3122.82,2025-02-20,income,,2025-02-22T19:35:00+03:00,mixed
+sms_009440,تم إرسال مبلغ 26769 EGP بتاريخ 19/04/2026 عن طريق التحويل البنكي,True,26768.53,2026-04-19,transfer,,2026-04-22T04:04:00+03:00,mixed
+sms_008976,تم إضافة 750EGP إلى حسابك بتاريخ 16 MAY 2026,True,750,2026-05-16,income,,2026-05-17T21:23:00+03:00,mixed
+sms_007322,Your daily transaction limit has been changed to EGP 250.00.,False,,,,,2026-04-17T12:45:00+03:00,mixed
+sms_011277,"تم خصم مبلغ 1,500EGP من حساب رقم xxx7721 بتاريخ 17 APR 2026",True,1500,2026-04-17,expense,CHILL OUT ALTAQA,2026-04-17T18:41:00+03:00,mixed
+sms_009009,تم تحويل مبلغ 202EGP إلى حسابك من كارفور بتاريخ 06/02,True,202.5,2025-02-06,income,,2025-02-06T14:38:00+03:00,mixed
+sms_008631,"تم تنفيذ تحويل بقيمة 2,000.00 جنيه يوم 11 FEB 2025",True,2000,2025-02-11,transfer,,2025-02-11T16:40:00+03:00,mixed
+sms_001578,Purchase  attempt of EGP 141.17 at ماكدونالدز was declined.,False,,,,,2026-05-28T19:26:00+03:00,mixed
+sms_002669,تم سحب مبلغ 2000 EGP من ماكينة CASH481 يوم 20-03,True,2000,2026-03-20,expense,MCDONALDS,2026-03-21T10:54:00+03:00,mixed
+sms_010467,Transfer of EGP 750.00 was declined due to insufficient funds.,False,,,,,2025-11-12T19:31:00+03:00,mixed
+sms_004238,Special offer: enjoy discounts at طلبات.,False,,,,,2026-05-11T07:29:00+03:00,mixed
+sms_002680,تم إرسال مبلغ 454.37 EGP بتاريخ 08/01 عن طريق التحويل البنكي,True,454.37,2025-01-08,transfer,,2025-01-09T11:58:00+03:00,mixed
+sms_003522,تم تنفيذ تحويل بقيمة 3342.70 جنيه  يوم  30/4/2026,True,3342.7,2026-04-30,transfer,,2026-05-03T04:11:00+03:00,ar
+sms_001047,Cash withdrawal 98.50 EGP from ATM CASH481 on 25/07,True,98.5,2026-07-25,expense,NETFLIX,2026-07-27T08:37:00+03:00,mixed
+sms_002677,شراء بقيمة EGP750.00 من السوبر ماركت بتاريخ 16-JAN-2025,True,750,2025-01-16,expense,السوبر ماركت,2025-01-17T19:31:00+03:00,mixed
+sms_006537,Please update your personal information through the official banking app.,False,,,,,2026-05-15T21:45:00+03:00,mixed
+sms_005330,Credit alert:EGP 190 has been credited to your account on 15/07,True,190.44,2025-07-15,income,,2025-07-16T23:47:00+03:00,mixed
+sms_009977,تم تنفيذ تحويل بقيمة 1500.00 جنيه يوم 02/02,True,1500,2026-02-02,transfer,,2026-02-03T03:31:00+03:00,ar
+sms_004384,"A fee ofEGP 13,931.44 will apply starting 24-7.",False,,,,,2025-07-24T13:46:00+03:00,mixed
+sms_010169,تم تحويل مبلغ 2123EGP من حساب رقم xxxx9034 فى 19-02-2026 عن طريق التحويل اللحظي,True,2122.67,2026-02-19,transfer,,2026-02-20T06:40:00+03:00,mixed
+sms_010722,تم إيداع 100.04 جنيه عن طريق التحويل يوم 14-5,True,100.04,2025-05-14,income,,2025-05-14T20:45:00+03:00,ar
+sms_001592,"POS transaction: EGP 1000 at NETFLIX, 10-01",True,1000,2025-01-10,expense,NETFLIX,2025-01-11T09:40:00+03:00,mixed
+sms_010397,تم الآن خصم 500.00 EGP عند AMAZON يوم 7/06/2025,True,500,2025-06-07,expense,AMAZON,2025-06-08T07:55:00+03:00,mixed
+sms_008452,Transfer of EGP 4506 from account xxx7721 on 14-AUG-2026,True,4505.6,2026-08-14,transfer,,2026-08-16T07:10:00+03:00,mixed
+sms_000925,"Incoming transfer ofEGP 1,239.20 received on 01-06-2026",True,1239.2,2026-06-01,income,,2026-06-02T19:14:00+03:00,mixed
+sms_003014,تم تحويل مبلغ 500EGP إلى حسابك من EL DORADO بتاريخ 19 JUN 2026,True,500,2026-06-19,income,,2026-06-20T22:03:00+03:00,mixed
+sms_005450,تم تنفيذ تحويل بقيمة 18030 جنيه يوم 22-AUG-2026,True,18030.1,2026-08-22,transfer,,2026-08-25T14:15:00+03:00,mixed
+sms_010695,متجر إلكترونيات - purchase amount 150 EGP - date 26/01/2026,True,150,2026-01-26,expense,متجر إلكترونيات,2026-01-27T14:10:00+03:00,mixed
+sms_002617,يرجى تحديث بياناتك الشخصية من خلال تطبيق البنك.,False,,,,,2026-06-26T01:01:00+03:00,ar
+sms_007815,تم تنفيذ عملية شراء بمبلغ 150 جنيه من مكتبة في 19-2,True,150.15,2025-02-19,expense,مكتبة,2025-02-20T21:48:00+03:00,ar
+sms_007959,Your  card is expiring soon. Please renew it.,False,,,,,2026-03-07T17:05:00+03:00,mixed
+sms_011096,"لم تتم عملية شراء 3,066.70 EGP من CHILL OUT ALTAQA.",False,,,,,2025-03-24T17:55:00+03:00,mixed
+sms_001292,Purchase attempt of EGP 250 at STARBUCKS was declined.,False,,,,,2026-01-28T21:57:00+03:00,mixed
+sms_002609,"Debit alert: 1,500.00 EGP was charged at ALFA MARKET on 27/8/2026.",True,1500,2026-08-27,expense,ALFA MARKET,2026-08-27T20:33:00+03:00,mixed
+sms_004882,"Incoming  transfer ofegp 26,617.23 received on 24/1",True,26617.23,2026-01-24,income,,2026-01-27T14:48:00+03:00,mixed
+sms_004835,Debit alert: 179.10 EGP was charged at محطة بنزين on 6/05/2026.,True,179.1,2026-05-06,expense,محطة بنزين,2026-05-06T00:32:00+03:00,mixed
+sms_008592,Your service terms and conditions have been updated.,False,,,,,2025-05-08T09:33:00+03:00,mixed
+sms_004270,تم إرسال مبلغ 101.97 EGP بتاريخ 16/07/2025 عن طريق التحويل البنكي,True,101.97,2025-07-16,transfer,,2025-07-16T11:48:00+03:00,mixed
+sms_011221,Your  service terms and conditions have been updated.,False,,,,,2025-10-09T05:47:00+03:00,mixed
+sms_001185,عرض  خاص: احصل على خصم عند التسوق لدى مطعم.,False,,,,,2025-12-30T07:56:00+03:00,ar
+sms_004940,Welcome to mobile banking.,False,,,,,2025-05-05T10:18:00+03:00,mixed
+sms_004654,شراء بقيمةEGP284.24 من مطعم بتاريخ 21/2,True,284.24,2025-02-21,expense,مطعم,2025-02-24T15:28:00+03:00,mixed
+sms_001593,تنبيه أمني: لا تشارك كلمة المرور أو الرقم السري مع أي شخص.,False,,,,,2025-02-07T01:39:00+03:00,ar
+sms_006731,Incoming transfer ofEGP 3950.10 received on 29-4,True,3950.1,2026-04-29,income,,2026-05-02T20:51:00+03:00,mixed
+sms_003518,تم تحويل مبلغ 500.00EGP من حساب رقم xxx2147 فى 22-07 عن طريق التحويل اللحظي,True,500,2026-07-22,transfer,,2026-07-22T00:55:00+03:00,mixed
+sms_002354,"A fee of EGP 11,972 will apply starting 8/02/2026.",False,,,,,2026-02-08T14:08:00+03:00,mixed
+sms_004441,شراء بقيمة EGP469.72 من STARBUCKS بتاريخ 24/04,True,469.72,2025-04-24,expense,STARBUCKS,2025-04-24T06:35:00+03:00,mixed
+sms_007721,تم الخصم مبلغEGP 431.82 الة رقم ATM772 متجر إلكترونيات يوم 06-DEC-2025,True,431.82,2025-12-06,expense,متجر إلكترونيات,2025-12-06T01:59:00+03:00,mixed
+sms_000103,"For banking assistance, please contact customer service.",False,,,,,2026-09-15T20:20:00+03:00,mixed
+sms_001939,Your e-statement is now available.,False,,,,,2025-11-08T19:25:00+03:00,mixed
+sms_009450,تم إيداع 1 000.00 جنيه عن طريق التحويل يوم 8/07/2025,True,1000,2025-07-08,income,,2025-07-08T23:03:00+03:00,ar
+sms_005920,تم تحويل مبلغ 42.13EGP من حساب رقم xxx7721 فى 13/07/2025 عن طريق التحويل اللحظي,True,42.13,2025-07-13,transfer,,2025-07-14T15:12:00+03:00,mixed
+sms_009626,تنبيه أمني: لا تشارك كلمة المرور أو الرقم السري مع أي شخص.,False,,,,,2025-05-08T10:58:00+03:00,ar
+sms_000225,Your service terms and conditions have been updated.,False,,,,,2025-03-10T18:22:00+03:00,mixed
+sms_004536,"Transfer ofEGP 12,996.93 from account xxx9806 on 08 MAR 2025",True,12996.93,2025-03-08,transfer,,2025-03-11T19:38:00+03:00,mixed
+sms_003148,تم الخصم مبلغEGP 152 الة رقم ATM772 PHARMACY يوم 29/01,True,151.62,2025-01-29,expense,PHARMACY,2025-02-01T16:18:00+03:00,mixed
+sms_008832,Transfer ofEGP 200 from account xxxx9034 on 27/01,True,200,2025-01-27,transfer,,2025-01-28T22:45:00+03:00,mixed
+sms_007739,شراء بقيمة EGP333 من طلبات بتاريخ 15-6,True,332.69,2026-06-15,expense,طلبات,2026-06-17T07:35:00+03:00,mixed
+sms_007213,"Credit alert: EGP 4,012.54 has been credited to your account on 6/08/2025",True,4012.54,2025-08-06,income,,2025-08-07T17:45:00+03:00,mixed
+sms_011173,Incoming transfer of EGP 10390.33 received on 25-9,True,10390.33,2026-09-25,income,,2026-09-26T21:21:00+03:00,mixed
+sms_009876,Debit alert: 150EGP was charged at نون on 28/07.,True,150,2025-07-28,expense,نون,2025-07-28T22:27:00+03:00,mixed
+sms_000872,تم خصم مبلغ 83EGP من حساب رقم xxx2147 بتاريخ 16/7,True,82.83,2026-07-16,expense,صيدلية العزبي,2026-07-17T22:30:00+03:00,mixed
+sms_006027,Your OTP is 708938. Do not share this code with anyone.,False,,,,,2026-04-10T00:13:00+03:00,mixed
+sms_002657,تم استلام مبلغ 843.36 EGP في حسابك بتاريخ 18/10/2025,True,843.36,2025-10-18,income,,2025-10-19T16:00:00+03:00,mixed
+sms_002291,"Your account was credited with 23,801 EGP on 19/12/2025.",True,23800.76,2025-12-19,income,,2025-12-19T15:08:00+03:00,mixed
+sms_009855,رصيد حسابك الحالي هو 1 372.93 EGP.,False,,,,,2026-05-06T01:22:00+03:00,mixed
+sms_011989,Your account was credited with 335.07EGP on 15/9.,True,335.07,2026-09-15,income,,2026-09-17T11:23:00+03:00,mixed
+sms_008179,"تم تحويل 27,769EGP إلى NETFLIX في 30/3/2025",True,27769.01,2025-03-30,transfer,,2025-03-31T14:18:00+03:00,mixed
+sms_006510,سيتم إيقاف البطاقة مؤقتاً بعد عدة محاولات دخول فاشلة.,False,,,,,2026-07-11T00:30:00+03:00,ar
+sms_005542,Cash withdrawal 194.87 EGP from ATM BOAW113 on 11/04/2025,True,194.87,2025-04-11,expense,CARREFOUR,2025-04-12T19:51:00+03:00,mixed
+sms_002764,تم تنفيذ تحويل بقيمة 217.21 جنيه يوم 14/10,True,217.21,2025-10-14,transfer,,2025-10-14T19:08:00+03:00,ar
+sms_008131,مرحباً بك في الخدمة المصرفية عبر الهاتف المحمول.,False,,,,,2025-06-07T07:36:00+03:00,ar
+sms_011682,"Cash  withdrawal 1,808.79 EGP from ATM BOAW113 on 16/12",True,1808.79,2025-12-16,expense,TALABAT,2025-12-16T04:36:00+03:00,mixed
+sms_000724,The attempted purchase of EGP 1000.00 at VOODOO was not completed.,False,,,,,2026-07-01T23:36:00+03:00,mixed
+sms_007736,تم إيداع 444 جنيه عن طريق التحويل يوم 24/06,True,444.4,2025-06-24,income,,2025-06-25T19:40:00+03:00,ar
+sms_002174,الحد الأدنى للدفع هو 150 EGP قبل يوم 09-MAR-2025.,False,,,,,2025-03-09T03:46:00+03:00,mixed
+sms_009076,"Outgoing transfer amount EGP 50.00, date 02-08",True,50,2026-08-02,transfer,,2026-08-02T15:10:00+03:00,mixed
+sms_006193,تم تنفيذ عملية شراء بمبلغ 9527 جنيه من NOON في 28-05-2025,True,9527.09,2025-05-28,expense,NOON,2025-05-29T08:19:00+03:00,mixed
+sms_008202,طلبات - purchase amount 16241.78 EGP - date 9/8,True,16241.78,2026-08-09,expense,طلبات,2026-08-10T04:29:00+03:00,mixed
+sms_006214,Cash withdrawal 2 000.00 EGP from ATM CASH481 on 1-2,True,2000,2025-02-01,expense,SPOTIFY,2025-02-02T17:30:00+03:00,mixed
+sms_006199,تم إيداع مبلغ 440.34EGP في حساب رقم xxx9806 يوم 9-4,True,440.34,2026-04-09,income,,2026-04-09T13:34:00+03:00,mixed
+sms_002914,تم خصم مبلغ 327.12EGP من حساب رقم xxx1188 بتاريخ 10-5,True,327.12,2025-05-10,expense,NETFLIX,2025-05-10T20:52:00+03:00,mixed
+sms_007767,Your account was credited with 4319 EGP on 22/06.,True,4319.19,2025-06-22,income,,2025-06-23T02:35:00+03:00,mixed
+sms_003202,"تم سحب مبلغ 29,270 egp من ماكينة ATM772 يوم 23/06/2026",True,29270.36,2026-06-23,expense,نون,2026-06-23T03:38:00+03:00,mixed
+sms_007327,تم خصم مبلغ 100.00EGP من حساب رقم xxx1188 بتاريخ 24-JUL-2026,True,100,2026-07-24,expense,BOOKSTORE,2026-07-24T15:24:00+03:00,mixed
+sms_009811,Instant transfer: 1295 EGP on 02 MAY 2026,True,1295.0,2026-05-02,transfer,,2026-05-02T12:39:00+03:00,mixed
+sms_011816,"تم تحويل 24,061.43EGP إلى VOODOO في 15-04",True,24061.43,2026-04-15,transfer,,2026-04-17T11:22:00+03:00,mixed
+sms_005574,Your card was charged EGP 207 at مكتبة on 21 JUL 2025,True,206.59,2025-07-21,expense,مكتبة,2025-07-23T07:24:00+03:00,mixed
+sms_008681,تم استلام مبلغ 20661.98EGP في حسابك بتاريخ 1-6,True,20661.98,2026-06-01,income,,2026-06-02T22:27:00+03:00,mixed
+sms_010894,"تم الآن خصم 2,000.00EGP عند السوبر ماركت يوم 08 AUG 2025",True,2000,2025-08-08,expense,السوبر ماركت,2025-08-08T07:54:00+03:00,mixed
+sms_003199,"Debit alert: 10,026.29 EGP was charged at CARREFOUR on 1-12.",True,10026.29,2025-12-01,expense,CARREFOUR,2025-12-01T00:53:00+03:00,mixed
+sms_002655,تم تنفيذ تحويل بقيمة 410 جنيه يوم 24-05-2025,True,410.07,2025-05-24,transfer,,2025-05-27T03:47:00+03:00,ar
+sms_010937,"تم تحويل 2,904.87EGP إلى متجر إلكترونيات في 14-05",True,2904.87,2025-05-14,transfer,,2025-05-14T08:30:00+03:00,mixed
+sms_006585,تم سحب مبلغ 359.76 EGP من ماكينة ATM772 يوم 14-08-2025,True,359.76,2025-08-14,expense,أمازون,2025-08-14T17:08:00+03:00,mixed
+sms_010729,سيتم إيقاف البطاقة مؤقتاً بعد عدة محاولات دخول فاشلة.,False,,,,,2026-08-21T14:38:00+03:00,ar
+sms_002599,تم الخصم مبلغEGP 198.78 الة رقم BOAW746 أوبر يوم 14/01,True,198.78,2025-01-14,expense,أوبر,2025-01-15T01:50:00+03:00,mixed
+sms_010808,تم الآن خصم 92.09 EGP عند ALFA MARKET يوم 11/3,True,92.09,2025-03-11,expense,ALFA MARKET,2025-03-12T06:29:00+03:00,mixed
+sms_004517,Your account was credited with 50.00 EGP on 19-4.,True,50,2025-04-19,income,,2025-04-19T15:22:00+03:00,mixed
+sms_008531,"Outgoing transfer amount EGP 424.05, date 11/09/2026",True,424.05,2026-09-11,transfer,,2026-09-11T05:39:00+03:00,mixed
+sms_008165,"POS transaction: EGP 200.00 at أمازون, 20-06",True,200,2026-06-20,expense,أمازون,2026-06-20T20:33:00+03:00,mixed
+sms_002453,"تم  تحويل 1,500EGP إلى ماكدونالدز في 24/11/2025",True,1500,2025-11-24,transfer,,2025-11-26T08:43:00+03:00,mixed
+sms_007819,Your card is expiring soon. Please renew it.,False,,,,,2025-04-20T09:06:00+03:00,mixed
+sms_010878,"STARBUCKS - purchase amount 1,762 EGP - date 05/03",True,1762.01,2025-03-05,expense,STARBUCKS,2025-03-05T19:52:00+03:00,mixed
+sms_001688,مرحباً بك في الخدمة المصرفية عبر الهاتف المحمول.,False,,,,,2025-03-28T03:22:00+03:00,ar
+sms_009603,تم تحويل مبلغ 290.27EGP إلى حسابك من طلبات بتاريخ 17-02-2025,True,290.27,2025-02-17,income,,2025-02-17T10:10:00+03:00,mixed
+sms_011761,Welcome to mobile banking.,False,,,,,2025-12-15T23:43:00+03:00,mixed
+sms_005039,تم إيداع 7036 جنيه عن طريق التحويل يوم 23/6/2026,True,7036.29,2026-06-23,income,,2026-06-26T22:16:00+03:00,ar
+sms_010392,تم إيداع 1 500.00 جنيه عن طريق التحويل  يوم  23-02,True,1500,2026-02-23,income,,2026-02-23T02:05:00+03:00,ar
+sms_000182,"تم تحويل مبلغ 3,406.02EGP من حساب رقم xxx7721 فى 04/05 عن طريق التحويل اللحظي",True,3406.02,2025-05-04,transfer,,2025-05-04T09:52:00+03:00,mixed
+sms_006946,تم سحب مبلغ 8983.52 EGP من ماكينة ALXB219  يوم  13/5,True,8983.52,2025-05-13,expense,NOON,2025-05-13T10:48:00+03:00,mixed
+sms_004894,"شراء بقيمة EGP2,099.68 من طلبات بتاريخ 25-6",True,2099.68,2025-06-25,expense,طلبات,2025-06-25T05:16:00+03:00,mixed
+sms_006389,"تم استلام مبلغ 2,000.00 EGP في حسابك بتاريخ 20-9",True,2000,2025-09-20,income,,2025-09-22T15:41:00+03:00,mixed
+sms_005014,"تم الآن خصم 7,923.07EGP عند EL DORADO يوم 18-OCT-2025",True,7923.07,2025-10-18,expense,EL DORADO,2025-10-18T02:52:00+03:00,mixed
+sms_007299,"Your account was credited with 2,918.77 EGP on 17/07/2025.",True,2918.77,2025-07-17,income,,2025-07-17T07:32:00+03:00,mixed
+sms_003305,تنبيه أمني: لا تشارك كلمة المرور أو الرقم السري مع أي شخص.,False,,,,,2025-01-14T05:35:00+03:00,ar
+sms_000971,تم  تحويل مبلغ 480.78 EGP إلى حساب آخر بتاريخ 22-MAR-2025,True,480.78,2025-03-22,transfer,,2025-03-25T11:51:00+03:00,mixed
+sms_003758,Your  card was chargedEGP 250.00 at MCDONALDS on 9/6,True,250,2025-06-09,expense,MCDONALDS,2025-06-12T04:01:00+03:00,mixed
+sms_006042,"تم استلام مبلغ 3,790 EGP في حسابك بتاريخ 5/4/2025",True,3789.69,2025-04-05,income,,2025-04-07T23:16:00+03:00,mixed
+sms_001723,تم إضافة 27972EGP إلى حسابك بتاريخ 10-05,True,27971.76,2026-05-10,income,,2026-05-11T14:44:00+03:00,mixed
+sms_010071,رصيد  حسابك الحالي هو 100 EGP.,False,,,,,2025-04-18T22:54:00+03:00,mixed
+sms_001302,"تم إرسال مبلغ 2,000 EGP بتاريخ 16/8 عن طريق التحويل البنكي",True,2000,2025-08-16,transfer,,2025-08-17T04:04:00+03:00,mixed
+sms_005018,شراء بقيمةEGP365.14 من صيدلية بتاريخ 22/01/2026,True,365.14,2026-01-22,expense,صيدلية,2026-01-25T22:15:00+03:00,mixed
+sms_004590,تم تنفيذ عملية شراء بمبلغ 16622 جنيه من مكتبة في 04 OCT 2025,True,16621.84,2025-10-04,expense,مكتبة,2025-10-05T07:48:00+03:00,mixed
+sms_011208,"Outgoing transfer amountegp 2,521, date 31/3",True,2520.75,2025-03-31,transfer,,2025-03-31T06:11:00+03:00,mixed
+sms_004937,لم تتم عملية شراء 462.98 EGP من ماكدونالدز.,False,,,,,2025-07-08T05:31:00+03:00,mixed
+sms_008913,شراء بقيمة EGP1078.10 من طلبات بتاريخ 23/09/2026,True,1078.1,2026-09-23,expense,طلبات,2026-09-25T04:33:00+03:00,mixed
+sms_007690,Transfer ofegp 7001.10 from account xxx4412 on 17-06-2026,True,7001.1,2026-06-17,transfer,,2026-06-17T16:34:00+03:00,mixed
+sms_009384,تم استلام مبلغ 286 EGP في حسابك بتاريخ 18-06,True,286.24,2026-06-18,income,,2026-06-19T06:46:00+03:00,mixed
+sms_001349,بطاقتك ستنتهي صلاحيتها قريباً، يرجى تجديدها.,False,,,,,2025-04-18T13:16:00+03:00,ar
+sms_007735,"تم إيداع مبلغ 3,258.65 EGP في حساب رقم xxxx9034 يوم 21-JAN-2025",True,3258.65,2025-01-21,income,,2025-01-23T16:02:00+03:00,mixed
+sms_001205,Instant transfer: 500 EGP on 13/7/2026,True,500,2026-07-13,transfer,,2026-07-15T17:31:00+03:00,mixed
+sms_011267,"Your  account was credited with 11,949 EGP on 21/09/2025.",True,11948.63,2025-09-21,income,,2025-09-22T00:22:00+03:00,mixed
+sms_002941,تم الآن خصم 223.25 EGP عند VOODOO  يوم  1/3,True,223.25,2026-03-01,expense,VOODOO,2026-03-03T09:37:00+03:00,mixed
+sms_008095,صيدلية العزبي - purchase amount 234.33 EGP - date 04/01,True,234.33,2026-01-04,expense,صيدلية العزبي,2026-01-05T09:05:00+03:00,mixed
+sms_011836,You can transfer up to EGP 769.76 per day.,False,,,,,2025-12-26T03:55:00+03:00,mixed
+sms_005825,تم تحويل مبلغ 500.00EGP من حساب رقم xxx4412 فى 23/11/2025 عن طريق التحويل اللحظي,True,500,2025-11-23,transfer,,2025-11-23T01:18:00+03:00,mixed
+sms_011689,ستاربكس - purchase amount 801.63 EGP - date 12-07-2025,True,801.63,2025-07-12,expense,ستاربكس,2025-07-12T07:58:00+03:00,mixed
+sms_011293,Your e-statement is now available.,False,,,,,2026-08-19T04:36:00+03:00,mixed
+sms_006061,"تم تغيير الحد اليومي للمعاملات إلى 19,440.82 EGP.",False,,,,,2025-03-14T08:22:00+03:00,mixed
+sms_009490,"تم تحويل 2,187EGP إلى محطة بنزين في 10/03",True,2187.28,2026-03-10,transfer,,2026-03-11T15:32:00+03:00,mixed
+sms_009916,Your OTP is 552030. Do not share this code with anyone.,False,,,,,2026-02-07T23:13:00+03:00,mixed
+sms_011829,"تم تحويل 19,547.41EGP إلى NOON في 25-JUL-2026",True,19547.41,2026-07-25,transfer,,2026-07-27T17:27:00+03:00,mixed
+sms_005640,"تم استلام مبلغ 4,020.72EGP في حسابك بتاريخ 22-11-2025",True,4020.72,2025-11-22,income,,2025-11-22T15:05:00+03:00,mixed
+sms_006621,"تم الآن خصم 1,895.14 EGP عند كارفور يوم 4-3",True,1895.14,2026-03-04,expense,كارفور,2026-03-05T03:49:00+03:00,mixed
+sms_005401,تم إرسال مبلغ 200.00 EGP بتاريخ 4/1 عن طريق التحويل البنكي,True,200,2025-01-04,transfer,,2025-01-06T20:11:00+03:00,mixed
+sms_000845,"تم الآن خصم 1,422.41 EGP عند صيدلية يوم 9-7",True,1422.41,2026-07-09,expense,صيدلية,2026-07-10T14:47:00+03:00,mixed
+sms_000100,تم تحويل مبلغ 150.00EGP من حساب رقم xxx2147 فى 17/2/2025 عن طريق التحويل اللحظي,True,150,2025-02-17,transfer,,2025-02-17T23:09:00+03:00,mixed
+sms_004403,تم تنفيذ تحويل بقيمة 750 جنيه يوم 31-7,True,750,2026-07-31,transfer,,2026-07-31T05:46:00+03:00,ar
+sms_004749,Your card is expiring soon. Please renew it.,False,,,,,2025-02-14T11:14:00+03:00,mixed
+sms_009802,تم تنفيذ عملية شراء بمبلغ 4469.64 جنيه من أوبر في 14/07/2026,True,4469.64,2026-07-14,expense,أوبر,2026-07-15T15:30:00+03:00,ar
+sms_011390,"Outgoing transfer amount EGP 260.80, date 29/09/2025",True,260.8,2025-09-29,transfer,,2025-09-29T04:53:00+03:00,mixed
+sms_010117,Transfer of EGP 500.00 from account xxx4412 on 15-01-2025,True,500,2025-01-15,transfer,,2025-01-15T20:06:00+03:00,mixed
+sms_002502,Debit alert: 174 EGP was charged at صيدلية العزبي on 21/06/2026.,True,173.69,2026-06-21,expense,صيدلية العزبي,2026-06-24T15:35:00+03:00,mixed
+sms_006890,Your card was charged EGP 500.00 at MCDONALDS on 30/05,True,500,2025-05-30,expense,MCDONALDS,2025-05-30T06:06:00+03:00,mixed
+sms_010801,Instant transfer: 3873 EGP on 20 FEB 2025,True,3872.96,2025-02-20,transfer,,2025-02-20T14:40:00+03:00,mixed
+sms_000274,تم إرسال مبلغ 200.00EGP بتاريخ 6/02/2025 عن طريق التحويل البنكي,True,200,2025-02-06,transfer,,2025-02-06T03:24:00+03:00,mixed
+sms_001630,Your account was credited with 50.00EGP on 05-MAR-2025.,True,50,2025-03-05,income,,2025-03-06T01:17:00+03:00,mixed
+sms_006045,System  maintenance is scheduled for 29-07. Some services may be unavailable.,False,,,,,2026-07-29T01:20:00+03:00,mixed
+sms_005177,"Outgoing transfer amountEGP 152.26, date 20/2",True,152.26,2025-02-20,transfer,,2025-02-20T21:03:00+03:00,mixed
+sms_003534,"تم إيداع مبلغ 1,500.00 EGP في حساب رقم xxx4412  يوم  27/09",True,1500,2025-09-27,income,,2025-09-27T00:56:00+03:00,mixed
+sms_000300,Instant transfer: 955 EGP on 09-09-2025,True,954.96,2025-09-09,transfer,,2025-09-12T09:08:00+03:00,mixed
+sms_009326,تنبيه أمني: لا تشارك كلمة المرور أو الرقم السري مع أي شخص.,False,,,,,2025-10-11T01:58:00+03:00,ar
+sms_000642,Welcome to mobile banking.,False,,,,,2025-07-25T14:26:00+03:00,mixed
+sms_005013,"تم إرسال مبلغ 28,935 EGP بتاريخ 13/1 عن طريق التحويل البنكي",True,28934.51,2025-01-13,transfer,,2025-01-13T13:43:00+03:00,mixed
+sms_003587,تم تحويل مبلغ 446.55 EGP إلى حساب آخر بتاريخ 01/08,True,446.55,2025-08-01,transfer,,2025-08-01T22:47:00+03:00,mixed
+sms_003233,تم تحويل مبلغ 7 246.55EGP إلى حساب آخر بتاريخ 19/7,True,7246.55,2026-07-19,transfer,,2026-07-21T17:03:00+03:00,mixed
+sms_001705,"تم تحويل مبلغ 2,175.04 EGP إلى حساب آخر بتاريخ 13/10",True,2175.04,2025-10-13,transfer,,2025-10-13T01:13:00+03:00,mixed
+sms_006865,"تم تحويل 1,000EGP إلى STARBUCKS في 14/2",True,1000,2026-02-14,transfer,,2026-02-17T03:11:00+03:00,mixed
+sms_000906,A fee of EGP 4 212.75 will apply starting 24/08/2025.,False,,,,,2025-08-24T22:07:00+03:00,mixed
+sms_003772,تم إيداع 1 728.17 جنيه عن طريق التحويل يوم 21-3,True,1728.17,2026-03-21,income,,2026-03-24T10:28:00+03:00,ar
+sms_004294,"تم تحويل 11,453.11EGP إلى VOODOO في 03-09-2026",True,11453.11,2026-09-03,transfer,,2026-09-04T03:40:00+03:00,mixed
+sms_001869,Your daily transaction limit has been changed toEGP 4386.43.,False,,,,,2025-03-29T14:40:00+03:00,mixed
+sms_003572,Your account was credited with 500.00 EGP on 17-DEC-2025.,True,500,2025-12-17,income,,2025-12-17T16:45:00+03:00,mixed
+sms_007315,تم إرسال مبلغ 2000.00 EGP بتاريخ 21/2 عن طريق التحويل البنكي,True,2000,2026-02-21,transfer,,2026-02-22T08:37:00+03:00,mixed
+sms_002494,تم تحويل مبلغ 147.40EGP إلى حسابك من ALFA MARKET بتاريخ 28-DEC-2025,True,147.4,2025-12-28,income,,2025-12-29T22:32:00+03:00,mixed
+sms_002161,"تم تحويل مبلغ 9,926.63 EGP إلى حساب آخر بتاريخ 19-MAY-2026",True,9926.63,2026-05-19,transfer,,2026-05-20T08:31:00+03:00,mixed
+sms_009476,Incoming  transfer of EGP 50 received on 23-8,True,50,2026-08-23,income,,2026-08-24T07:11:00+03:00,mixed
+sms_000362,Your daily transaction limit has been changed to EGP 230.38.,False,,,,,2025-02-06T10:04:00+03:00,mixed
+sms_000206,تم تنفيذ تحويل بقيمة 87.29 جنيه يوم 14-01-2026,True,87.29,2026-01-14,transfer,,2026-01-17T11:05:00+03:00,ar
+sms_000898,"تم إيداع مبلغ 26,588EGP في حساب رقم xxx4412 يوم 11-DEC-2025",True,26588.42,2025-12-11,income,,2025-12-12T09:04:00+03:00,mixed
+sms_010501,تم إيداع 9806.84 جنيه عن طريق التحويل يوم 9/04/2025,True,9806.84,2025-04-09,income,,2025-04-09T21:07:00+03:00,ar
+sms_009567,Instant transfer: 24 EGP on 25/7/2025,True,24.41,2025-07-25,transfer,,2025-07-27T13:28:00+03:00,mixed
+sms_005381,تم تحويل مبلغ 1 000.00EGP إلى حسابك من PHARMACY بتاريخ 09-07,True,1000,2025-07-09,income,,2025-07-11T13:53:00+03:00,mixed
+sms_007025,Instant  transfer: 11223.85 EGP on 23-09,True,11223.85,2025-09-23,transfer,,2025-09-23T22:46:00+03:00,mixed
+sms_008546,الحد الأدنى للدفع هو 101.24EGP قبل يوم 15-3.,False,,,,,2025-03-15T15:30:00+03:00,mixed
+sms_001639,You can now enable contactless payments on your card.,False,,,,,2025-10-17T09:41:00+03:00,mixed
+sms_001612,"تم تحويل مبلغ 4,907.09EGP من حساب رقم xxx1188 فى 11 DEC 2025 عن طريق التحويل اللحظي",True,4907.09,2025-12-11,transfer,,2025-12-13T06:31:00+03:00,mixed
+sms_008650,تم سحب مبلغ 250.00 EGP من ماكينة CASH481 يوم 04-JUN-2026,True,250,2026-06-04,expense,ستاربكس,2026-06-04T06:56:00+03:00,mixed
+sms_000747,Transfer of EGP 2 738.91 from account xxxx9034 on 14-MAR-2025,True,2738.91,2025-03-14,transfer,,2025-03-14T19:56:00+03:00,mixed
+sms_005323,السوبر ماركت - purchase amount 57.55 EGP - date 31-8,True,57.55,2025-08-31,expense,السوبر ماركت,2025-08-31T03:29:00+03:00,mixed
+sms_001373,تم الخصم مبلغEGP 1673.45 الة رقم CASH481 BOOKSTORE يوم 21/8/2026,True,1673.45,2026-08-21,expense,BOOKSTORE,2026-08-22T10:59:00+03:00,mixed
+sms_007070,Cash withdrawal 340.96 EGP from ATM CASH481 on 25/01,True,340.96,2025-01-25,expense,نون,2025-01-25T21:46:00+03:00,mixed
+sms_006332,تم تنفيذ تحويل بقيمة 292.29 جنيه  يوم  12-FEB-2026,True,292.29,2026-02-12,transfer,,2026-02-12T09:22:00+03:00,mixed
+sms_002073,System maintenance is scheduled for 4/10/2025. Some services may be unavailable.,False,,,,,2025-10-04T08:05:00+03:00,mixed
+sms_007308,Your current available balance isEGP 250.,False,,,,,2026-01-28T14:27:00+03:00,mixed
+sms_004762,تم تسجيل الدخول إلى حسابك بنجاح بتاريخ 29/07/2026.,False,,,,,2026-07-29T19:01:00+03:00,ar
+sms_011222,بطاقتك ستنتهي صلاحيتها قريباً، يرجى تجديدها.,False,,,,,2025-01-21T23:15:00+03:00,ar
+sms_005548,"Debit alert: 14,444.52 EGP was charged at ستاربكس on 25-08-2026.",True,14444.52,2026-08-25,expense,ستاربكس,2026-08-28T02:07:00+03:00,mixed
+sms_009716,تم الخصم مبلغEGP 500 الة رقم CASH481 BOOKSTORE يوم 16-12,True,500,2025-12-16,expense,BOOKSTORE,2025-12-17T02:43:00+03:00,mixed
+sms_001812,تم إيداع مبلغ 159.75 EGP في حساب رقم xxxx9034 يوم 11-07-2026,True,159.75,2026-07-11,income,,2026-07-11T22:43:00+03:00,mixed
+sms_008993,كشف الحساب الإلكتروني الخاص بك متاح الآن.,False,,,,,2026-07-01T16:46:00+03:00,ar
+sms_005712,بطاقتك ستنتهي صلاحيتها قريباً، يرجى تجديدها.,False,,,,,2025-01-21T15:01:00+03:00,ar
+sms_003495,للاستفسار عن خدمات البنك اتصل على رقم خدمة العملاء.,False,,,,,2025-03-16T02:36:00+03:00,ar
+sms_004892,Incoming transfer of EGP 100.00 received on 25-03-2025,True,100,2025-03-25,income,,2025-03-25T11:05:00+03:00,mixed
+sms_000020,Instant transfer: 2 168.56 EGP on 16-03-2025,True,2168.56,2025-03-16,transfer,,2025-03-17T09:02:00+03:00,mixed
+sms_010185,عرض  خاص: احصل على خصم عند التسوق لدى AMAZON.,False,,,,,2026-02-02T11:09:00+03:00,mixed
+sms_005038,"تم استلام مبلغ 3,208.60 EGP في حسابك بتاريخ 21-JAN-2026",True,3208.6,2026-01-21,income,,2026-01-23T09:10:00+03:00,mixed
+sms_005984,Minimum payment amount is EGP 150 by 11/08/2026.,False,,,,,2026-08-11T00:20:00+03:00,mixed
+sms_008894,Cash withdrawal 150.08 EGP from ATM ALXB219 on 26/06/2026,True,150.08,2026-06-26,expense,PHARMACY,2026-06-28T20:40:00+03:00,mixed
+sms_008838,"POS transaction: EGP 200 at مطعم, 25-08",True,200,2026-08-25,expense,مطعم,2026-08-28T15:03:00+03:00,mixed
+sms_007416,تم  إيداع مبلغ 100 EGP في حساب رقم xxxx9034 يوم 10/05,True,100,2026-05-10,income,,2026-05-10T09:44:00+03:00,mixed
+sms_000993,تم  إيداع 28369.06 جنيه عن طريق التحويل يوم 12-03,True,28369.06,2026-03-12,income,,2026-03-15T10:47:00+03:00,ar
+sms_006330,Cash  withdrawal 2206egp from ATM BOAW113 on 11-04-2026,True,2206.07,2026-04-11,expense,كارفور,2026-04-11T11:14:00+03:00,mixed
+sms_011406,تم تحويل مبلغ 1 295.70EGP من حساب رقم xxx9806 فى 22/08/2025 عن طريق التحويل اللحظي,True,1295.7,2025-08-22,transfer,,2025-08-25T03:00:00+03:00,mixed
+sms_006629,تم إيداع 2 066.14 جنيه عن طريق التحويل يوم 17/07,True,2066.14,2025-07-17,income,,2025-07-18T08:01:00+03:00,ar
+sms_001020,Security alert: never share your password or PIN.,False,,,,,2026-06-29T16:01:00+03:00,mixed
+sms_007762,"Your account was credited with 9,778 EGP on 02/02/2026.",True,9777.94,2026-02-02,income,,2026-02-05T12:53:00+03:00,mixed
+sms_008467,شراء بقيمة EGP150 من محطة بنزين بتاريخ 06-JAN-2026,True,150,2026-01-06,expense,محطة بنزين,2026-01-07T04:35:00+03:00,mixed
+sms_009128,تم تنفيذ تحويل بقيمة 1000.00 جنيه يوم 14/10,True,1000,2025-10-14,transfer,,2025-10-14T09:38:00+03:00,ar
+sms_006969,تم إيداع مبلغ 84.04EGP في حساب رقم xxxx9034  يوم  16/4/2026,True,84.04,2026-04-16,income,,2026-04-18T21:24:00+03:00,mixed
+sms_006054,"POS transaction: EGP 750.00 at VOODOO, 17-05",True,750,2026-05-17,expense,VOODOO,2026-05-20T19:36:00+03:00,mixed
+sms_007026,Credit alert: EGP 24752 has been credited to your account on 18 AUG 2026,True,24752.37,2026-08-18,income,,2026-08-18T05:53:00+03:00,mixed
+sms_008848,"POS transaction:EGP 336.73 at أوبر, 13/1",True,336.73,2026-01-13,expense,أوبر,2026-01-14T15:53:00+03:00,mixed
+sms_000414,Credit alert:EGP 500.00 has been credited to your account on 04-JUL-2025,True,500,2025-07-04,income,,2025-07-05T11:07:00+03:00,mixed
+sms_003120,بطاقتك ستنتهي صلاحيتها قريباً، يرجى تجديدها.,False,,,,,2025-08-19T06:23:00+03:00,ar
+sms_011400,تم تحويل مبلغ 8 661.33EGP إلى حساب آخر بتاريخ 30/09/2025,True,8661.33,2025-09-30,transfer,,2025-09-30T21:02:00+03:00,mixed
+sms_002256,"تم الخصم مبلغEGP 13,719.45 الة رقم CASH481 صيدلية العزبي يوم 18-MAR-2026",True,13719.45,2026-03-18,expense,صيدلية العزبي,2026-03-18T00:14:00+03:00,mixed
+sms_001014,System maintenance is scheduled for 27-05-2025. Some services may be unavailable.,False,,,,,2025-05-27T08:58:00+03:00,mixed
+sms_005838,تم إيداع مبلغ 4346.59 EGP في حساب رقم xxx4412 يوم 26/12/2025,True,4346.59,2025-12-26,income,,2025-12-26T11:03:00+03:00,mixed
+sms_010068,تم  تحويل مبلغ 447.50EGP إلى حساب آخر بتاريخ 31-03,True,447.5,2026-03-31,transfer,,2026-03-31T17:26:00+03:00,mixed
+sms_007051,شراء بقيمة EGP1513 من NETFLIX بتاريخ 22/11,True,1512.95,2025-11-22,expense,NETFLIX,2025-11-22T17:53:00+03:00,mixed
+sms_006248,تم سحب مبلغ 250 EGP من ماكينة CASH481 يوم 27-08-2026,True,250,2026-08-27,expense,BOOKSTORE,2026-08-28T18:04:00+03:00,mixed
+sms_010107,تم تحويل مبلغ 186 EGP إلى حساب آخر بتاريخ 13 MAY 2026,True,185.71,2026-05-13,transfer,,2026-05-13T14:36:00+03:00,mixed
+sms_010176,تم تحويل مبلغ 1643EGP من حساب رقم xxx1188 فى 24/06 عن طريق التحويل اللحظي,True,1642.9,2026-06-24,transfer,,2026-06-27T04:05:00+03:00,mixed
+sms_005165,تم تحديث شروط وأحكام الخدمة. لمزيد من التفاصيل قم بزيارة موقع البنك.,False,,,,,2026-04-12T12:55:00+03:00,ar
+sms_004000,"Cash withdrawal 2,352 EGP from ATM CASH481 on 8/04/2025",True,2352.18,2025-04-08,expense,TALABAT,2025-04-11T07:48:00+03:00,mixed
+sms_003879,"تم تنفيذ تحويل بقيمة 2,993.60 جنيه يوم 18-SEP-2026",True,2993.6,2026-09-18,transfer,,2026-09-19T10:00:00+03:00,mixed
+sms_007703,Welcome to mobile banking.,False,,,,,2025-05-05T17:44:00+03:00,mixed
+sms_009103,"Debit alert: 2,087.16 EGP was charged at ALFA MARKET on 31 OCT 2025.",True,2087.16,2025-10-31,expense,ALFA MARKET,2025-10-31T04:26:00+03:00,mixed
+sms_009121,Your account was credited with 250.00 EGP on 06-06-2026.,True,250,2026-06-06,income,,2026-06-08T22:14:00+03:00,mixed
+sms_011840,تم تحويل مبلغ 750EGP إلى حسابك من TALABAT بتاريخ 04-04-2025,True,750,2025-04-04,income,,2025-04-07T06:28:00+03:00,mixed
+sms_011089,تم تحويل 27129.89EGP إلى صيدلية في 07-05-2026,True,27129.89,2026-05-07,transfer,,2026-05-08T11:41:00+03:00,mixed
+sms_007235,"تم تنفيذ تحويل بقيمة 3,710 جنيه يوم 12-JUN-2026",True,3710.19,2026-06-12,transfer,,2026-06-12T05:12:00+03:00,mixed
+sms_006811,تم إرسال مبلغ 20.08 EGP بتاريخ 24 APR 2025 عن طريق التحويل البنكي,True,20.08,2025-04-24,transfer,,2025-04-24T21:56:00+03:00,mixed
+sms_000838,Your e-statement is now available.,False,,,,,2025-02-07T09:08:00+03:00,mixed
+sms_010782,تم تنفيذ تحويل بقيمة 132 جنيه يوم 13-02,True,131.97,2026-02-13,transfer,,2026-02-13T07:01:00+03:00,ar
+sms_004362,Your account was credited with 750.00 EGP on 27-07.,True,750,2026-07-27,income,,2026-07-27T12:40:00+03:00,mixed
+sms_003530,Security alert: never share your password or PIN.,False,,,,,2026-07-28T12:09:00+03:00,mixed
+sms_011226,تم  تحويل مبلغ 200.00EGP من حساب رقم xxx9806 فى 11-12-2025 عن طريق التحويل اللحظي,True,200,2025-12-11,transfer,,2025-12-12T08:06:00+03:00,mixed
+sms_011324,"Outgoing transfer amount EGP 28,386.32, date 09-MAR-2025",True,28386.32,2025-03-09,transfer,,2025-03-10T14:06:00+03:00,mixed
+sms_008355,Instant transfer: 10745.13 EGP on 19-JUL-2026,True,10745.13,2026-07-19,transfer,,2026-07-20T09:45:00+03:00,mixed
+sms_002781,تم إيداع مبلغ 200.00 EGP في حساب رقم xxx4412 يوم 12-1,True,200,2026-01-12,income,,2026-01-15T13:50:00+03:00,mixed
+sms_001051,"Your account was credited with 2,000.00EGP on 06/03.",True,2000,2026-03-06,income,,2026-03-08T01:57:00+03:00,mixed
+sms_003368,تم تنفيذ تحويل بقيمة 150.00 جنيه  يوم  06/07,True,150,2025-07-06,transfer,,2025-07-07T19:23:00+03:00,ar
+sms_010384,سيتم إيقاف البطاقة مؤقتاً بعد عدة محاولات دخول فاشلة.,False,,,,,2026-04-23T22:09:00+03:00,ar
+sms_000168,تم تنفيذ عملية شراء بمبلغ 250 جنيه من NETFLIX في 14/03/2026,True,250,2026-03-14,expense,NETFLIX,2026-03-14T02:39:00+03:00,mixed
+sms_008151,كشف الحساب الإلكتروني الخاص بك متاح الآن.,False,,,,,2025-09-29T17:30:00+03:00,ar
+sms_009976,Your service terms and conditions have been updated.,False,,,,,2026-07-01T18:26:00+03:00,mixed
+sms_009882,"تم تنفيذ تحويل بقيمة 13,041.92 جنيه يوم 23/2/2026",True,13041.92,2026-02-23,transfer,,2026-02-23T18:45:00+03:00,ar
+sms_008489,تنبيه أمني: لا تشارك كلمة المرور أو الرقم السري مع أي شخص.,False,,,,,2026-02-10T06:23:00+03:00,ar
+sms_002236,بطاقتك ستنتهي صلاحيتها قريباً، يرجى تجديدها.,False,,,,,2025-09-15T19:41:00+03:00,ar
+sms_009696,"تم إيداع 1,500 جنيه عن طريق التحويل يوم 14-7",True,1500,2025-07-14,income,,2025-07-15T16:34:00+03:00,ar
+sms_000981,تم خصم مبلغ 411.80EGP من حساب رقم xxxx9034 بتاريخ 11-08-2026,True,411.8,2026-08-11,expense,أمازون,2026-08-11T18:00:00+03:00,mixed
+sms_004249,تم  إيداع 2018.57 جنيه عن طريق التحويل يوم 29/07/2026,True,2018.57,2026-07-29,income,,2026-07-29T08:22:00+03:00,ar
+sms_003929,"تم تنفيذ تحويل بقيمة 2,000.00 جنيه يوم 27/07/2026",True,2000,2026-07-27,transfer,,2026-07-27T12:05:00+03:00,ar
+sms_003789,Your account was credited with 100.00 EGP on 01-02.,True,100,2025-02-01,income,,2025-02-01T22:55:00+03:00,mixed
+sms_011130,تم تنفيذ عملية شراء بمبلغ 387.90 جنيه من BOOKSTORE في 12-06,True,387.9,2025-06-12,expense,BOOKSTORE,2025-06-12T14:26:00+03:00,mixed
+sms_008018,"Transfer of EGP 1,834 from account xxx4412 on 25/3",True,1833.65,2025-03-25,transfer,,2025-03-26T15:33:00+03:00,mixed
+sms_011988,تم خصم مبلغ 750.00EGP من حساب رقم xxx4412 بتاريخ 08-09,True,750,2025-09-08,expense,صيدلية العزبي,2025-09-08T08:50:00+03:00,mixed
+sms_010680,تم إرسال مبلغ 750.00 EGP بتاريخ 01-01 عن طريق التحويل البنكي,True,750,2026-01-01,transfer,,2026-01-04T20:20:00+03:00,mixed
+sms_004083,تم إضافة 22645.77EGP إلى حسابك بتاريخ 04-03,True,22645.77,2025-03-04,income,,2025-03-04T05:35:00+03:00,mixed
+sms_005160,"شراء بقيمةEGP2,230.14 من السوبر ماركت بتاريخ 31-03",True,2230.14,2026-03-31,expense,السوبر ماركت,2026-04-01T16:21:00+03:00,mixed
+sms_002645,شراء بقيمة EGP60.44 من متجر إلكترونيات بتاريخ 24/7,True,60.44,2026-07-24,expense,متجر إلكترونيات,2026-07-25T01:32:00+03:00,mixed
+sms_007311,تنبيه أمني: لا تشارك كلمة المرور أو الرقم السري مع أي شخص.,False,,,,,2025-02-22T20:00:00+03:00,ar
+sms_004977,تم إضافة 304.36egp إلى حسابك بتاريخ 3-8,True,304.36,2026-08-03,income,,2026-08-03T03:54:00+03:00,mixed
+sms_008562,تم استلام مبلغ 1500.00 EGP في حسابك بتاريخ 5-10,True,1500,2025-10-05,income,,2025-10-06T13:13:00+03:00,mixed
+sms_010578,سيتم تطبيق رسوم قدرها 250 EGP اعتباراً من 20/1/2025.,False,,,,,2025-01-20T03:18:00+03:00,mixed
+sms_010017,تم  تغيير الحد اليومي للمعاملات إلى 17096.20 EGP.,False,,,,,2025-11-23T17:41:00+03:00,mixed
+sms_002958,تم إضافة 4954EGP إلى حسابك بتاريخ 10/03/2025,True,4953.55,2025-03-10,income,,2025-03-11T02:35:00+03:00,mixed
+sms_000147,تم استلام مبلغ 3620.79 EGP في حسابك بتاريخ 25/07/2026,True,3620.79,2026-07-25,income,,2026-07-26T01:39:00+03:00,mixed
+sms_006640,Credit alert: EGP 1443.04 has been credited to your account on 01 DEC 2025,True,1443.04,2025-12-01,income,,2025-12-04T14:46:00+03:00,mixed
+sms_001949,"تم استلام مبلغ 1,000.00 EGP في حسابك بتاريخ 16-01-2026",True,1000,2026-01-16,income,,2026-01-16T18:37:00+03:00,mixed
+sms_001968,"لم تتم عملية التحويل بقيمة 1,500 EGP بسبب عدم كفاية الرصيد.",False,,,,,2026-04-30T22:19:00+03:00,mixed
+sms_010300,"Login successful. If this wasn't you, contact customer service.",False,,,,,2026-03-19T12:16:00+03:00,mixed
+sms_004473,تم إيداع 461.17 جنيه عن طريق التحويل يوم 15/04/2026,True,461.17,2026-04-15,income,,2026-04-16T04:48:00+03:00,ar
+sms_002088,"تم تنفيذ تحويل بقيمة 21,637.09 جنيه يوم 31-07",True,21637.09,2026-07-31,transfer,,2026-07-31T18:26:00+03:00,ar
+sms_008541,شراء بقيمة EGP300.84 من BOOKSTORE بتاريخ 14/08/2025,True,300.84,2025-08-14,expense,BOOKSTORE,2025-08-16T06:40:00+03:00,mixed
+sms_010358,تم إرسال مبلغ 15238.22 EGP بتاريخ 24/5 عن طريق التحويل البنكي,True,15238.22,2026-05-24,transfer,,2026-05-25T05:43:00+03:00,mixed
+sms_006074,تم إيداع 389.54 جنيه عن طريق التحويل يوم 20-7,True,389.54,2026-07-20,income,,2026-07-21T11:26:00+03:00,ar
+sms_008029,تم تنفيذ عملية شراء بمبلغ 200 جنيه من BOOKSTORE في 05-06,True,200,2025-06-05,expense,BOOKSTORE,2025-06-08T19:09:00+03:00,mixed
+sms_006973,"Outgoing transfer amount EGP 1,901.28, date 15/5/2026",True,1901.28,2026-05-15,transfer,,2026-05-16T04:59:00+03:00,mixed
+sms_005315,"Credit alert:EGP 2,548.91 has been credited to your account on 26-3",True,2548.91,2026-03-26,income,,2026-03-26T05:52:00+03:00,mixed
+sms_006444,تم إرسال مبلغ 25482.19 EGP بتاريخ 28/05/2026 عن طريق التحويل البنكي,True,25482.19,2026-05-28,transfer,,2026-05-30T14:23:00+03:00,mixed
+sms_003172,"For banking assistance, please contact customer service.",False,,,,,2026-04-26T16:59:00+03:00,mixed
+sms_007230,تم استلام مبلغ 100 EGP في حسابك بتاريخ 23/5,True,100,2025-05-23,income,,2025-05-23T11:11:00+03:00,mixed
+sms_003681,تم سحب مبلغ 250 EGP من ماكينة BOAW113 يوم 08/03/2025,True,250,2025-03-08,expense,ماكدونالدز,2025-03-11T05:25:00+03:00,mixed
+sms_006472,تنبيه أمني: لا تشارك كلمة المرور أو الرقم السري مع أي شخص.,False,,,,,2025-01-29T10:58:00+03:00,ar
+sms_011467,رصيد حسابك الحالي هو 50.00 EGP.,False,,,,,2026-04-03T03:34:00+03:00,mixed
+sms_003851,MCDONALDS - purchase amount 200.00 EGP - date 20/1/2025,True,200,2025-01-20,expense,MCDONALDS,2025-01-21T12:20:00+03:00,mixed
+sms_002401,تم سحب مبلغ 250.00 EGP من ماكينة CASH481 يوم 07/09/2026,True,250,2026-09-07,expense,كارفور,2026-09-08T11:24:00+03:00,mixed
+sms_009918,تم إيداع 50 جنيه عن طريق التحويل يوم 18/12/2025,True,50,2025-12-18,income,,2025-12-20T02:42:00+03:00,ar
+sms_004789,Cash withdrawal 16167.46 EGP from ATM BOAW746 on 27/9,True,16167.46,2025-09-27,expense,STARBUCKS,2025-09-27T08:03:00+03:00,mixed
+sms_010613,تم تنفيذ تحويل بقيمة 317.25 جنيه  يوم  19-7,True,317.25,2025-07-19,transfer,,2025-07-22T08:30:00+03:00,ar
+sms_011960,عرض خاص: احصل على خصم عند التسوق لدى EL DORADO.,False,,,,,2025-10-07T10:14:00+03:00,mixed
+sms_007271,The attempted purchase of EGP 6313.35 at SPOTIFY was not completed.,False,,,,,2026-06-11T13:57:00+03:00,mixed
+sms_005454,Debit alert: 412.31 EGP was charged at متجر إلكترونيات on 24 SEP 2025.,True,412.31,2025-09-24,expense,متجر إلكترونيات,2025-09-24T10:29:00+03:00,mixed
+sms_006311,"تم إرسال مبلغ 17,812.39 EGP بتاريخ 25/04/2025 عن طريق التحويل البنكي",True,17812.39,2025-04-25,transfer,,2025-04-28T11:37:00+03:00,mixed
+sms_007242,تم  إيداع مبلغ 21332.01 EGP في حساب رقم xxx4412  يوم  09 JUN 2026,True,21332.01,2026-06-09,income,,2026-06-09T00:22:00+03:00,mixed
+sms_010810,"تم إيداع 2,000 جنيه عن طريق التحويل يوم 27/08/2025",True,2000,2025-08-27,income,,2025-08-27T18:21:00+03:00,ar
+sms_010582,A fee of EGP 1500.00 will apply starting 9-9.,False,,,,,2025-09-09T20:46:00+03:00,mixed
+sms_006142,تم إضافة 79.45EGP إلى حسابك بتاريخ 21/08,True,79.45,2025-08-21,income,,2025-08-21T16:11:00+03:00,mixed
+sms_006075,NOON - purchase amount 2694 EGP - date 26/6/2026,True,2694.43,2026-06-26,expense,NOON,2026-06-26T21:44:00+03:00,mixed
+sms_007538,"Outgoing  transfer amount EGP 2 858.67, date 10-11",True,2858.67,2025-11-10,transfer,,2025-11-11T00:51:00+03:00,mixed
+sms_006349,Your card will be temporarily blocked after multiple failed login attempts.,False,,,,,2026-02-12T22:22:00+03:00,mixed
+sms_010320,"Your current available balance is EGP 3,788.43.",False,,,,,2026-01-22T13:11:00+03:00,mixed
+sms_011330,"Credit alert: EGP 4,805.23 has been credited to your account on 14-3",True,4805.23,2026-03-14,income,,2026-03-17T13:36:00+03:00,mixed
+sms_005040,Cash withdrawal 942 EGP from ATM CASH481 on 31/01/2026,True,941.62,2026-01-31,expense,نون,2026-02-03T18:08:00+03:00,mixed
+sms_002569,صيدلية - purchase amount 750.00 EGP - date 29/01/2026,True,750,2026-01-29,expense,صيدلية,2026-01-29T05:31:00+03:00,mixed
+sms_002418,بطاقتك ستنتهي صلاحيتها قريباً، يرجى تجديدها.,False,,,,,2026-08-19T11:38:00+03:00,ar
+sms_005359,تم إضافة 14619.72EGP إلى حسابك بتاريخ 12/2,True,14619.72,2026-02-12,income,,2026-02-14T08:58:00+03:00,mixed
+sms_004624,"تم استلام مبلغ 1,500.00 egp في حسابك بتاريخ 29/4",True,1500,2026-04-29,income,,2026-04-29T04:54:00+03:00,mixed
+sms_011843,Your account was credited with 345.25 EGP on 03-04.,True,345.25,2025-04-03,income,,2025-04-04T16:10:00+03:00,mixed
+sms_000486,"Transfer ofEGP 13,004.89 from account xxx1188 on 21-05",True,13004.89,2025-05-21,transfer,,2025-05-24T03:52:00+03:00,mixed
+sms_009148,Your  OTP is 421618. Do not share this code with anyone.,False,,,,,2025-11-17T11:23:00+03:00,mixed
+sms_008253,Debit alert: 200.00 egp was charged at محطة بنزين on 02/06/2025.,True,200,2025-06-02,expense,محطة بنزين,2025-06-03T19:02:00+03:00,mixed
+sms_007020,تم إيداع مبلغ 35.69EGP في حساب رقم xxx1188 يوم 21 NOV 2025,True,35.69,2025-11-21,income,,2025-11-21T07:52:00+03:00,mixed
+sms_011273,Your daily transaction limit has been changed to EGP 1500.00.,False,,,,,2025-04-18T01:15:00+03:00,mixed
+sms_007192,The attempted purchase ofEGP 2 523.17 at ALFA MARKET was not completed.,False,,,,,2026-04-12T08:44:00+03:00,mixed
+sms_000190,"تم سحب مبلغ 1,999 EGP من ماكينة ALXB219 يوم 05/09",True,1998.92,2026-09-05,expense,VOODOO,2026-09-05T01:39:00+03:00,mixed
+sms_002138,Debit alert: 5 146.96 EGP was charged at TALABAT on 08-10.,True,5146.96,2025-10-08,expense,TALABAT,2025-10-09T01:56:00+03:00,mixed
+sms_001862,Instant transfer: 225 EGP on 16 SEP 2025,True,225.45,2025-09-16,transfer,,2025-09-16T19:30:00+03:00,mixed
+sms_004766,Debit alert: 169 EGP was charged at EL DORADO on 19/08.,True,168.79,2025-08-19,expense,EL DORADO,2025-08-21T07:37:00+03:00,mixed
+sms_002208,تم تنفيذ تحويل بقيمة 1500.00 جنيه يوم 14-SEP-2026,True,1500,2026-09-14,transfer,,2026-09-15T17:05:00+03:00,mixed
+sms_005281,You can now enable contactless payments on your card.,False,,,,,2025-09-28T22:51:00+03:00,mixed
+sms_010025,لم تتم عملية التحويل بقيمة 395 EGP بسبب عدم كفاية الرصيد.,False,,,,,2026-02-04T05:39:00+03:00,mixed
+sms_010006,يرجى تحديث بياناتك الشخصية من خلال تطبيق البنك.,False,,,,,2026-04-21T06:01:00+03:00,ar
+sms_009940,"Login successful. If this wasn't you, contact customer service.",False,,,,,2026-07-31T07:19:00+03:00,mixed
+sms_009391,تم إرسال مبلغ 150 EGP بتاريخ 23-02 عن طريق التحويل البنكي,True,150,2026-02-23,transfer,,2026-02-23T16:50:00+03:00,mixed
+sms_002803,"Transfer of EGP 4,352 from account xxx4412 on 31/05",True,4352.38,2025-05-31,transfer,,2025-06-01T12:51:00+03:00,mixed
+sms_007785,كارفور  - purchase amount 15 005.83 EGP - date 18/04/2026,True,15005.83,2026-04-18,expense,كارفور,2026-04-18T06:45:00+03:00,mixed
+sms_002539,Your account was credited with 150.00 EGP on 21-08.,True,150,2026-08-21,income,,2026-08-24T10:51:00+03:00,mixed
+sms_010080,Instant transfer: 1500.00 EGP on 11-05-2026,True,1500,2026-05-11,transfer,,2026-05-13T18:10:00+03:00,mixed
+sms_006382,Your card was charged EGP 250 at ALFA MARKET on 18/12/2025,True,250,2025-12-18,expense,ALFA MARKET,2025-12-19T05:39:00+03:00,mixed
+sms_005735,سيتم تنفيذ صيانة للنظام يوم 17/3/2025. قد تتأثر بعض الخدمات.,False,,,,,2025-03-17T06:26:00+03:00,ar
+sms_011583,تم تحويل مبلغ 349EGP إلى حسابك من محطة بنزين بتاريخ 21/8/2025,True,348.87,2025-08-21,income,,2025-08-21T01:45:00+03:00,mixed
+sms_007236,تم سحب مبلغ 4 749.11 EGP من ماكينة BOAW746 يوم 19-05-2025,True,4749.11,2025-05-19,expense,كارفور,2025-05-19T17:30:00+03:00,mixed
+sms_009520,تم إيداع مبلغ 3162.23EGP في حساب رقم xxx2147 يوم 4/03/2026,True,3162.23,2026-03-04,income,,2026-03-04T00:55:00+03:00,mixed
+sms_011598,تم استلام مبلغ 467 EGP في حسابك بتاريخ 24/03,True,467.14,2025-03-24,income,,2025-03-27T12:23:00+03:00,mixed
+sms_001105,بطاقتك ستنتهي صلاحيتها قريباً، يرجى تجديدها.,False,,,,,2026-07-22T02:08:00+03:00,ar
+sms_004884,Your account was credited with 447 EGP on 21-05-2026.,True,447.07,2026-05-21,income,,2026-05-24T10:56:00+03:00,mixed
+sms_009170,Credit alert: EGP 356 has been credited to your account on 3-12,True,355.83,2025-12-03,income,,2025-12-03T07:50:00+03:00,mixed
+sms_008472,Your account was credited with 196.65 EGP on 4/12/2025.,True,196.65,2025-12-04,income,,2025-12-07T12:48:00+03:00,mixed
+sms_004382,"POS transaction:EGP 200 at كارفور, 18/04",True,200,2025-04-18,expense,كارفور,2025-04-18T04:56:00+03:00,mixed
+sms_000851,"تم تحويل مبلغ 1,500EGP من حساب رقم xxx7721 فى 20-MAR-2025 عن طريق التحويل اللحظي",True,1500,2025-03-20,transfer,,2025-03-22T08:09:00+03:00,mixed
+sms_000716,تم تحويل 4858EGP إلى صيدلية في 11-06-2026,True,4857.69,2026-06-11,transfer,,2026-06-11T10:33:00+03:00,mixed
+sms_005929,تم إرسال مبلغ 20357.93 EGP بتاريخ 22/05 عن طريق التحويل البنكي,True,20357.93,2026-05-22,transfer,,2026-05-24T16:46:00+03:00,mixed
+sms_011271,"POS transaction: EGP 11826.82 at مكتبة, 28-NOV-2025",True,11826.82,2025-11-28,expense,مكتبة,2025-11-29T00:07:00+03:00,mixed
+sms_005898,تم إرسال مبلغ 127.91 EGP بتاريخ 3/1/2026 عن طريق التحويل البنكي,True,127.91,2026-01-03,transfer,,2026-01-03T23:49:00+03:00,mixed
+sms_009116,Please update your personal information through the official banking app.,False,,,,,2025-02-26T18:17:00+03:00,mixed
+sms_004722,"Incoming transfer ofEGP 2,048.69 received on 8/11/2025",True,2048.69,2025-11-08,income,,2025-11-10T04:16:00+03:00,mixed
+sms_011789,Your account was credited with 461.65 EGP on 22/01.,True,461.65,2025-01-22,income,,2025-01-25T04:21:00+03:00,mixed
+sms_011697,تم  إيداع 4957 جنيه عن طريق التحويل يوم 05-JAN-2025,True,4957.49,2025-01-05,income,,2025-01-05T06:52:00+03:00,mixed
+sms_002718,"تم  استلام مبلغ 3,352 EGP في حسابك بتاريخ 22 MAY 2026",True,3352.45,2026-05-22,income,,2026-05-24T21:45:00+03:00,mixed
+sms_004689,"شراء بقيمة EGP2,407.20 من أوبر بتاريخ 28-5",True,2407.2,2025-05-28,expense,أوبر,2025-05-28T09:17:00+03:00,mixed
+sms_010336,Credit alert: EGP 3 688.29 has been credited to your account on 07/04/2025,True,3688.29,2025-04-07,income,,2025-04-08T07:46:00+03:00,mixed
+sms_005261,You can now enable contactless payments on your card.,False,,,,,2026-06-21T13:18:00+03:00,mixed
+sms_006661,"Your  account was credited with 2,000 EGP on 24/09.",True,2000,2026-09-24,income,,2026-09-25T19:21:00+03:00,mixed
+sms_003904,تم استلام مبلغ 265.66 EGP في حسابك بتاريخ 1/08/2026,True,265.66,2026-08-01,income,,2026-08-04T02:03:00+03:00,mixed
+sms_009229,Special  offer: enjoy discounts at CHILL OUT ALTAQA.,False,,,,,2025-11-10T01:22:00+03:00,mixed
+sms_006571,Incoming transfer of EGP 405.35 received on 8-4,True,405.35,2026-04-08,income,,2026-04-10T14:41:00+03:00,mixed
+sms_006763,عرض خاص: احصل على خصم عند التسوق لدى MCDONALDS.,False,,,,,2026-09-12T15:26:00+03:00,mixed
+sms_005625,Special offer: enjoy discounts at ALFA MARKET.,False,,,,,2025-12-30T03:23:00+03:00,mixed
+sms_002338,تم إيداع 457.43 جنيه عن طريق التحويل يوم 13-JAN-2025,True,457.43,2025-01-13,income,,2025-01-14T14:17:00+03:00,mixed
+sms_009362,"Your card was charged EGP 3,314.73 at متجر إلكترونيات on 29-11",True,3314.73,2025-11-29,expense,متجر إلكترونيات,2025-11-30T06:54:00+03:00,mixed
+sms_000638,تم تحويل 5000.00EGP إلى PHARMACY في 06/05,True,5000,2025-05-06,transfer,,2025-05-06T15:39:00+03:00,mixed
+sms_008817,Credit alert: EGP 264.20 has been credited to your account on 28-1,True,264.2,2026-01-28,income,,2026-01-29T19:14:00+03:00,mixed
+sms_001889,STARBUCKS - purchase amount 16848.58 EGP - date 04 NOV 2025,True,16848.58,2025-11-04,expense,STARBUCKS,2025-11-04T03:54:00+03:00,mixed
+sms_011164,تم تنفيذ تحويل بقيمة 29 044.72 جنيه يوم 09-01-2026,True,29044.72,2026-01-09,transfer,,2026-01-09T17:33:00+03:00,ar
+sms_004160,Instant transfer: 69.22 EGP on 29/05/2025,True,69.22,2025-05-29,transfer,,2025-05-29T04:57:00+03:00,mixed
+sms_008765,Security alert: never share your password or PIN.,False,,,,,2025-11-17T22:59:00+03:00,mixed
+sms_007902,تم تنفيذ عملية شراء بمبلغ 100 جنيه من VOODOO في 31 MAY 2025,True,100,2025-05-31,expense,VOODOO,2025-06-01T08:42:00+03:00,mixed
+sms_005245,"Transfer of EGP 9,290 from account xxx2147 on 15/01/2025",True,9290.11,2025-01-15,transfer,,2025-01-16T17:30:00+03:00,mixed
+sms_008713,Your card is expiring soon. Please renew it.,False,,,,,2025-09-07T17:42:00+03:00,mixed
+sms_003501,Incoming transfer of EGP 2928.06 received on 26/9/2025,True,2928.06,2025-09-26,income,,2025-09-26T05:35:00+03:00,mixed
+sms_000611,Incoming transfer ofEGP 246 received on 29-5,True,246.46,2025-05-29,income,,2025-05-30T18:47:00+03:00,mixed
+sms_005114,تم إرسال مبلغ 50.00EGP بتاريخ 22-01 عن طريق التحويل البنكي,True,50,2026-01-22,transfer,,2026-01-22T15:13:00+03:00,mixed
+sms_007832,Credit alert: EGP 85 has been credited to your account on 14 NOV 2025,True,84.56,2025-11-14,income,,2025-11-16T20:01:00+03:00,mixed
+sms_000758,Debit alert: 173.68 EGP was charged at MCDONALDS on 09-06-2025.,True,173.68,2025-06-09,expense,MCDONALDS,2025-06-11T21:57:00+03:00,mixed
+sms_009852,Your service terms and conditions have been updated.,False,,,,,2026-07-13T12:28:00+03:00,mixed
+sms_006076,تم تحويل مبلغ 447EGP من حساب رقم xxx7721 فى 05-MAY-2025 عن طريق التحويل اللحظي,True,446.71,2025-05-05,transfer,,2025-05-06T07:17:00+03:00,mixed
+sms_009710,مكتبة - purchase amount 133.07 EGP - date 05/09,True,133.07,2025-09-05,expense,مكتبة,2025-09-05T06:58:00+03:00,mixed
+sms_004128,"Credit alert: EGP 3,231.05 has been credited to your account on 10/06/2025",True,3231.05,2025-06-10,income,,2025-06-11T12:43:00+03:00,mixed
+sms_006961,تم إضافة 16461egp إلى حسابك بتاريخ 01 SEP 2026,True,16461.2,2026-09-01,income,,2026-09-03T06:59:00+03:00,mixed
+sms_006501,تم تحويل مبلغ 26 EGP إلى حساب آخر بتاريخ 29-05,True,25.52,2025-05-29,transfer,,2025-05-30T19:27:00+03:00,mixed
+sms_002476,تم تحويل مبلغ 4 327.83EGP إلى حسابك من STARBUCKS بتاريخ 15-MAY-2026,True,4327.83,2026-05-15,income,,2026-05-15T11:30:00+03:00,mixed
+sms_005204,تم تحويل مبلغ 16128.11EGP من حساب رقم xxx7721 فى 11/03/2026 عن طريق التحويل اللحظي,True,16128.11,2026-03-11,transfer,,2026-03-12T20:53:00+03:00,mixed
+sms_006155,تم تنفيذ عملية شراء بمبلغ 284.45 جنيه من أمازون في 13/11,True,284.45,2025-11-13,expense,أمازون,2025-11-14T14:25:00+03:00,ar
+sms_007692,تم استلام مبلغ 500.00 EGP في حسابك بتاريخ 1-8,True,500,2025-08-01,income,,2025-08-02T15:43:00+03:00,mixed
+sms_002500,Your account was credited with 3084.85 EGP on 27/7.,True,3084.85,2026-07-27,income,,2026-07-29T04:30:00+03:00,mixed
+sms_003454,تم تحويل مبلغ 58.59egp من حساب رقم xxxx9034 فى 14-04-2025 عن طريق التحويل اللحظي,True,58.59,2025-04-14,transfer,,2025-04-17T23:11:00+03:00,mixed
+sms_002622,Incoming transfer of EGP 24788.72 received on 22-7,True,24788.72,2025-07-22,income,,2025-07-25T20:55:00+03:00,mixed
+sms_001006,"الحد الأدنى للدفع هو 4,746.74 EGP قبل يوم 28/05/2026.",False,,,,,2026-05-28T22:26:00+03:00,mixed
+sms_004792,Your card was charged EGP 232 at CHILL OUT ALTAQA on 25/09/2026,True,232.46,2026-09-25,expense,CHILL OUT ALTAQA,2026-09-26T17:59:00+03:00,mixed
+sms_011246,Your OTP is 723043. Do not share this code with anyone.,False,,,,,2026-08-12T07:01:00+03:00,mixed
+sms_001251,"تم تنفيذ عملية شراء بمبلغ 26,385.28 جنيه من متجر إلكترونيات في 4-1",True,26385.28,2025-01-04,expense,متجر إلكترونيات,2025-01-05T21:30:00+03:00,ar
+sms_007033,تم تحويل مبلغ 410EGP إلى حسابك من مكتبة بتاريخ 18/08/2025,True,410.41,2025-08-18,income,,2025-08-18T17:25:00+03:00,mixed
+sms_005446,"تم إيداع 12,690.37 جنيه عن طريق التحويل يوم 07 JAN 2025",True,12690.37,2025-01-07,income,,2025-01-07T00:07:00+03:00,mixed
+sms_010194,Minimum payment amount is EGP 100 by 11 JAN 2025.,False,,,,,2025-01-11T22:50:00+03:00,mixed
+sms_007921,مرحباً  بك في الخدمة المصرفية عبر الهاتف المحمول.,False,,,,,2025-12-09T13:36:00+03:00,ar
+sms_003764,تم تنفيذ عملية شراء بمبلغ 200 جنيه من SPOTIFY في 21/2,True,200,2025-02-21,expense,SPOTIFY,2025-02-21T11:24:00+03:00,mixed
+sms_004004,مرحباً بك في الخدمة المصرفية عبر الهاتف المحمول.,False,,,,,2025-06-05T22:12:00+03:00,ar
+sms_003702,Instant transfer: 50egp on 08-AUG-2026,True,50,2026-08-08,transfer,,2026-08-08T09:11:00+03:00,mixed
+sms_007403,"Outgoing transfer amount EGP 541.67, date 17/6",True,541.67,2026-06-17,transfer,,2026-06-17T06:12:00+03:00,mixed
+sms_007274,تم تحويل مبلغ 26305.90 EGP إلى حساب آخر بتاريخ 23/2,True,26305.9,2026-02-23,transfer,,2026-02-26T11:22:00+03:00,mixed
+sms_011417,يرجى تحديث بياناتك الشخصية من خلال تطبيق البنك.,False,,,,,2026-07-29T09:26:00+03:00,ar
+sms_010197,تم سحب مبلغ 24124.62 EGP من ماكينة BOAW746 يوم 25/03/2026,True,24124.62,2026-03-25,expense,VOODOO,2026-03-25T22:47:00+03:00,mixed
+sms_001684,Debit alert: 100.00EGP was charged at NETFLIX on 4/7.,True,100,2026-07-04,expense,NETFLIX,2026-07-04T11:56:00+03:00,mixed
+sms_007602,تم تحويل 2 308.05EGP إلى ماكدونالدز في 22-04,True,2308.05,2025-04-22,transfer,,2025-04-22T08:40:00+03:00,mixed
+sms_005930,"Credit alert:EGP 3,595.48 has been credited to your account on 4/8",True,3595.48,2025-08-04,income,,2025-08-04T19:21:00+03:00,mixed
+sms_010097,"تم إيداع مبلغ 14,099EGP في حساب رقم xxx4412 يوم 08/02",True,14099.09,2025-02-08,income,,2025-02-11T10:31:00+03:00,mixed
+sms_003356,يمكنك الآن تفعيل الدفع اللاتلامسي على بطاقتك.,False,,,,,2026-04-10T16:14:00+03:00,ar
+sms_004742,Credit alert: egp 96.37 has been credited to your account on 9-4,True,96.37,2026-04-09,income,,2026-04-09T12:49:00+03:00,mixed
+sms_003524,Instant transfer: 150.00 EGP on 24/05/2026,True,150,2026-05-24,transfer,,2026-05-24T04:15:00+03:00,mixed
+sms_007215,تم إرسال مبلغ 2969.09 EGP بتاريخ 27 FEB 2026 عن طريق التحويل البنكي,True,2969.09,2026-02-27,transfer,,2026-03-01T10:49:00+03:00,mixed
+sms_006135,Debit alert: 100.00 EGP was charged at AMAZON on 12/02.,True,100,2026-02-12,expense,AMAZON,2026-02-15T00:09:00+03:00,mixed
+sms_005869,"تم تحويل مبلغ 5,000.00EGP من حساب رقم xxx4412 فى 12/07/2026 عن طريق التحويل اللحظي",True,5000,2026-07-12,transfer,,2026-07-15T19:36:00+03:00,mixed
+sms_001094,"تم سحب مبلغ 9,887EGP من ماكينة BOAW746 يوم 13/7/2026",True,9887.06,2026-07-13,expense,SPOTIFY,2026-07-13T13:10:00+03:00,mixed
+sms_009137,"Your account was credited with 2,000 EGP on 18/1/2026.",True,2000,2026-01-18,income,,2026-01-18T23:18:00+03:00,mixed
+sms_008632,"تم إرسال مبلغ 1,000.00 EGP بتاريخ 11-4 عن طريق التحويل البنكي",True,1000,2026-04-11,transfer,,2026-04-13T09:05:00+03:00,mixed
+sms_003069,تم إرسال مبلغ 213.45 EGP بتاريخ 07-FEB-2026 عن طريق التحويل البنكي,True,213.45,2026-02-07,transfer,,2026-02-07T05:13:00+03:00,mixed
+sms_001965,تم استلام مبلغ 135EGP في حسابك بتاريخ 02-03,True,135.37,2025-03-02,income,,2025-03-03T15:06:00+03:00,mixed
+sms_009831,تم تنفيذ تحويل بقيمة 241 جنيه يوم 17-07-2026,True,241.39,2026-07-17,transfer,,2026-07-17T16:56:00+03:00,ar
+sms_004715,تم خصم مبلغ 50EGP من حساب رقم xxx4412 بتاريخ 7-8,True,50,2026-08-07,expense,BOOKSTORE,2026-08-07T06:27:00+03:00,mixed
+sms_007915,"تم تنفيذ عملية شراء بمبلغ 1,000 جنيه من SPOTIFY في 08-10",True,1000,2025-10-08,expense,SPOTIFY,2025-10-09T00:26:00+03:00,mixed
+sms_002323,"Outgoing transfer amountEGP 200, date 30/04/2025",True,200,2025-04-30,transfer,,2025-04-30T06:02:00+03:00,mixed
+sms_011101,Transfer of EGP 100.00 from account xxxx9034 on 17/08/2025,True,100,2025-08-17,transfer,,2025-08-17T01:18:00+03:00,mixed
+sms_005335,"POS transaction: egp 50.00 at SPOTIFY, 22 JUN 2025",True,50,2025-06-22,expense,SPOTIFY,2025-06-22T06:34:00+03:00,mixed
+sms_005875,بطاقتك ستنتهي صلاحيتها قريباً، يرجى تجديدها.,False,,,,,2025-06-18T17:58:00+03:00,ar
+sms_004616,يمكنك الآن تفعيل الدفع اللاتلامسي على بطاقتك.,False,,,,,2026-07-22T08:55:00+03:00,ar
+sms_010970,تم تحويل مبلغ 194EGP إلى حسابك من طلبات بتاريخ 9-11,True,194.05,2025-11-09,income,,2025-11-11T01:04:00+03:00,mixed
+sms_001882,تم تغيير الحد اليومي للمعاملات إلى 100.00EGP.,False,,,,,2025-12-13T00:19:00+03:00,mixed
+sms_002861,"شراء بقيمة EGP3,880.30 من CARREFOUR بتاريخ 11/5/2025",True,3880.3,2025-05-11,expense,CARREFOUR,2025-05-11T09:41:00+03:00,mixed
+sms_004097,Your daily transaction limit has been changed to EGP 150.00.,False,,,,,2025-08-23T14:32:00+03:00,mixed
+sms_008752,Transfer of EGP 2000.00 was declined due to insufficient funds.,False,,,,,2026-07-03T03:38:00+03:00,mixed
+sms_001360,Your card was charged EGP 1 313.07 at EL DORADO on 05/08,True,1313.07,2025-08-05,expense,EL DORADO,2025-08-05T03:57:00+03:00,mixed
+sms_010246,تم إضافة 200.00EGP إلى حسابك بتاريخ 29-MAY-2026,True,200,2026-05-29,income,,2026-05-29T16:47:00+03:00,mixed
+sms_005422,Transfer of EGP 13 396.43 from account xxx2147 on 15 AUG 2025,True,13396.43,2025-08-15,transfer,,2025-08-17T18:05:00+03:00,mixed
+sms_005431,"تم إيداع مبلغ 4,246.52 EGP في حساب رقم xxxx9034 يوم 1/8/2025",True,4246.52,2025-08-01,income,,2025-08-02T12:26:00+03:00,mixed
+sms_010162,Credit alert: EGP 500 has been credited to your account on 06/12/2025,True,500,2025-12-06,income,,2025-12-06T20:49:00+03:00,mixed
+sms_005873,"Your account was credited with 1,352 EGP on 29-9.",True,1351.68,2025-09-29,income,,2025-09-29T14:30:00+03:00,mixed
+sms_001893,"تم تحويل مبلغ 12,930.83egp إلى حسابك من NOON بتاريخ 31 AUG 2025",True,12930.83,2025-08-31,income,,2025-08-31T12:38:00+03:00,mixed
+sms_000774,تم خصم مبلغ 4124.79EGP من حساب رقم xxx1188 بتاريخ 28/5,True,4124.79,2026-05-28,expense,ستاربكس,2026-05-28T15:20:00+03:00,mixed
+sms_011891,Debit alert: 17799.23 EGP was charged at BOOKSTORE on 16-JUL-2026.,True,17799.23,2026-07-16,expense,BOOKSTORE,2026-07-16T08:06:00+03:00,mixed
+sms_001132,"POS transaction: EGP 100 at نون, 23 JUN 2026",True,100,2026-06-23,expense,نون,2026-06-24T03:36:00+03:00,mixed
+sms_006657,You can now enable contactless payments on your card.,False,,,,,2025-09-16T17:41:00+03:00,mixed
+sms_005910,تم الآن خصم 50.00 EGP عند كارفور يوم 23/06/2026,True,50,2026-06-23,expense,كارفور,2026-06-23T06:19:00+03:00,mixed
+sms_007054,A fee of EGP 369.20 will apply starting 22/02.,False,,,,,2025-02-22T01:36:00+03:00,mixed
+sms_006830,"تم إرسال مبلغ 8,778 EGP بتاريخ 03/07/2026 عن طريق التحويل البنكي",True,8777.72,2026-07-03,transfer,,2026-07-04T06:17:00+03:00,mixed
+sms_007945,Instant transfer: 257.68 EGP on 27/04,True,257.68,2026-04-27,transfer,,2026-04-29T18:37:00+03:00,mixed
+sms_000786,"تم  الآن خصم 2,000 EGP عند مطعم  يوم  11-JUL-2025",True,2000,2025-07-11,expense,مطعم,2025-07-14T03:04:00+03:00,mixed
+sms_009730,Transfer of EGP 500.00 from account xxxx9034 on 12/10/2025,True,500,2025-10-12,transfer,,2025-10-12T10:37:00+03:00,mixed
+sms_001994,"For banking assistance, please contact customer service.",False,,,,,2025-11-21T03:34:00+03:00,mixed
+sms_005599,You can now enable contactless payments on your card.,False,,,,,2026-01-08T16:22:00+03:00,mixed
+sms_002619,تم سحب مبلغ 750 egp من ماكينة BOAW746 يوم 18-04-2025,True,750,2025-04-18,expense,أمازون,2025-04-19T04:20:00+03:00,mixed
+sms_006867,"POS transaction:EGP 1,500 at مكتبة, 16-APR-2025",True,1500,2025-04-16,expense,مكتبة,2025-04-16T03:08:00+03:00,mixed
+sms_009928,سيتم تنفيذ صيانة للنظام يوم 11-9. قد تتأثر بعض الخدمات.,False,,,,,2026-09-11T15:47:00+03:00,ar
+sms_000557,تم إرسال مبلغ 468.43 EGP بتاريخ 01 JUL 2026 عن طريق التحويل البنكي,True,468.43,2026-07-01,transfer,,2026-07-01T20:56:00+03:00,mixed
+sms_003626,"تم الآن خصم 1,500.00 EGP عند CHILL OUT ALTAQA يوم 04 SEP 2026",True,1500,2026-09-04,expense,CHILL OUT ALTAQA,2026-09-07T01:23:00+03:00,mixed
+sms_008558,Minimum payment amount is EGP 347.08 by 02 DEC 2025.,False,,,,,2025-12-02T11:02:00+03:00,mixed
+sms_008135,تم تحويل مبلغ 500.00EGP من حساب رقم xxxx9034 فى 10/3 عن طريق التحويل اللحظي,True,500,2026-03-10,transfer,,2026-03-10T11:05:00+03:00,mixed
+sms_008100,تم سحب مبلغ 24118.70 EGP من ماكينة CASH481 يوم 4-7,True,24118.7,2025-07-04,expense,STARBUCKS,2025-07-04T11:26:00+03:00,mixed
+sms_008735,تم تحويل مبلغ 750.00 EGP إلى حساب آخر بتاريخ 6/7/2025,True,750,2025-07-06,transfer,,2025-07-09T06:52:00+03:00,mixed
+sms_003627,Your account was credited with 4176.98 EGP on 4/7/2026.,True,4176.98,2026-07-04,income,,2026-07-04T08:13:00+03:00,mixed
+sms_008304,"Incoming transfer of EGP 1,741.37 received on 02-10-2025",True,1741.37,2025-10-02,income,,2025-10-03T06:42:00+03:00,mixed
+sms_007574,"تم تحويل مبلغ 1,336.36EGP من حساب رقم xxxx9034 فى 18/3/2025 عن طريق التحويل اللحظي",True,1336.36,2025-03-18,transfer,,2025-03-18T00:44:00+03:00,mixed
+sms_007296,تم استلام مبلغ 275.01 EGP في حسابك بتاريخ 21-FEB-2026,True,275.01,2026-02-21,income,,2026-02-21T21:54:00+03:00,mixed
+sms_011801,"تم إرسال مبلغ 13,513.22 EGP بتاريخ 23/06/2026 عن طريق التحويل البنكي",True,13513.22,2026-06-23,transfer,,2026-06-24T14:17:00+03:00,mixed
+sms_010863,تم تحويل مبلغ 189.75EGP من حساب رقم xxx4412 فى 16-08-2026 عن طريق التحويل اللحظي,True,189.75,2026-08-16,transfer,,2026-08-16T15:26:00+03:00,mixed
+sms_007446,تم تنفيذ تحويل بقيمة 250 جنيه يوم 31-05-2025,True,250.08,2025-05-31,transfer,,2025-05-31T17:43:00+03:00,ar
+sms_004886,"Cash withdrawal 2,000.00 EGP from ATM BOAW113 on 22/7",True,2000,2026-07-22,expense,STARBUCKS,2026-07-22T21:18:00+03:00,mixed
+sms_003616,"تم إرسال مبلغ 5,000 EGP بتاريخ 17/04 عن طريق التحويل البنكي",True,5000,2026-04-17,transfer,,2026-04-18T19:18:00+03:00,mixed
+sms_010940,"Incoming  transfer of EGP 14,342.53 received on 12 FEB 2026",True,14342.53,2026-02-12,income,,2026-02-12T09:58:00+03:00,mixed
+sms_001247,Your card was charged EGP 2 375.95 at ALFA MARKET on 13-06-2025,True,2375.95,2025-06-13,expense,ALFA MARKET,2025-06-16T10:15:00+03:00,mixed
+sms_001324,"تم تحويل مبلغ 13,915.79EGP إلى حسابك من NOON بتاريخ 10/02/2026",True,13915.79,2026-02-10,income,,2026-02-11T03:17:00+03:00,mixed
+sms_003341,"لم تتم عملية التحويل بقيمة 1,000.00 EGP بسبب عدم كفاية الرصيد.",False,,,,,2026-09-18T23:50:00+03:00,mixed
+sms_001163,Purchase attempt of EGP 7 095.80 at نون was declined.,False,,,,,2026-06-22T03:50:00+03:00,mixed
+sms_000545,Your card was charged EGP 24.25 at SPOTIFY on 30-SEP-2025,True,24.25,2025-09-30,expense,SPOTIFY,2025-10-01T06:06:00+03:00,mixed
+sms_009805,تم تنفيذ تحويل بقيمة 288.34 جنيه يوم 28/06/2025,True,288.34,2025-06-28,transfer,,2025-06-28T23:55:00+03:00,ar
+sms_011885,"Your  card was charged EGP 1,500 at صيدلية العزبي on 7/07/2026",True,1500,2026-07-07,expense,صيدلية العزبي,2026-07-08T09:00:00+03:00,mixed
+sms_010396,Your OTP is 241004. Do not share this code with anyone.,False,,,,,2025-07-26T20:04:00+03:00,mixed
+sms_008749,تم إيداع مبلغ 1500.00 EGP في حساب رقم xxx4412 يوم 25-06-2026,True,1500,2026-06-25,income,,2026-06-26T02:30:00+03:00,mixed
+sms_009112,"تم الخصم مبلغEGP 13,100.35 الة رقم ALXB219 CARREFOUR  يوم  01-12",True,13100.35,2025-12-01,expense,CARREFOUR,2025-12-02T02:59:00+03:00,mixed
+sms_004395,تم إرسال مبلغ 103.77 EGP بتاريخ 07 MAR 2026 عن طريق التحويل البنكي,True,103.77,2026-03-07,transfer,,2026-03-07T02:46:00+03:00,mixed
+sms_006620,"Cash withdrawal 2,000.00 EGP from ATM CASH481 on 23/06",True,2000,2025-06-23,expense,CHILL OUT ALTAQA,2025-06-26T00:54:00+03:00,mixed
+sms_005382,"Outgoing transfer amount EGP 17317.63, date 19/01/2026",True,17317.63,2026-01-19,transfer,,2026-01-19T20:31:00+03:00,mixed
+sms_010886,"صيدلية العزبي - purchase amount 5,000 EGP - date 18/05/2026",True,5000,2026-05-18,expense,صيدلية العزبي,2026-05-18T21:43:00+03:00,mixed
+sms_002289,تم سحب مبلغ 3028.18EGP من ماكينة CASH481 يوم 10/01,True,3028.18,2026-01-10,expense,أمازون,2026-01-13T19:43:00+03:00,mixed
+sms_011440,تم  إرسال مبلغ 314.64 EGP بتاريخ 09/09 عن طريق التحويل البنكي,True,314.64,2026-09-09,transfer,,2026-09-10T22:19:00+03:00,mixed
+sms_001720,"Your current available balance is EGP 1,500.00.",False,,,,,2026-08-28T08:36:00+03:00,mixed
+sms_003636,تم سحب مبلغ 344.07 EGP من ماكينة ATM772 يوم 25/5,True,344.07,2025-05-25,expense,مكتبة,2025-05-26T03:48:00+03:00,mixed
+sms_004707,تم إيداع مبلغ 750.00 EGP في حساب رقم xxx4412 يوم 09-MAR-2026,True,750,2026-03-09,income,,2026-03-11T04:25:00+03:00,mixed
+sms_007344,تم تنفيذ عملية شراء بمبلغ 446.63 جنيه من طلبات في 26-2,True,446.63,2025-02-26,expense,طلبات,2025-02-27T12:55:00+03:00,ar
+sms_002136,Incoming transfer of EGP 137.59 received on 24-01-2025,True,137.59,2025-01-24,income,,2025-01-27T18:40:00+03:00,mixed
+sms_006469,Incoming transfer of EGP 469.87 received on 17/06/2026,True,469.87,2026-06-17,income,,2026-06-17T18:05:00+03:00,mixed
+sms_002738,Your OTP is 333719. Do not share this code with anyone.,False,,,,,2026-07-14T07:37:00+03:00,mixed
+sms_003984,كشف الحساب الإلكتروني الخاص بك متاح الآن.,False,,,,,2025-09-04T12:51:00+03:00,ar
+sms_001228,تم تنفيذ عملية شراء بمبلغ 1774.91 جنيه من SPOTIFY في 11/8/2025,True,1774.91,2025-08-11,expense,SPOTIFY,2025-08-11T02:06:00+03:00,mixed
+sms_008161,Transfer of egp 3886.31 from account xxx1188 on 17/08/2026,True,3886.31,2026-08-17,transfer,,2026-08-17T01:49:00+03:00,mixed
+sms_002329,"تم تحويل مبلغ 3,685.30 EGP إلى حساب آخر بتاريخ 11-FEB-2026",True,3685.3,2026-02-11,transfer,,2026-02-14T12:49:00+03:00,mixed
+sms_006794,"Outgoing  transfer amount EGP 750, date 4/06/2026",True,750,2026-06-04,transfer,,2026-06-06T15:06:00+03:00,mixed
+sms_009275,"Incoming transfer of EGP 27,304.45 received on 10/05/2026",True,27304.45,2026-05-10,income,,2026-05-13T21:21:00+03:00,mixed
+sms_005098,تم تحويل مبلغ 34.08EGP من حساب رقم xxx7721 فى 24/07/2026 عن طريق التحويل اللحظي,True,34.08,2026-07-24,transfer,,2026-07-25T14:45:00+03:00,mixed
+sms_011064,"Outgoing transfer amount EGP 380.99, date 12-02",True,380.99,2026-02-12,transfer,,2026-02-15T06:04:00+03:00,mixed
+sms_009965,Please update your personal information through the official banking app.,False,,,,,2026-04-11T18:35:00+03:00,mixed
+sms_004216,"Instant transfer: 29,299.96EGP on 09/03",True,29299.96,2025-03-09,transfer,,2025-03-12T12:55:00+03:00,mixed
+sms_001734,Your service terms and conditions have been updated.,False,,,,,2025-05-01T10:07:00+03:00,mixed
+sms_005926,Transfer of EGP 7 589.49 was declined due to insufficient funds.,False,,,,,2026-09-22T03:07:00+03:00,mixed
+sms_003792,تم تحويل مبلغ 5000.00 EGP إلى حساب آخر بتاريخ 16-5,True,5000,2026-05-16,transfer,,2026-05-17T13:04:00+03:00,mixed
+sms_011065,PHARMACY - purchase amount 1500.00EGP - date 13-JAN-2025,True,1500,2025-01-13,expense,PHARMACY,2025-01-15T03:21:00+03:00,mixed
+sms_004193,"Outgoing transfer amount EGP 3,812, date 28-05",True,3812.29,2025-05-28,transfer,,2025-05-29T13:32:00+03:00,mixed
+sms_002797,"تم تنفيذ عملية شراء بمبلغ 19,061.46 جنيه من UBER في 07-01-2025",True,19061.46,2025-01-07,expense,UBER,2025-01-08T05:54:00+03:00,mixed
+sms_001606,"رصيد حسابك الحالي هو 4,083.84 EGP.",False,,,,,2026-08-02T15:36:00+03:00,mixed
+sms_002003,"شراء بقيمة EGP1,691.50 من محطة بنزين بتاريخ 30-JUN-2025",True,1691.5,2025-06-30,expense,محطة بنزين,2025-06-30T21:08:00+03:00,mixed
+sms_004844,"تم تحويل مبلغ 21,636.78EGP إلى حساب آخر بتاريخ 03 AUG 2025",True,21636.78,2025-08-03,transfer,,2025-08-03T02:08:00+03:00,mixed
+sms_007043,يمكنك الآن تفعيل الدفع اللاتلامسي على بطاقتك.,False,,,,,2026-06-24T04:46:00+03:00,ar
+sms_006815,تم تنفيذ تحويل بقيمة 12871 جنيه يوم 29/06/2025,True,12871.09,2025-06-29,transfer,,2025-06-30T10:15:00+03:00,ar
+sms_005396,Please update your personal information through the official banking app.,False,,,,,2026-02-01T00:38:00+03:00,mixed
+sms_011602,يمكنك الآن تفعيل الدفع اللاتلامسي على بطاقتك.,False,,,,,2025-08-04T21:14:00+03:00,ar
+sms_000450,Incoming transfer of EGP 100 received on 14/04/2026,True,100,2026-04-14,income,,2026-04-14T01:33:00+03:00,mixed
+sms_001703,تم تحويل مبلغ 150.00 EGP إلى حساب آخر بتاريخ 19 APR 2025,True,150,2025-04-19,transfer,,2025-04-19T13:06:00+03:00,mixed
+sms_000856,تم  إرسال مبلغ 150 EGP بتاريخ 4/07/2025 عن طريق التحويل البنكي,True,150,2025-07-04,transfer,,2025-07-05T10:23:00+03:00,mixed
+sms_000793,تم إيداع 2584.41 جنيه عن طريق التحويل يوم 25/04/2025,True,2584.41,2025-04-25,income,,2025-04-25T02:05:00+03:00,ar
+sms_006947,تم تحويل مبلغ 3950EGP إلى حسابك من أوبر بتاريخ 14/03,True,3949.55,2026-03-14,income,,2026-03-15T20:59:00+03:00,mixed
+sms_010055,تم تحويل مبلغ 750.00EGP إلى حسابك من محطة بنزين بتاريخ 23/7/2025,True,750,2025-07-23,income,,2025-07-25T13:04:00+03:00,mixed
+sms_009206,Transfer ofEGP 344 was declined due to insufficient funds.,False,,,,,2025-08-23T02:51:00+03:00,mixed
+sms_006162,"تم تنفيذ عملية شراء بمبلغ 2,157.37 جنيه من نون في 07/01/2025",True,2157.37,2025-01-07,expense,نون,2025-01-08T08:14:00+03:00,ar
+sms_001964,"تم إرسال مبلغ 1,542EGP بتاريخ 8/8 عن طريق التحويل البنكي",True,1542.19,2026-08-08,transfer,,2026-08-09T01:55:00+03:00,mixed
+sms_000697,تم إيداع 49.00 جنيه عن طريق التحويل يوم 02/06,True,49.0,2026-06-02,income,,2026-06-04T21:16:00+03:00,ar
+sms_001649,يمكنك  تحويل حتى 100 EGP يومياً.,False,,,,,2025-04-12T12:03:00+03:00,mixed
+sms_009234,"تم إيداع مبلغ 1,492.74EGP في حساب رقم xxx1188 يوم 19 FEB 2026",True,1492.74,2026-02-19,income,,2026-02-20T16:53:00+03:00,mixed
+sms_001525,كشف الحساب الإلكتروني الخاص بك متاح الآن.,False,,,,,2025-03-31T21:49:00+03:00,ar
+sms_003302,تم إضافة 13929.86EGP إلى حسابك بتاريخ 06-06-2025,True,13929.86,2025-06-06,income,,2025-06-08T05:14:00+03:00,mixed
+sms_007552,تم تنفيذ عملية شراء بمبلغ 1500.00 جنيه من EL DORADO في 04-02,True,1500,2026-02-04,expense,EL DORADO,2026-02-06T16:42:00+03:00,mixed
+sms_002640,Transfer  ofEGP 790.18 from account xxxx9034 on 6/06/2026,True,790.18,2026-06-06,transfer,,2026-06-09T21:08:00+03:00,mixed
+sms_011251,"Your current available balance is EGP 1,800.96.",False,,,,,2026-06-06T16:23:00+03:00,mixed
+sms_007096,"تم تحويل 28,055EGP إلى MCDONALDS في 4/2/2025",True,28055.04,2025-02-04,transfer,,2025-02-04T10:45:00+03:00,mixed
+sms_006431,Transfer of EGP 641.33 from account xxx7721 on 15/06,True,641.33,2026-06-15,transfer,,2026-06-15T09:49:00+03:00,mixed
+sms_009829,تم تحديث شروط وأحكام الخدمة. لمزيد من التفاصيل قم بزيارة موقع البنك.,False,,,,,2026-04-15T16:42:00+03:00,ar
+sms_009912,تم إيداع مبلغ 2048.50 EGP في حساب رقم xxx1188 يوم 9-1,True,2048.5,2025-01-09,income,,2025-01-10T04:12:00+03:00,mixed
+sms_004437,"Incoming transfer of EGP 2,327.10 received on 21/03/2025",True,2327.1,2025-03-21,income,,2025-03-22T10:48:00+03:00,mixed
+sms_008908,"تم تنفيذ تحويل بقيمة 3,010.53 جنيه يوم 12/2/2026",True,3010.53,2026-02-12,transfer,,2026-02-12T07:07:00+03:00,ar
+sms_000701,Cash withdrawal 5939.29 EGP from ATM BOAW113 on 23-AUG-2026,True,5939.29,2026-08-23,expense,السوبر ماركت,2026-08-23T01:20:00+03:00,mixed
+sms_004467,الحد الأدنى للدفع هو 150.00EGP قبل يوم 25/6/2025.,False,,,,,2025-06-25T20:20:00+03:00,mixed
+sms_004159,Incoming transfer of EGP 1833.34 received on 19 MAR 2025,True,1833.34,2025-03-19,income,,2025-03-22T16:19:00+03:00,mixed
+sms_006289,Incoming transfer of EGP 492.31 received on 28-01-2026,True,492.31,2026-01-28,income,,2026-01-28T22:59:00+03:00,mixed
+sms_002613,Your account was credited with 1 423.15 EGP on 21-DEC-2025.,True,1423.15,2025-12-21,income,,2025-12-21T06:56:00+03:00,mixed
+sms_000536,تم إرسال مبلغ 100.00 EGP بتاريخ 30/3 عن طريق التحويل البنكي,True,100,2026-03-30,transfer,,2026-03-31T22:46:00+03:00,mixed
+sms_008852,Your  account was credited with 20 918.73 EGP on 21-08-2025.,True,20918.73,2025-08-21,income,,2025-08-21T19:21:00+03:00,mixed
+sms_009077,Incoming transfer of EGP 455.58 received on 28/1,True,455.58,2026-01-28,income,,2026-01-29T13:06:00+03:00,mixed
+sms_008756,Purchase attempt of EGP 214.48 at محطة بنزين was declined.,False,,,,,2025-08-18T04:33:00+03:00,mixed
+sms_000419,"POS transaction: EGP 50 at SPOTIFY, 06/10",True,50,2025-10-06,expense,SPOTIFY,2025-10-09T15:42:00+03:00,mixed
+sms_003211,Your account was credited with 499.00 EGP on 15-11.,True,499.0,2025-11-15,income,,2025-11-15T15:49:00+03:00,mixed
+sms_003303,"Outgoing transfer amountEGP 238, date 13 JAN 2026",True,237.64,2026-01-13,transfer,,2026-01-15T22:47:00+03:00,mixed
+sms_011713,تم تنفيذ تحويل بقيمة 76.22 جنيه يوم 09/04/2026,True,76.22,2026-04-09,transfer,,2026-04-10T01:09:00+03:00,ar
+sms_001572,"For banking assistance, please contact customer service.",False,,,,,2025-01-06T22:39:00+03:00,mixed
+sms_003406,تم إرسال مبلغ 750.00 EGP بتاريخ 21/05/2026 عن طريق التحويل البنكي,True,750,2026-05-21,transfer,,2026-05-23T08:38:00+03:00,mixed
+sms_009536,"تم إيداع مبلغ 3,399 EGP في حساب رقم xxx2147 يوم 19/11",True,3399.34,2025-11-19,income,,2025-11-20T14:27:00+03:00,mixed
+sms_002935,"POS transaction: EGP 26 467.93 at NETFLIX, 06-07",True,26467.93,2026-07-06,expense,NETFLIX,2026-07-09T14:08:00+03:00,mixed
+sms_002854,Special offer: enjoy discounts at صيدلية.,False,,,,,2025-08-12T00:07:00+03:00,mixed
+sms_002934,"رصيد حسابك الحالي هو 24,616EGP.",False,,,,,2026-07-07T13:16:00+03:00,mixed
+sms_004969,"شراء بقيمةEGP2,820.53 من ALFA MARKET بتاريخ 14-07",True,2820.53,2026-07-14,expense,ALFA MARKET,2026-07-15T03:19:00+03:00,mixed
+sms_011842,Your current available balance isEGP 500.00.,False,,,,,2025-11-07T16:35:00+03:00,mixed
+sms_000729,Instant transfer: 584.85 EGP on 27-12-2025,True,584.85,2025-12-27,transfer,,2025-12-28T06:43:00+03:00,mixed
+sms_009760,تم تحويل 100EGP إلى ماكدونالدز في 20/03/2025,True,100,2025-03-20,transfer,,2025-03-22T18:03:00+03:00,mixed
+sms_005978,كشف الحساب الإلكتروني الخاص بك متاح الآن.,False,,,,,2026-01-07T01:56:00+03:00,ar
+sms_000032,"Cash withdrawal 4,547.22EGP from ATM ATM772 on 06/02/2025",True,4547.22,2025-02-06,expense,UBER,2025-02-07T04:46:00+03:00,mixed
+sms_009790,تم الخصم مبلغEGP 750.00 الة رقم ATM772 CHILL OUT ALTAQA  يوم  12-SEP-2026,True,750,2026-09-12,expense,CHILL OUT ALTAQA,2026-09-12T12:09:00+03:00,mixed
+sms_006044,"تم إيداع 22,202 جنيه عن طريق التحويل  يوم  09-07",True,22201.51,2025-07-09,income,,2025-07-10T20:36:00+03:00,ar
+sms_006409,تم  تحويل مبلغ 428.30EGP من حساب رقم xxx7721 فى 14-JUL-2025 عن طريق التحويل اللحظي,True,428.3,2025-07-14,transfer,,2025-07-14T07:04:00+03:00,mixed
+sms_005834,Incoming transfer of EGP 500.00 received on 18/2,True,500,2026-02-18,income,,2026-02-18T19:49:00+03:00,mixed
+sms_004322,Special offer: enjoy discounts at محطة بنزين.,False,,,,,2026-02-18T01:10:00+03:00,mixed
+sms_011146,Instant transfer: 368.27 EGP on 10-11-2025,True,368.27,2025-11-10,transfer,,2025-11-11T07:29:00+03:00,mixed
+sms_010634,Cash withdrawal 1000egp from ATM BOAW746 on 14-APR-2025,True,1000,2025-04-14,expense,SPOTIFY,2025-04-14T08:22:00+03:00,mixed
+sms_002621,Transfer of EGP 1000.00 from account xxx4412 on 08-06-2025,True,1000,2025-06-08,transfer,,2025-06-08T09:19:00+03:00,mixed
+sms_007121,تم خصم مبلغ 1995.53EGP من حساب رقم xxx4412 بتاريخ 16/02/2026,True,1995.53,2026-02-16,expense,AMAZON,2026-02-16T01:51:00+03:00,mixed
+sms_006603,رصيد حسابك الحالي هو 20480.26 EGP.,False,,,,,2025-09-02T14:05:00+03:00,mixed
+sms_001062,تم تحويل مبلغ 839 EGP إلى حساب آخر بتاريخ 3/05/2026,True,838.93,2026-05-03,transfer,,2026-05-06T15:20:00+03:00,mixed
+sms_011732,Cash withdrawal 220.49 EGP from ATM ALXB219 on 11-01-2025,True,220.49,2025-01-11,expense,ALFA MARKET,2025-01-11T20:43:00+03:00,mixed
+sms_009870,"تم تحويل مبلغ 4,513.85EGP إلى حسابك من VOODOO بتاريخ 26/5",True,4513.85,2026-05-26,income,,2026-05-26T23:57:00+03:00,mixed
+sms_009925,"تم تحويل مبلغ 13,047.54EGP إلى حسابك من صيدلية العزبي بتاريخ 18-AUG-2025",True,13047.54,2025-08-18,income,,2025-08-19T05:39:00+03:00,mixed
+sms_011338,يرجى تحديث بياناتك الشخصية من خلال تطبيق البنك.,False,,,,,2026-03-25T07:33:00+03:00,ar
+sms_006878,"تم تحويل 10,898.78EGP إلى SPOTIFY في 26-3",True,10898.78,2025-03-26,transfer,,2025-03-29T23:50:00+03:00,mixed
+sms_008612,تم تحويل مبلغ 5 047.98EGP من حساب رقم xxx2147 فى 11/3/2025 عن طريق التحويل اللحظي,True,5047.98,2025-03-11,transfer,,2025-03-13T21:13:00+03:00,mixed
+sms_004190,تم الآن خصم 654.00 EGP عند BOOKSTORE يوم 27-01,True,654.0,2025-01-27,expense,BOOKSTORE,2025-01-27T05:06:00+03:00,mixed
+sms_000210,سيتم إيقاف البطاقة مؤقتاً بعد عدة محاولات دخول فاشلة.,False,,,,,2025-01-23T12:04:00+03:00,ar
+sms_006978,"Credit alert: EGP 20,106.31 has been credited to your account on 19/05/2025",True,20106.31,2025-05-19,income,,2025-05-19T02:00:00+03:00,mixed
+sms_000417,Your account was credited with 1943.07 EGP on 03 JAN 2026.,True,1943.07,2026-01-03,income,,2026-01-05T06:56:00+03:00,mixed
+sms_008476,"تم إيداع مبلغ 7,216 EGP في حساب رقم xxx4412 يوم 24-SEP-2026",True,7216.46,2026-09-24,income,,2026-09-25T00:14:00+03:00,mixed
+sms_010523,تم تحويل 750EGP إلى EL DORADO في 10/6,True,750,2025-06-10,transfer,,2025-06-13T01:51:00+03:00,mixed
+sms_006874,تم استلام مبلغ 17824.87EGP في حسابك بتاريخ 05-01-2025,True,17824.87,2025-01-05,income,,2025-01-06T19:17:00+03:00,mixed
+sms_001817,تم إرسال مبلغ 3956.11EGP بتاريخ 12-05 عن طريق التحويل البنكي,True,3956.11,2026-05-12,transfer,,2026-05-14T14:54:00+03:00,mixed
+sms_003190,"تم رفض عملية شراء بقيمة 24,150.94 EGP لدى SPOTIFY.",False,,,,,2025-04-25T10:15:00+03:00,mixed
+sms_002046,تم تحويل مبلغ 434.32EGP إلى حسابك من CARREFOUR بتاريخ 19/02,True,434.32,2025-02-19,income,,2025-02-22T20:45:00+03:00,mixed
+sms_005444,سيتم تنفيذ صيانة للنظام يوم 24-3. قد تتأثر بعض الخدمات.,False,,,,,2026-03-24T18:59:00+03:00,ar
+sms_008290,"تم  رفض عملية شراء بقيمة 1,620.83 EGP لدى TALABAT.",False,,,,,2026-08-16T15:18:00+03:00,mixed
+sms_003266,System maintenance is scheduled for 8/1. Some services may be unavailable.,False,,,,,2025-01-08T05:06:00+03:00,mixed
+sms_010302,تم الآن خصم 200 EGP عند MCDONALDS يوم 28/3,True,200,2026-03-28,expense,MCDONALDS,2026-03-28T18:40:00+03:00,mixed
+sms_001069,يمكنك الآن تفعيل الدفع اللاتلامسي على بطاقتك.,False,,,,,2026-03-19T00:40:00+03:00,ar
+sms_007380,سيتم تنفيذ صيانة للنظام يوم 17 APR 2026. قد تتأثر بعض الخدمات.,False,,,,,2026-04-17T16:42:00+03:00,mixed
+sms_003542,تم تنفيذ تحويل بقيمة 50 جنيه يوم 25/09/2026,True,50,2026-09-25,transfer,,2026-09-26T17:30:00+03:00,ar
+sms_006543,تم تنفيذ تحويل بقيمة 23393 جنيه يوم 11 AUG 2025,True,23392.98,2025-08-11,transfer,,2025-08-11T02:49:00+03:00,mixed
+sms_008780,تم استلام مبلغ 2 084.70 EGP في حسابك بتاريخ 09-SEP-2025,True,2084.7,2025-09-09,income,,2025-09-10T12:48:00+03:00,mixed
+sms_005067,يمكنك تحويل حتى 1500.00 EGP يومياً.,False,,,,,2026-08-16T01:32:00+03:00,mixed
+sms_011276,عرض  خاص: احصل على خصم عند التسوق لدى PHARMACY.,False,,,,,2026-02-03T22:02:00+03:00,mixed
+sms_009863,Credit alert:EGP 200 has been credited to your account on 18-4,True,200,2026-04-18,income,,2026-04-18T20:24:00+03:00,mixed
+sms_005026,تم إيداع 500 جنيه عن طريق التحويل يوم 23 NOV 2025,True,500,2025-11-23,income,,2025-11-25T02:28:00+03:00,mixed
+sms_000365,تم رفض عملية شراء بقيمة 4385.48 EGP لدى BOOKSTORE.,False,,,,,2025-05-25T22:56:00+03:00,mixed
+sms_006611,Debit alert: 1775 EGP was charged at TALABAT on 09/06/2026.,True,1774.61,2026-06-09,expense,TALABAT,2026-06-09T06:19:00+03:00,mixed
+sms_007532,رمز التحقق الخاص بك هو 293389. لا تشارك الرمز مع أي شخص.,False,,,,,2025-06-18T22:16:00+03:00,ar
+sms_001239,تم تحويل مبلغ 17926.74EGP إلى حسابك من UBER بتاريخ 19/05/2026,True,17926.74,2026-05-19,income,,2026-05-19T12:03:00+03:00,mixed
+sms_007447,لم تتم عملية التحويل بقيمة 439.79 EGP بسبب عدم كفاية الرصيد.,False,,,,,2025-05-01T03:13:00+03:00,mixed
+sms_002305,تم تحويل مبلغ 3127.74EGP من حساب رقم xxx2147 فى 08/09/2025 عن طريق التحويل اللحظي,True,3127.74,2025-09-08,transfer,,2025-09-08T01:07:00+03:00,mixed
+sms_011754,Transfer ofEGP 153.65 from account xxx1188 on 10 MAY 2025,True,153.65,2025-05-10,transfer,,2025-05-12T13:05:00+03:00,mixed
+sms_011122,تم تنفيذ عملية شراء بمبلغ 150.00 جنيه من كارفور في 15/4/2025,True,150,2025-04-15,expense,كارفور,2025-04-17T17:17:00+03:00,ar
+sms_009395,شراء بقيمةEGP18000.98 من أمازون بتاريخ 16/1,True,18000.98,2025-01-16,expense,أمازون,2025-01-19T19:04:00+03:00,mixed
+sms_008255,تم خصم مبلغ 1500.00egp من حساب رقم xxxx9034 بتاريخ 04-SEP-2025,True,1500,2025-09-04,expense,أوبر,2025-09-05T17:05:00+03:00,mixed
+sms_010227,Your daily transaction limit has been changed to EGP 478.03.,False,,,,,2026-02-20T02:21:00+03:00,mixed
+sms_008280,"Login successful. If this wasn't you, contact customer service.",False,,,,,2026-02-26T10:11:00+03:00,mixed
+sms_002486,Security alert: never share your password or PIN.,False,,,,,2025-11-27T10:52:00+03:00,mixed
+sms_006536,Debit alert: 1092EGP was charged at NOON on 4/05/2025.,True,1092.21,2025-05-04,expense,NOON,2025-05-04T05:18:00+03:00,mixed
+sms_003655,"تم تحويل مبلغ 2,000EGP إلى حسابك من طلبات بتاريخ 02/07/2025",True,2000,2025-07-02,income,,2025-07-02T13:01:00+03:00,mixed
+sms_002230,Incoming transfer ofEGP 5 000.00 received on 17-AUG-2026,True,5000,2026-08-17,income,,2026-08-19T22:30:00+03:00,mixed
+sms_009365,"Transfer ofEGP 1,000 was declined due to insufficient funds.",False,,,,,2025-01-14T03:43:00+03:00,mixed
+sms_001620,"تم تحويل مبلغ 4,860.79 EGP إلى حساب آخر بتاريخ 28/11/2025",True,4860.79,2025-11-28,transfer,,2025-11-30T23:52:00+03:00,mixed
+sms_006762,تم تنفيذ تحويل بقيمة 151.48 جنيه يوم 10/11,True,151.48,2025-11-10,transfer,,2025-11-10T17:25:00+03:00,ar
+sms_003622,تم  إيداع مبلغ 80.26EGP في حساب رقم xxx1188 يوم 16-02-2026,True,80.26,2026-02-16,income,,2026-02-19T08:58:00+03:00,mixed
+sms_000167,"تم تحويل مبلغ 24,378.10EGP إلى حساب آخر بتاريخ 16/3",True,24378.1,2026-03-16,transfer,,2026-03-16T20:45:00+03:00,mixed
+sms_010276,سيتم تطبيق رسوم قدرها 150.00 EGP اعتباراً من 24-06.,False,,,,,2025-06-24T02:55:00+03:00,mixed
+sms_011572,Debit alert: 1500.00 EGP was charged at صيدلية العزبي on 30/06/2026.,True,1500,2026-06-30,expense,صيدلية العزبي,2026-07-01T14:09:00+03:00,mixed
+sms_006651,تم إيداع 178.94 جنيه عن طريق التحويل يوم 28/08,True,178.94,2026-08-28,income,,2026-08-30T21:28:00+03:00,ar
+sms_007086,يرجى تحديث بياناتك الشخصية من خلال تطبيق البنك.,False,,,,,2025-04-13T03:39:00+03:00,ar
+sms_002001,Your account was credited with 2716.13 egp on 25-01.,True,2716.13,2026-01-25,income,,2026-01-25T14:56:00+03:00,mixed
+sms_010795,Instant transfer: 50.00 EGP on 10 JAN 2026,True,50,2026-01-10,transfer,,2026-01-12T01:53:00+03:00,mixed
+sms_000573,Your card will be temporarily blocked after multiple failed login attempts.,False,,,,,2025-10-16T15:21:00+03:00,mixed
+sms_004402,يمكنك الآن تفعيل الدفع اللاتلامسي على بطاقتك.,False,,,,,2025-08-28T06:33:00+03:00,ar
+sms_008604,"تم تحويل مبلغ 1,565 EGP إلى حساب آخر بتاريخ 12-02",True,1565.28,2026-02-12,transfer,,2026-02-12T18:47:00+03:00,mixed
+sms_005809,تم  تنفيذ عملية شراء بمبلغ 25 808.35 جنيه من EL DORADO في 01-SEP-2025,True,25808.35,2025-09-01,expense,EL DORADO,2025-09-01T06:17:00+03:00,mixed
+sms_004119,تم إيداع 250.00 جنيه عن طريق التحويل يوم 30/06,True,250,2025-06-30,income,,2025-07-02T17:48:00+03:00,ar
+sms_007919,"Incoming transfer of EGP 20,263.49 received on 16/09",True,20263.49,2025-09-16,income,,2025-09-16T04:22:00+03:00,mixed
+sms_011553,تم إيداع مبلغ 471.28 EGP في حساب رقم xxxx9034 يوم 26/06/2026,True,471.28,2026-06-26,income,,2026-06-27T01:21:00+03:00,mixed
+sms_002242,تم تحويل مبلغ 50.00EGP إلى حسابك من MCDONALDS بتاريخ 03-SEP-2025,True,50,2025-09-03,income,,2025-09-04T10:34:00+03:00,mixed
+sms_010889,Cash withdrawal 22977.93 egp from ATM ATM772 on 11/3,True,22977.93,2026-03-11,expense,MCDONALDS,2026-03-13T02:51:00+03:00,mixed
+sms_001464,لم تتم عملية شراء 9499.31 EGP من STARBUCKS.,False,,,,,2026-02-03T08:39:00+03:00,mixed
+sms_006353,Credit alert: EGP 473 has been credited to your account on 11/5,True,473.02,2025-05-11,income,,2025-05-11T17:57:00+03:00,mixed
+sms_000911,"السوبر ماركت - purchase amount 5,000EGP - date 14/06/2025",True,5000,2025-06-14,expense,السوبر ماركت,2025-06-14T01:54:00+03:00,mixed
+sms_003081,Your card was charged EGP 2000.00 at مطعم on 09/01,True,2000,2026-01-09,expense,مطعم,2026-01-12T09:05:00+03:00,mixed
+sms_010525,تم تسجيل الدخول إلى حسابك بنجاح بتاريخ 3/06/2025.,False,,,,,2025-06-03T01:14:00+03:00,ar
+sms_008191,"POS transaction:EGP 750.00 at ALFA MARKET, 31/3",True,750,2025-03-31,expense,ALFA MARKET,2025-03-31T21:23:00+03:00,mixed
+sms_003278,Incoming transfer ofEGP 4534.21 received on 01-JUN-2026,True,4534.21,2026-06-01,income,,2026-06-01T07:52:00+03:00,mixed
+sms_007003,"تم تحويل مبلغ 3,606.39 EGP إلى حساب آخر بتاريخ 13/2/2025",True,3606.39,2025-02-13,transfer,,2025-02-14T08:26:00+03:00,mixed
+sms_010633,Credit alert: EGP 369.75 has been credited to your account on 14-12,True,369.75,2025-12-14,income,,2025-12-17T05:30:00+03:00,mixed
+sms_008427,تم الخصم مبلغEGP 100 الة رقم ATM772 NETFLIX يوم 9-7,True,100,2026-07-09,expense,NETFLIX,2026-07-09T06:36:00+03:00,mixed
+sms_007928,سيتم تنفيذ صيانة للنظام يوم 13/10. قد تتأثر بعض الخدمات.,False,,,,,2025-10-13T01:12:00+03:00,ar
+sms_011785,"تم تحويل مبلغ 1,003.53 EGP إلى حساب آخر بتاريخ 24/1",True,1003.53,2026-01-24,transfer,,2026-01-24T07:42:00+03:00,mixed
+sms_007554,تم الخصم مبلغEGP 750.00 الة رقم ATM772 ستاربكس يوم 29/08/2026,True,750,2026-08-29,expense,ستاربكس,2026-08-30T15:58:00+03:00,mixed
+sms_008618,تم إيداع مبلغ 250.00 EGP في حساب رقم xxx9806  يوم  23/03/2025,True,250,2025-03-23,income,,2025-03-23T16:51:00+03:00,mixed
+sms_010027,الحد الأدنى للدفع هو 100 EGP قبل يوم 10-JUL-2026.,False,,,,,2026-07-10T20:58:00+03:00,mixed
+sms_006984,تم إيداع مبلغ 571 EGP في حساب رقم xxx2147 يوم 5/03/2025,True,571.41,2025-03-05,income,,2025-03-06T21:25:00+03:00,mixed
+sms_001892,"تم تنفيذ تحويل بقيمة 21,415 جنيه يوم 07-MAY-2026",True,21415.33,2026-05-07,transfer,,2026-05-07T04:10:00+03:00,mixed
+sms_000677,تم تحويل مبلغ 473.46EGP من حساب رقم xxx4412 فى 30/04/2026 عن طريق التحويل اللحظي,True,473.46,2026-04-30,transfer,,2026-04-30T13:30:00+03:00,mixed
+sms_011290,تم  استلام مبلغ 31.73 EGP في حسابك بتاريخ 19/9,True,31.73,2025-09-19,income,,2025-09-19T09:07:00+03:00,mixed
+sms_003606,"تم تنفيذ تحويل بقيمة 15,829 جنيه يوم 4-3",True,15829.03,2026-03-04,transfer,,2026-03-05T21:45:00+03:00,ar
+sms_009167,"Instant transfer: 4,302 EGP on 17-APR-2026",True,4301.62,2026-04-17,transfer,,2026-04-20T19:43:00+03:00,mixed
+sms_003335,تم تغيير الحد اليومي للمعاملات إلى 18128.90 EGP.,False,,,,,2026-04-26T16:54:00+03:00,mixed
+sms_009226,"Incoming  transfer of EGP 5,000.00 received on 01-SEP-2026",True,5000,2026-09-01,income,,2026-09-01T23:47:00+03:00,mixed
+sms_000530,"Instant transfer: 5,827.51EGP on 20/05/2026",True,5827.51,2026-05-20,transfer,,2026-05-20T00:30:00+03:00,mixed
+sms_010912,تم إيداع 200.00 جنيه عن طريق التحويل يوم 26/05/2026,True,200,2026-05-26,income,,2026-05-27T15:31:00+03:00,ar
+sms_001743,شراء بقيمة EGP1301 من EL DORADO بتاريخ 22/12,True,1301.33,2025-12-22,expense,EL DORADO,2025-12-23T08:37:00+03:00,mixed
+sms_005217,بطاقتك ستنتهي صلاحيتها قريباً، يرجى تجديدها.,False,,,,,2026-01-31T13:29:00+03:00,ar
+sms_000796,تم إيداع 615 جنيه عن طريق التحويل يوم 12-9,True,614.8,2025-09-12,income,,2025-09-13T12:23:00+03:00,ar
+sms_000622,Debit alert: 3083 EGP was charged at NETFLIX on 10/02.,True,3083.38,2025-02-10,expense,NETFLIX,2025-02-10T02:10:00+03:00,mixed
+sms_010074,تم تنفيذ تحويل بقيمة 900.71 جنيه يوم 21-8,True,900.71,2025-08-21,transfer,,2025-08-24T07:30:00+03:00,ar
+sms_003421,Special offer: enjoy discounts at STARBUCKS.,False,,,,,2025-04-03T01:08:00+03:00,mixed
+sms_011627,Your daily transaction limit has been changed toEGP 23.98.,False,,,,,2026-07-05T00:30:00+03:00,mixed
+sms_001636,"تم خصم مبلغ 1,000EGP من حساب رقم xxx7721 بتاريخ 02-04",True,1000,2026-04-02,expense,EL DORADO,2026-04-03T14:43:00+03:00,mixed
+sms_002283,Your e-statement is now available.,False,,,,,2025-04-14T00:04:00+03:00,mixed
+sms_000765,Please update your personal information through the official banking app.,False,,,,,2026-05-01T19:59:00+03:00,mixed
+sms_004283,"Incoming transfer of EGP 2,935.47 received on 15-JAN-2025",True,2935.47,2025-01-15,income,,2025-01-18T04:40:00+03:00,mixed
+sms_000519,تم رفض عملية شراء بقيمة 100 EGP لدى STARBUCKS.,False,,,,,2026-02-28T08:21:00+03:00,mixed
+sms_010638,"Debit alert: 16,478 EGP was charged at طلبات on 26/04.",True,16477.87,2026-04-26,expense,طلبات,2026-04-29T05:53:00+03:00,mixed
+sms_001384,Your OTP is 815861. Do not share this code with anyone.,False,,,,,2026-05-31T18:19:00+03:00,mixed
+sms_000511,للاستفسار عن خدمات البنك اتصل على رقم خدمة العملاء.,False,,,,,2025-08-03T07:51:00+03:00,ar
+sms_010561,تم إيداع 21631 جنيه عن طريق التحويل يوم 05-JUL-2026,True,21631.36,2026-07-05,income,,2026-07-05T11:44:00+03:00,mixed
+sms_001575,تم تنفيذ عملية شراء بمبلغ 223 جنيه من ستاربكس في 13-OCT-2025,True,223.45,2025-10-13,expense,ستاربكس,2025-10-14T10:13:00+03:00,mixed
+sms_000381,"Transfer of EGP 7,277.85 from account xxx2147 on 21/04",True,7277.85,2026-04-21,transfer,,2026-04-22T18:14:00+03:00,mixed
+sms_011502,"تم تنفيذ تحويل بقيمة 3,857 جنيه يوم 13/09/2025",True,3857.05,2025-09-13,transfer,,2025-09-15T03:54:00+03:00,ar
+sms_000820,Cash withdrawal 100.00 EGP from ATM ATM772 on 06/08,True,100,2026-08-06,expense,EL DORADO,2026-08-06T09:47:00+03:00,mixed
+sms_003673,Incoming transfer of EGP 2400.94 received on 28/12/2025,True,2400.94,2025-12-28,income,,2025-12-28T07:33:00+03:00,mixed
+sms_003570,تم  تحويل مبلغ 465.84 egp إلى حساب آخر بتاريخ 9/9/2026,True,465.84,2026-09-09,transfer,,2026-09-12T03:21:00+03:00,mixed
+sms_008062,Transfer of EGP 50.00 from account xxx4412 on 28/04/2026,True,50,2026-04-28,transfer,,2026-05-01T05:43:00+03:00,mixed
+sms_008909,Your OTP is 892648. Do not share this code with anyone.,False,,,,,2025-06-28T12:14:00+03:00,mixed
+sms_004174,تم تحويل مبلغ 9 379.80 EGP إلى حساب آخر بتاريخ 17/10,True,9379.8,2025-10-17,transfer,,2025-10-20T23:37:00+03:00,mixed
+sms_006268,Cash withdrawal 50.00 EGP from ATM BOAW113 on 27-1,True,50,2025-01-27,expense,NOON,2025-01-30T06:57:00+03:00,mixed
+sms_005632,Incoming  transfer of EGP 1997.10 received on 18/05/2025,True,1997.1,2025-05-18,income,,2025-05-19T15:04:00+03:00,mixed
+sms_006681,سيتم إيقاف البطاقة مؤقتاً بعد عدة محاولات دخول فاشلة.,False,,,,,2026-08-22T06:59:00+03:00,ar
+sms_009031,تم تحديث شروط وأحكام الخدمة. لمزيد من التفاصيل قم بزيارة موقع البنك.,False,,,,,2025-12-20T12:06:00+03:00,ar
+sms_006307,رصيد حسابك الحالي هو 150.00 EGP.,False,,,,,2025-04-25T06:26:00+03:00,mixed
+sms_004242,Your card will be temporarily blocked after multiple failed login attempts.,False,,,,,2025-07-01T05:05:00+03:00,mixed
+sms_004630,"تم إيداع مبلغ 2,000.00 EGP في حساب رقم xxx4412 يوم 06 SEP 2026",True,2000,2026-09-06,income,,2026-09-08T21:48:00+03:00,mixed
+sms_000946,"تم سحب مبلغ 1,500.00 EGP من ماكينة ALXB219 يوم 7/9/2026",True,1500,2026-09-07,expense,كارفور,2026-09-07T09:32:00+03:00,mixed
+sms_001253,"تم  إضافة 2,000EGP إلى حسابك بتاريخ 6-5",True,2000,2026-05-06,income,,2026-05-08T18:47:00+03:00,mixed
+sms_003124,تم تحديث شروط وأحكام الخدمة. لمزيد من التفاصيل قم بزيارة موقع البنك.,False,,,,,2026-06-23T15:36:00+03:00,ar
+sms_000806,"Instant transfer: 1,896.30 EGP on 30-JAN-2025",True,1896.3,2025-01-30,transfer,,2025-01-30T04:12:00+03:00,mixed
+sms_000558,تم سحب مبلغ 12098 EGP من ماكينة ALXB219  يوم  27/5,True,12097.71,2025-05-27,expense,ALFA MARKET,2025-05-27T19:37:00+03:00,mixed
+sms_008808,كارفور - purchase amount 25 987.66 EGP - date 5-8,True,25987.66,2026-08-05,expense,كارفور,2026-08-06T18:48:00+03:00,mixed
+sms_005512,Your account was credited with 200 EGP on 22/5.,True,200,2025-05-22,income,,2025-05-22T23:18:00+03:00,mixed
+sms_007747,"Transfer of EGP 1,500.00 was declined due to insufficient funds.",False,,,,,2026-09-09T11:36:00+03:00,mixed
+sms_005994,"تم تحويل 27,383.58EGP إلى مكتبة في 07-09-2026",True,27383.58,2026-09-07,transfer,,2026-09-10T11:38:00+03:00,mixed
+sms_011151,Your account was credited with 100 EGP on 27-05.,True,100,2026-05-27,income,,2026-05-27T01:55:00+03:00,mixed
+sms_003054,تم تحويل مبلغ 25258EGP من حساب رقم xxxx9034 فى 19/03 عن طريق التحويل اللحظي,True,25257.51,2025-03-19,transfer,,2025-03-20T15:23:00+03:00,mixed
+sms_002244,رصيد  حسابك الحالي هو 298 EGP.,False,,,,,2026-04-22T17:32:00+03:00,mixed
+sms_006119,"تم استلام مبلغ 1,420.70 EGP في حسابك بتاريخ 23-01-2026",True,1420.7,2026-01-23,income,,2026-01-23T07:28:00+03:00,mixed
+sms_008020,Incoming transfer of EGP 10162.25 received on 04-DEC-2025,True,10162.25,2025-12-04,income,,2025-12-06T15:24:00+03:00,mixed
+sms_001275,تم إيداع 177.45 جنيه عن طريق التحويل يوم 05 JUL 2026,True,177.45,2026-07-05,income,,2026-07-08T09:56:00+03:00,mixed
+sms_002009,"تم خصم مبلغ 6,145.49EGP من حساب رقم xxx9806 بتاريخ 24/2/2026",True,6145.49,2026-02-24,expense,صيدلية العزبي,2026-02-25T20:50:00+03:00,mixed
+sms_009463,Your  card will be temporarily blocked after multiple failed login attempts.,False,,,,,2025-03-22T11:37:00+03:00,mixed
+sms_005681,"POS transaction: EGP 1000.00 at صيدلية العزبي, 29/03/2026",True,1000,2026-03-29,expense,صيدلية العزبي,2026-03-29T06:28:00+03:00,mixed
+sms_008506,"Outgoing transfer amount EGP 14222.66, date 9-3",True,14222.66,2025-03-09,transfer,,2025-03-10T14:39:00+03:00,mixed
+sms_007373,"الحد  الأدنى للدفع هو 29,860.61 EGP قبل يوم 5-12.",False,,,,,2025-12-05T16:51:00+03:00,mixed
+sms_008513,UBER - purchase amount 1000.00 EGP - date 20/5/2026,True,1000,2026-05-20,expense,UBER,2026-05-21T10:02:00+03:00,mixed
+sms_005768,"POS transaction:EGP 306 at NOON, 23/3",True,305.85,2025-03-23,expense,NOON,2025-03-26T05:40:00+03:00,mixed
+sms_011428,تم إيداع مبلغ 13578.13 EGP في حساب رقم xxx7721  يوم  6/2,True,13578.13,2026-02-06,income,,2026-02-06T22:02:00+03:00,mixed
+sms_010026,تم استلام مبلغ 309.08 EGP في حسابك بتاريخ 24/01/2026,True,309.08,2026-01-24,income,,2026-01-24T12:17:00+03:00,mixed
